@@ -16,10 +16,10 @@ Interactive board: [Nawl user journeys](https://claude.ai/artifact/BXFEhCbdYEbQS
 |---|---|---|---|---|---|---|---|
 | 1. Discover | Sees an ad or post, or searches "home-made ma'amoul Jeddah" | Instagram, TikTok, Google → Home | "Is this really home-made, or a shop?" | Hard to tell a real family from a shop | Home page showing the families' faces and stories | Visits per channel | Curious |
 | 2. Browse | Filters by city, occasion and price | Category, search, filters | "I need it before Thursday" | Doesn't know who delivers to her city, or when | "Delivers to your city" filter and preparation time on each card | Product open rate | Excited |
-| 3. Decide | Reads the description, checks the family and reviews | Product page, store page | "Are these photos real? Is it clean?" | Trust in the hygiene and quality of home food | Verified-family badge, real photos, reviews from verified buyers | Add-to-cart rate | Doubtful |
+| 3. Decide | Reads the description, checks the family and reviews | Product page, store page, chat | "Are these photos real? Is it clean?" | Trust in the hygiene and quality of home food | Verified-family badge, real photos, and chat with the family before buying | Add-to-cart rate | Doubtful |
 | 4. Purchase | Adds items from several families and pays | Cart, checkout | "Why is shipping charged twice?" | Per-family shipping surprises her at the end | Per-family shipping shown on the product page; mada and Apple Pay | Checkout completion rate | Anxious about shipping |
-| 5. Wait | Waits and tracks the order | My orders, WhatsApp and email notifications | "Why did one part arrive and not the other?" | One order arrives in several parts | A status per family, and a notification at every step | On-time delivery rate | Waiting |
-| 6. Receive and review | Receives, tries, reviews | My orders → review | "It tastes like my mother's" | If something is wrong, she doesn't know who to contact | A "Report a problem" button on every order | Review rate and average rating | Happy |
+| 5. Wait | Waits and tracks the order | My orders, WhatsApp and email notifications | "Why did one part arrive and not the other?" | One order arrives in several parts | A status per family, with in-app and WhatsApp notifications at every step | On-time delivery rate | Waiting |
+| 6. Receive and review | Receives, tries, reviews | My orders → review | "It tastes like my mother's" | If something is wrong, she doesn't know who to contact | A "Report a problem" button and a chat on the order itself | Review rate and average rating | Happy |
 | 7. Return | Orders again or sends a gift | Favourites, reorder | "I'll order for next Friday's gathering" | Forgets the family's name | Follow a family, one-tap reorder | Repeat purchase within 60 days | Coming back |
 
 ## 2. Vendor family journey
@@ -30,9 +30,9 @@ Interactive board: [Nawl user journeys](https://claude.ai/artifact/BXFEhCbdYEbQS
 |---|---|---|---|---|---|---|---|
 | 1. Hear about Nawl | Hears about Nawl from a group, an association or an ad | WhatsApp, associations, Instagram → "Join Nawl" page | "How much will they take from me?" | Commission and earnings aren't clear | A simple earnings calculator and a clear commission | Sign-up requests per channel | Curious |
 | 2. Sign up | Fills in store details, uploads ID and freelance permit | Sign-up steps | "What is a freelance permit?" | Too many documents, too much jargon | Short steps, an explanation for each document, save and finish later | Sign-up completion rate | Confused |
-| 3. Review | Waits for approval | Application status, notification | "Was I accepted or not?" | Doesn't know where her application stands | A clear status and a published review time | Review time | Anxious |
+| 3. Review | Waits for approval | Application status, notification | "Was I accepted or not?" | Doesn't know where her application stands | A decision within 48 hours, a clear status and a notification with the result | Review time | Anxious |
 | 4. Set up the store | Uploads products with photos, prices and cities | My products (on mobile) | "The photo doesn't look as good as the real thing" | Photography and writing are hard for her | Mobile upload, a photo guide, description templates | First product published within a week | Learning |
-| 5. First order | Gets an order, prepares and ships it | My orders, WhatsApp notification | "I must deliver on time" | Misses the notification or gets confused by shipping | WhatsApp notification and a single "Shipped" button | Orders shipped on time | Thrilled by the first order |
+| 5. First order | Gets an order, prepares and ships it | My orders, chat, WhatsApp notification | "I must deliver on time" | Misses the notification or gets confused by shipping | Instant notification, chat with the buyer, and a single "Shipped" button | Orders shipped on time | Thrilled by the first order |
 | 6. Get paid | Checks her balance and requests a payout | My wallet | "Where is my money?" | Doesn't understand the holding period | Available and held balance, with the release date of each amount | Time to payout | Waiting for her money |
 | 7. Grow | Follows reviews and adds products | Family dashboard, reports | "What sells best?" | Doesn't know how to improve | Best-selling product, reviews and tips | Monthly active families | Confident and growing |
 
@@ -47,8 +47,12 @@ Interactive board: [Nawl user journeys](https://claude.ai/artifact/BXFEhCbdYEbQS
 | 5 | Approve payouts | Transfer and record the reference | Payouts | The same money withdrawn twice → ledger entry the moment it is requested |
 | 6 | Review the numbers | Sales, commission, tax | Reports | |
 
-## Open questions
+## Launch decisions (working assumptions)
 
-- Main payment method at launch?
-- Does the family ship herself, or do we partner with a shipping company?
-- Target review time for a family application?
+| Decision | Assumption |
+|---|---|
+| Payment at launch | mada, Apple Pay and Visa/Mastercard through one Saudi gateway (Moyasar or Tap) |
+| Shipping | Each family ships herself and sets a fee per city; a carrier integration comes later |
+| Vendor review time | A decision within 48 hours, shown to the applicant |
+
+Details, plus the buyer–vendor chat, notifications and webhooks, are in [system-design.md](system-design.md#messaging-notifications-and-webhooks).

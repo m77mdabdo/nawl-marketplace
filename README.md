@@ -27,6 +27,8 @@ It is built on **WordPress + WooCommerce** with a custom plugin (`nawl-core`) an
 
 - **Stack:** WordPress, WooCommerce (HPOS), custom plugin `nawl-core` (namespace `Nawl\Core`, REST `nawl/v1`), block theme `nawl-theme`.
 - **Marketplace core:** vendor stores, parent/child order split per vendor (Action Scheduler), commissions and VAT, an append-only ledger in integer halalas, payouts with row locking.
+- **Platform services:** in-app buyer–vendor chat, one notification service (in-app, email, WhatsApp), and signed, idempotent payment webhooks.
+- **Launch decisions:** mada, Apple Pay and cards through one Saudi gateway; families ship themselves; vendor applications decided within 48 hours.
 - **Security:** roles and capabilities with ownership checks on every action, nonces, sanitised input and escaped output, prepared SQL, rate limiting.
 - **Quality:** PHPCS (WordPress standards), PHPStan, PHPUnit, Playwright end-to-end tests, GitHub Actions.
 - **Scope:** Arab world, multi-country and multi-currency ready, launching in one country first.

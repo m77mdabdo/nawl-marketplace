@@ -1,6 +1,6 @@
 # Nawl (نَوْل) — Multi-vendor marketplace system design
 
-Dec 17, 2026 · @mhmd abdo
+Dec 17, 2026 · Mohamed Abdo
 
 ## Overview
 
@@ -101,7 +101,7 @@ Each module registers its own hooks from one `register()` method, so modules can
 
 ## Data model
 
-WooCommerce keeps owning products, orders and customers; six custom tables hold everything marketplace-specific, created with `dbDelta()` and versioned by the option `nawl_db_version`.
+WooCommerce keeps owning products, orders and customers; six core custom tables hold everything marketplace-specific (the chat, notification and webhook tables are listed under Messaging, notifications and webhooks), created with `dbDelta()` and versioned by the option `nawl_db_version`.
 
 **Reuse of WooCommerce data**
 
@@ -210,6 +210,70 @@ Vendor products use the WooCommerce REST API (`wc/v3/products`) filtered through
 | `before_woocommerce_init` | Declare HPOS and cart/checkout blocks compatibility |
 
 **Hooks the plugin exposes** (so it stays extensible): filters `nawl_commission_rate`, `nawl_hold_days`, `nawl_split_order_items`; actions `nawl_vendor_approved`, `nawl_order_split`, `nawl_commission_earned`, `nawl_payout_paid`.
+
+## Launch decisions
+
+Three decisions are fixed as working assumptions so the screens and the code can go ahead; each can be changed before launch without redesign.
+
+| Decision | Working assumption | Why | What it shapes |
+| --- | --- | --- | --- |
+| Payment at launch | mada, Apple Pay and Visa/Mastercard through one Saudi gateway (Moyasar or Tap), sandbox first | The methods Saudi buyers use most; one gateway keeps webhooks and reconciliation simple | Checkout, payment webhooks, task 15 |
+| Shipping | Each family ships herself (her own driver or a delivery app) and sets a fee per city; a carrier integration comes later | No carrier contract is needed for the MVP, and families already deliver this way | Per-vendor shipping, order statuses, vendor dashboard |
+| Vendor review time | A decision within 48 hours, shown to the applicant | The journey map shows waiting without a date as a drop-off point | Sign-up screens, moderation queue, notifications |
+
+## Messaging, notifications and webhooks
+
+Three platform services sit beside the money path: a buyer–vendor chat inside the app, one notification service for every channel, and signed webhooks for payment events. All three run inside `nawl-core`, with background work on Action Scheduler.
+
+**Buyer–vendor chat**
+
+- A conversation belongs to one buyer, one vendor and one context: a product (questions before buying) or a child order (after buying). Opening the same context again reuses the conversation.
+- Messages carry text and up to 3 images (JPEG, PNG or WebP, 5 MB each). Images are re-encoded, EXIF stripped, stored in `nawl-private` and served through a capability-checked endpoint.
+- Delivery uses the REST API with polling every 10 s while the chat is open and 60 s in the background, so it runs on ordinary hosting with no websocket server. The client hides this behind one module so it can move to server-sent events later.
+- Read receipts and unread counts per conversation; a new message also goes through the notification service.
+- Trust: phone numbers and outside links are masked until the buyer has an order with that vendor, so payment stays protected. Each user can send 20 messages a minute. Both sides can report a conversation.
+- Moderators open a conversation only when it is reported or tied to a refund, and every opening is written to an audit log.
+- Messages are kept 24 months after the last message, then deleted (PDPL); deleting an account deletes its messages.
+
+**Notifications**
+
+- One service: an event comes in, the service finds the recipients, checks each person’s preferences and sends on every allowed channel. Sending is queued on Action Scheduler and retried 3 times with backoff.
+- Channels: in-app (bell with unread count), email, WhatsApp (Business Cloud API templates, opt-in only) and web push (P2).
+- Events at launch: order placed, child order shipped, order delivered, new chat message, vendor application approved or rejected, product approved or returned, payout paid, new review.
+- Every notification row stores its channel, status and provider message id, so failed sends are visible in the admin.
+- Development uses test credentials and logs messages instead of sending them.
+
+**Webhooks**
+
+- Inbound, payment gateway: `POST /wp-json/nawl/v1/webhooks/{provider}`. The handler checks the HMAC signature, rejects events older than 5 minutes, stores the raw event with a unique (provider, event\_id) so a repeated delivery is ignored, answers 200 within 2 s and processes the event in a background job.
+- The job updates the WooCommerce order only through the gateway’s verified status; if the webhook and the order disagree, the job asks the gateway API and logs the mismatch.
+- Inbound, WhatsApp: delivery and read statuses update the notification rows.
+- Outbound (P2): order and payout events sent to URLs the admin registers, signed with HMAC-SHA256, retried with exponential backoff for up to 24 hours, then moved to a failed list in the admin.
+
+**New tables** (prefix `{$wpdb->prefix}nawl_`)
+
+| Table | Holds | Key columns |
+| --- | --- | --- |
+| `conversations` | One row per buyer, vendor and context | buyer\_id, vendor\_id, context\_type, context\_id, last\_message\_at, unique (buyer\_id, vendor\_id, context\_type, context\_id) |
+| `messages` | Chat messages | conversation\_id, sender\_id, body, attachments (JSON), read\_at, created\_at |
+| `notifications` | Every notification sent or queued | user\_id, event, channel, status, payload (JSON), provider\_ref, read\_at |
+| `notification_prefs` | Channels each user allows per event | user\_id, event, channel, enabled |
+| `webhook_events` | Raw inbound webhook events | provider, event\_id (unique with provider), signature\_ok, status, payload, processed\_at |
+| `webhook_endpoints` | Outbound webhook targets (P2) | url, secret, events, active |
+
+**New REST routes**
+
+| Method and route | Who | Purpose |
+| --- | --- | --- |
+| `GET /nawl/v1/conversations` | Buyer, vendor | List my conversations with unread counts |
+| `POST /nawl/v1/conversations` | Buyer | Open or reuse a conversation for a product or order |
+| `GET /nawl/v1/conversations/{id}/messages?after=` | Members | New messages since a message id (polling) |
+| `POST /nawl/v1/conversations/{id}/messages` | Members | Send a message (rate limited) |
+| `POST /nawl/v1/conversations/{id}/report` | Members | Report a conversation |
+| `GET /nawl/v1/notifications` | Signed-in user | My notifications and unread count |
+| `POST /nawl/v1/notifications/read` | Signed-in user | Mark notifications as read |
+| `PUT /nawl/v1/notification-prefs` | Signed-in user | Change channel preferences |
+| `POST /nawl/v1/webhooks/{provider}` | Payment gateway, WhatsApp | Signed inbound events |
 
 ## Security, privacy and compliance
 
@@ -326,7 +390,7 @@ Nothing is called done until its tests run green in CI and the output is shown; 
 
 ## Task backlog
 
-19 tasks over 6 weeks; the money path (tasks 9 to 13) is the critical part, so tasks 1 to 11 are P0 and must finish by the end of week 4.
+24 tasks over 6 weeks; the money path (tasks 9 to 13) is the critical part, so tasks 1 to 11 and the notification service (task 20) are P0 and must finish by the end of week 4. Payment webhooks (task 22) are P0 in week 5.
 
 | # | Task | Priority | Status | Depends on | Week |
 | --- | --- | --- | --- | --- | --- |
@@ -345,10 +409,15 @@ Nothing is called done until its tests run green in CI and the output is shown; 
 | 13 | Payouts | P1 | Not started | 10 | 5 |
 | 14 | Reviews and vendor rating | P1 | Not started | 9 | 5 |
 | 15 | Payment gateway in sandbox mode | P1 | Not started | 9 | 5 |
-| 16 | Email notifications | P1 | Not started | 5, 9, 13 | 5 |
+| 16 | Email templates (sent through task 20) | P1 | Not started | 20 | 5 |
 | 17 | SEO and JSON-LD | P1 | Not started | 6 | 6 |
-| 18 | E2E, security and performance pass | P0 | Not started | 1–17 | 6 |
+| 18 | E2E, security and performance pass | P0 | Not started | 1–24 | 6 |
 | 19 | Demo seeder and staging deploy | P1 | Not started | 18 | 6 |
+| 20 | Notification service: in-app, email, WhatsApp | P0 | Not started | 2, 3 | 4 |
+| 21 | Buyer–vendor chat | P1 | Not started | 9, 20 | 5 |
+| 22 | Payment webhooks and reconciliation | P0 | Not started | 15 | 5 |
+| 23 | Outbound webhooks | P2 | Not started | 22 | 6 |
+| 24 | Journey features: delivers-to-city filter, report a problem, follow and reorder, earnings calculator | P1 | Not started | 6, 9, 20 | 5 |
 
 **Task specs**
 
