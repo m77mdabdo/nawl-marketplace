@@ -17,8 +17,8 @@ It is built on **WordPress + WooCommerce** with a custom plugin (`nawl-core`) an
 |---|-------|--------|--------|
 | 1 | Brand strategy | ✅ Done | [docs/brand-strategy.md](docs/brand-strategy.md) |
 | 2 | Visual identity and logo | ✅ Done | [brand/](brand/) |
-| 3 | User journeys | 🔄 In progress | docs/user-journeys.md |
-| 4 | Sitemap, wireframes, UI screens | ⏳ Next | docs/ux/ |
+| 3 | User journeys | ✅ Done (open questions pending) | [docs/user-journeys.md](docs/user-journeys.md) |
+| 4 | Sitemap, wireframes, UI screens | 🔄 Next | docs/ux/ |
 | 5 | Threat model, performance budget, ADRs, multi-country architecture | ⏳ | docs/architecture/ |
 | 6 | Final review checklist | ⏳ | docs/checklist.md |
 | 7 | Build: plugin + theme, tests, CI | ⏳ | src/ |
@@ -52,6 +52,7 @@ Full details: [docs/system-design.md](docs/system-design.md).
 ```
 docs/
   system-design.md     architecture, data model, flows, REST API, security, performance, task backlog
+  user-journeys.md     buyer, vendor and team journeys with risks and screens (Arabic)
   brand-strategy.md    audience, positioning, personality, voice, messaging (Arabic)
 brand/
   brand-book.md        visual identity rules (Arabic)
