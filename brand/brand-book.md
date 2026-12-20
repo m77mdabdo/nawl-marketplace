@@ -1,98 +1,99 @@
-# نَوْل · Nawl
+# Nawl · نَوْل brand book
 
 **صنعة البيوت العربية** · Handmade in Arab homes
 
-نَوْل سوق عربي لما تصنعه البيوت: أكل وحلويات، تطريز وفخار، عطور وبخور، ملابس وعبايات. هذا النظام هو المرجع الوحيد لشكل نَوْل وصوته في الموقع ولوحة الأسر والتطبيق والإعلانات. استراتيجية البراند الكاملة في مستند «Nawl brand strategy».
+Nawl is an Arab marketplace for what homes make: food and sweets, embroidery and pottery, perfume and incense, clothing and abayas. This book is the single reference for how Nawl looks and sounds on the website, the family dashboard, the app and in ads. The full brand strategy is in [docs/brand-strategy.md](../docs/brand-strategy.md).
 
-النظام في مرحلته الأولى: الألوان، الخطوط، المسافات، الزوايا، الظلال، والشعار. المكونات (الأزرار، بطاقة المنتج، بطاقة الأسرة…) تُضاف في مرحلة تصميم الشاشات.
+This first version covers colour, typography, spacing, corners, shadows and the logo. Components (buttons, product card, family card…) are added in the screen design phase.
 
-## المبادئ
+## Principles
 
-1. **الصنعة أولًا.** الصور والمنتج هم البطل؛ الواجهة هادئة ومحايدة حولهم.
-2. **لون مميز واحد في الشاشة.** `fuwwa` للفعل الأساسي فقط. كل شيء آخر من `wool` و`sand` و`ink`.
-3. **حدود قبل الظلال.** فصل العناصر بـ`border` و`sand`؛ `shadow-md` للقوائم والنوافذ المنبثقة فقط.
-4. **عربي أولًا، RTL أصلًا.** كل تخطيط يُصمَّم من اليمين، والإنجليزية نسخة معكوسة منه. خصائص CSS المنطقية فقط (`margin-inline-start`…).
-5. **الجوال أولًا.** الأسرة تدير متجرها من هاتفها: أهداف لمس 44px على الأقل، وفعل أساسي واحد في أسفل الشاشة.
+1. **Craft first.** Photos and products are the hero; the interface stays calm and neutral around them.
+2. **One accent colour per screen.** `fuwwa` for the primary action only. Everything else comes from `wool`, `sand` and `ink`.
+3. **Borders before shadows.** Separate elements with `border` and `sand`; `shadow-md` only for menus and pop-overs.
+4. **Arabic first, RTL by default.** Every layout is designed from the right, and English is its mirror. Logical CSS properties only (`margin-inline-start`…).
+5. **Mobile first.** Families run their store from their phone: touch targets of at least 44 px, and one primary action at the bottom of the screen.
 
-## الصوت والكتابة
+## Voice and writing
 
-- عربية بيضاء واضحة، فصحى خفيفة بلا تقعّر، بلا لهجة دولة بعينها.
-- جمل قصيرة تبدأ بالفعل: «اطلبي الآن»، «أضف إلى السلة».
-- الصانع باسمه دائمًا: «صنعته أم فهد في الرياض»، لا «منتج من البائع».
-- كلمات الصنعة بدل كلمات المخازن: صنعة، يد، نسج — لا SKU ولا «وحدات».
-- بلا مبالغة، بلا علامات تعجب متتالية، بلا إيموجي في الواجهة، بلا لغة شفقة.
-- رسائل الخطأ تقول ما حدث وما العمل: «لم يكتمل الدفع، ولم يُخصم أي مبلغ. جرّبي بطاقة أخرى.»
-- الإنجليزية في الواجهة الإنجليزية فقط؛ لا خلط اللغتين في جملة.
+- Clear, neutral Arabic: light Modern Standard Arabic without pomposity, and no single country's dialect.
+- Short sentences that start with the verb: «اطلبي الآن» (Order now), «أضف إلى السلة» (Add to cart).
+- Always name the maker: "Made by Umm Fahd in Riyadh", never "a product from the seller".
+- Craft words instead of warehouse words: craft, hand, weave; never SKU or "units".
+- No exaggeration, no repeated exclamation marks, no emoji in the interface, no pity language.
+- Error messages say what happened and what to do: "The payment didn't go through, and nothing was charged. Try another card."
+- English only in the English interface; never mix the two languages in one sentence.
 
-## الألوان
+## Colour
 
-مستوحاة من الصوف غير المصبوغ والصبغات الطبيعية في النسيج العربي التقليدي.
+Inspired by undyed wool and the natural dyes of traditional Arab weaving. Values for light and dark mode are in [tokens.json](tokens.json).
 
-| الدور | التوكن | متى |
+| Role | Token | When |
 | --- | --- | --- |
-| خلفية الصفحة | `wool` | كل الشاشات |
-| بطاقات وحقول | `surface` | فوق `wool` |
-| تعبئة هادئة | `sand` | أشرطة الأقسام، الصفوف المختارة، الشارات |
-| نص أساسي | `ink` | كل النصوص والأيقونات |
-| نص ثانوي | `ink-muted` | البيانات الوصفية والمساعدة |
-| الفعل الأساسي | `fuwwa` + `on-fuwwa` | زر واحد أساسي لكل شاشة |
-| ثانوي البراند | `olive` | شارات الأسر والتصنيفات، لا للأزرار |
-| روابط ومعلومات | `nila` | الروابط داخل النص |
-| حالات | `success` `warning` `danger` | دائمًا مع أيقونة أو كلمة |
+| Page background | `wool` | Every screen |
+| Cards and fields | `surface` | On top of `wool` |
+| Quiet fill | `sand` | Section bands, selected rows, badges |
+| Primary text | `ink` | All text and icons |
+| Secondary text | `ink-muted` | Metadata and helper text |
+| Primary action | `fuwwa` + `on-fuwwa` | One primary button per screen |
+| Secondary brand | `olive` | Family badges and categories, never buttons |
+| Links and information | `nila` | Links inside text |
+| States | `success` `warning` `danger` | Always with an icon or a word |
 
-قواعد التباين (تم فحصها في الوضعين): `ink` و`ink-muted` تتجاوز 4.5:1 على `wool` و`surface` و`sand`. `fuwwa` و`warning` كنص على `wool` و`surface` فقط (على `sand` تقل عن 4.5:1): استخدم `fuwwa-strong` على `sand`. `border` زخرفي فقط؛ حدود الحقول والأزرار المفرغة `border-strong` (3:1 أو أكثر).
+Contrast rules (checked in both modes): `ink` and `ink-muted` exceed 4.5:1 on `wool`, `surface` and `sand`. `fuwwa` and `warning` as text only on `wool` and `surface` (on `sand` they fall below 4.5:1): use `fuwwa-strong` on `sand`. `border` is decorative only; field and outline-button borders use `border-strong` (3:1 or more).
 
-## الخطوط
+## Typography
 
-- **Display:** Reem Kufi (Google Fonts) — كوفي هندسي مبني على شبكة تشبه شبكة النول. للعناوين الكبيرة والحملات فقط.
-- **Sans:** IBM Plex Sans Arabic (Google Fonts) — لكل الواجهة والنصوص، ومعه IBM Plex Sans للإنجليزية.
-- النص العربي لا يقل عن 16px في الفقرات، وارتفاع السطر 1.7 أو أكثر.
-- الأرقام: أرقام عربية مشرقية (١٢٣) في الواجهة العربية افتراضيًا، مع إعداد لكل دولة.
+- **Display:** Reem Kufi (Google Fonts), a geometric Kufi built on a grid that resembles the loom's grid. Large headings and campaigns only.
+- **Sans:** IBM Plex Sans Arabic (Google Fonts) for the whole interface and body text, paired with IBM Plex Sans for English.
+- **Logo wordmark:** Montserrat SemiBold, uppercase and letter-spaced (logo only).
+- Arabic body text is never smaller than 16 px, with a line height of 1.7 or more.
+- Numerals: Eastern Arabic numerals (١٢٣) in the Arabic interface by default, configurable per country.
 
-## المسافات والزوايا
+## Spacing and corners
 
-شبكة 4px. `space-4` حاشية البطاقة على الجوال و`space-5` على الشاشات الكبيرة. الزوايا ناعمة وصغيرة: `radius-md` للأزرار والحقول، `radius-lg` للبطاقات، `radius-xl` للنوافذ السفلية وأيقونة التطبيق.
+A 4 px grid. `space-4` is the card padding on mobile and `space-5` on larger screens. Corners are soft and small: `radius-md` for buttons and fields, `radius-lg` for cards, `radius-xl` for bottom sheets and the app icon.
 
-## الشعار
+## Logo
 
-الشعار المعتمد: **علامة «نول» بالخط العربي داخل مربع** + الاسم اللاتيني **NAWL** تحته.
+The approved logo: **the word «نول» in Arabic calligraphy inside a square**, with the Latin name **NAWL** underneath.
 
-- **العلامة:** حروف «نول» بخط عربي انسيابي، محفورة داخل مربع بني غامق ركناه العلويان مدوّران. بعض الضربات تخرج من أعلى المربع وتنقلب ألوانها عند الخروج، وفوقها نقطة على شكل ورقة.
-- **الاسم اللاتيني:** NAWL بخط Montserrat SemiBold بحروف كبيرة متباعدة، في المنتصف تحت العلامة.
-- **ألوان الشعار:** بني إسبريسو `#302117` على بيج `#F3E4C8`. فلات بلا تدرجات ولا ظلال. هذان اللونان خاصان بالشعار؛ لون `ink` ولون `wool` في الواجهة قريبان منهما ويُستخدمان حوله.
+- **Mark:** the letters «نول» in flowing Arabic calligraphy, cut out of a dark brown square whose two top corners are rounded. Some strokes break out of the top of the square and switch colour as they leave it, topped by a leaf-shaped dot.
+- **Wordmark:** NAWL in Montserrat SemiBold, uppercase and letter-spaced, centred under the mark.
+- **Logo colours:** espresso brown `#302117` on beige `#F3E4C8`. Flat, with no gradients or shadows. These two colours belong to the logo; the interface's `ink` and `wool` are close to them and are used around it.
 
-| الملف | الاستخدام |
+| File (in [logo-pack](logo-pack)) | Use |
 | --- | --- |
-| `nawl-logo.svg` | الشعار الأساسي (العلامة + NAWL) بخلفية شفافة: الترويسة، الفواتير، التغليف |
-| `nawl-logo-on-beige.svg` / `nawl-logo.png` | الشعار على خلفيته البيج |
-| `nawl-logo-reversed.svg` | على الخلفيات الداكنة |
-| `nawl-mark.svg` / `nawl-mark-reversed.svg` | العلامة وحدها: الأختام، الملصقات، رأس الموقع |
-| `nawl-app-icon.svg` / `nawl-app-icon.png` | أيقونة التطبيق والمتصفح (1024px) |
+| `nawl-logo-primary-transparent.svg` | Main logo (mark + NAWL) on a transparent background: letterhead, invoices, packaging |
+| `nawl-logo-on-beige.svg` | The logo on its beige background |
+| `nawl-logo-reversed-on-brown.svg` | On dark backgrounds |
+| `nawl-mark-*.svg` | The mark alone: stamps, stickers, site header |
+| `nawl-app-icon.svg` and `png/` sizes | App and browser icon (1024 px down to 16 px) |
 
-القواعد:
+Rules:
 
-- مساحة حماية حول الشعار تساوي عرض حرف O في NAWL على الأقل.
-- أصغر حجم: الشعار الكامل 96px عرضًا؛ أصغر من ذلك تُستخدم العلامة وحدها (أقل حد 24px).
-- ممنوع: التمديد، التدوير، الظلال، التدرجات، تغيير الألوان خارج النسختين، أو وضعه على صورة مزدحمة بدون خلفية بيج.
-- الملف الأصلي صورة رُسمت خارج هذا النظام ثم حُوّلت إلى منحنيات SVG؛ يُراجَع الشكل عند الطباعة الكبيرة.
+- Clear space around the logo is at least the width of the letter O in NAWL.
+- Minimum size: the full logo 96 px wide; below that use the mark alone (minimum 24 px).
+- Never stretch, rotate, add shadows or gradients, change the colours outside the approved versions, or place it on a busy photo without a beige background.
+- The original artwork was drawn outside this system and converted to SVG curves; check the shapes before large-format printing.
 
-مجموعة **Logo sketches** فيها كل المسودات السابقة (معيّن السدو، النون من ثلاثة خيوط، الكوفي المربع) للمقارنة فقط، ولا تُستخدم.
+Earlier drafts (the Sadu diamond, the three-thread noon, square Kufi) are kept in the design system for comparison only and are not used.
 
-## النقش (Pattern)
+## Pattern
 
-`nawl-sadu-band.svg` في مجموعة **Patterns**: شريط هندسي رفيع من مثلثات ومعيّنات، مستوحى من النسيج البدوي التقليدي. يُستخدم كفاصل أو حافة: أعلى التذييل، شريط التغليف، حواف الإعلانات. شريط واحد في الصفحة على الأكثر، ولا يوضع خلف نص أبدًا.
+A thin geometric band of triangles and diamonds inspired by traditional Bedouin weaving (`nawl-sadu-band.svg`, kept in the design system). Used as a divider or edge: above the footer, on packaging tape, on ad borders. At most one band per page, and never behind text.
 
-## الصور
+## Photography
 
-أيدٍ تعمل، خامات، وتفاصيل قريبة في ضوء نهار طبيعي. الأسر الحقيقية وورشها، لا صور مخزنة لعارضين. خلفيات محايدة (كتان، خشب، حجر). نسبة صور المنتج في البطاقات 4:5، وزوايا الصورة `radius-lg`.
+Working hands, materials and close details in natural daylight. Real families and their workshops, not stock photos of models. Neutral backgrounds (linen, wood, stone). Product images in cards use a 4:5 ratio with `radius-lg` corners.
 
-## الأيقونات
+## Icons
 
-خطوط رفيعة بسماكة 1.5px، أطراف مربعة، زوايا ناعمة صغيرة، على شبكة 24px، بلون `ink` أو `ink-muted`. أيقونات الاتجاه (سهم، رجوع) تنعكس في RTL؛ أيقونات الأشياء (سلة، قلب) لا تنعكس.
+Thin 1.5 px strokes, square ends, small soft corners, on a 24 px grid, in `ink` or `ink-muted`. Directional icons (arrow, back) mirror in RTL; object icons (cart, heart) do not.
 
-## الحركة والوصول
+## Motion and accessibility
 
-- انتقالات قصيرة (150–200ms) وهادئة؛ بلا ارتداد ولا حركة مستمرة.
-- كل حركة تتوقف تحت `prefers-reduced-motion: reduce`.
-- حلقة تركيز `focus` بسماكة 2px مع فاصل 2px على كل عنصر تفاعلي.
-- لا يُنقل معنى بالون وحده: الحالة دائمًا كلمة أو أيقونة مع اللون.
+- Short, calm transitions (150–200 ms); no bounce and no continuous motion.
+- All motion stops under `prefers-reduced-motion: reduce`.
+- A 2 px focus ring with a 2 px offset on every interactive element.
+- Never convey meaning by colour alone: a state always has a word or an icon with its colour.

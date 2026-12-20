@@ -1,176 +1,54 @@
-# رحلات المستخدم في نَوْل
+# Nawl user journeys
 
-المرحلة 3. خريطة رحلة كاملة لكل من المشتري والأسرة البائعة: في كل مرحلة بيعمل إيه، وفين، وبيفكر في إيه، ونقطة الألم، واللي هنبنيه عشان نحلها، وإزاي نقيس النجاح، والمشاعر. وبعدها مسار عمل فريق نَوْل.
+Phase 3. A full journey map for the buyer and for the vendor family: at each stage, what they do, where it happens, what they think, the pain point, what we will build to solve it, how we measure success, and how they feel. Followed by the Nawl team's workflow.
 
-اللوحة التفاعلية: [Nawl user journeys](https://claude.ai/artifact/BXFEhCbdYEbQSAWg5swmdE)
+Interactive board: [Nawl user journeys](https://claude.ai/artifact/BXFEhCbdYEbQSAWg5swmdE)
 
-**أكبر 3 مخاطر:** ثقة المشتري في أكل البيت، ومفاجأة الشحن من أكتر من أسرة، وصعوبة تسجيل الأسرة (المستندات والانتظار).
+**Top 3 risks:** buyer trust in home-made food, surprise shipping costs when buying from several families, and a hard vendor sign-up (documents and waiting).
 
-> الأفكار والمشاعر افتراضية مبنية على شخصيات [استراتيجية البراند](brand-strategy.md)، ولازم تتأكد بمقابلة 5 مشترين و5 أسر حقيقيين قبل التصميم النهائي.
+> Thoughts and emotions are assumptions based on the personas in the [brand strategy](brand-strategy.md). Validate them by interviewing 5 real buyers and 5 real families before the final design.
 
-## 1. رحلة المشتري
+## 1. Buyer journey
 
-**الشخصية: ريم، 34 سنة، جدة.** موظفة وأم، بتشتري هدايا وأكل للمناسبات. **عايزة:** حاجة مميزة وأصيلة توصل في ميعادها. **قلقانة من:** جودة مش مضمونة، وصور مش شبه الحقيقة.
+**Persona: Reem, 34, Jeddah.** Working mother who buys gifts and food for occasions. **Wants:** something special and authentic, delivered on time. **Worried about:** unreliable quality, and photos that don't look like the real thing.
 
-### 1. الاكتشاف
+| Stage | Doing | Where | Thinking | Pain point | What we build | Success metric | Feeling |
+|---|---|---|---|---|---|---|---|
+| 1. Discover | Sees an ad or post, or searches "home-made ma'amoul Jeddah" | Instagram, TikTok, Google → Home | "Is this really home-made, or a shop?" | Hard to tell a real family from a shop | Home page showing the families' faces and stories | Visits per channel | Curious |
+| 2. Browse | Filters by city, occasion and price | Category, search, filters | "I need it before Thursday" | Doesn't know who delivers to her city, or when | "Delivers to your city" filter and preparation time on each card | Product open rate | Excited |
+| 3. Decide | Reads the description, checks the family and reviews | Product page, store page | "Are these photos real? Is it clean?" | Trust in the hygiene and quality of home food | Verified-family badge, real photos, reviews from verified buyers | Add-to-cart rate | Doubtful |
+| 4. Purchase | Adds items from several families and pays | Cart, checkout | "Why is shipping charged twice?" | Per-family shipping surprises her at the end | Per-family shipping shown on the product page; mada and Apple Pay | Checkout completion rate | Anxious about shipping |
+| 5. Wait | Waits and tracks the order | My orders, WhatsApp and email notifications | "Why did one part arrive and not the other?" | One order arrives in several parts | A status per family, and a notification at every step | On-time delivery rate | Waiting |
+| 6. Receive and review | Receives, tries, reviews | My orders → review | "It tastes like my mother's" | If something is wrong, she doesn't know who to contact | A "Report a problem" button on every order | Review rate and average rating | Happy |
+| 7. Return | Orders again or sends a gift | Favourites, reorder | "I'll order for next Friday's gathering" | Forgets the family's name | Follow a family, one-tap reorder | Repeat purchase within 60 days | Coming back |
 
-- **بتعمل إيه:** تشوف إعلان أو بوست، أو تبحث «معمول بيتي جدة»
-- **فين:** إنستجرام، تيك توك، جوجل ← الرئيسية
-- **بتفكر في إيه:** «ده أكل بيتي بجد ولا محل؟»
-- **نقطة الألم:** 🔴 صعب تفرّق بين أسرة حقيقية ومحل
-- **اللي هنبنيه:** 🟢 رئيسية فيها وشوش الأسر وقصصهم
-- **نقيس النجاح بـ:** زيارات من كل قناة
-- **المشاعر:** فضول
+## 2. Vendor family journey
 
-### 2. التصفح
+**Persona: Umm Fahd, 45, Riyadh.** Has made ma'amoul and kleija for 20 years, sells on WhatsApp and through people she knows. **Wants:** steady orders, guaranteed payment, and not wasting her time on replies. **Worried about:** complicated technology and late money.
 
-- **بتعمل إيه:** تفلتر بالمدينة والمناسبة والسعر
-- **فين:** القسم، البحث، الفلاتر
-- **بتفكر في إيه:** «عايزة حاجة توصل قبل الخميس»
-- **نقطة الألم:** 🔴 مش عارفة مين بيوصل لمدينتها وإمتى
-- **اللي هنبنيه:** 🟢 فلتر «يوصل لمدينتك» ووقت التجهيز على الكارت
-- **نقيس النجاح بـ:** نسبة اللي بيفتحوا منتج
-- **المشاعر:** متحمسة
+| Stage | Doing | Where | Thinking | Pain point | What we build | Success metric | Feeling |
+|---|---|---|---|---|---|---|---|
+| 1. Hear about Nawl | Hears about Nawl from a group, an association or an ad | WhatsApp, associations, Instagram → "Join Nawl" page | "How much will they take from me?" | Commission and earnings aren't clear | A simple earnings calculator and a clear commission | Sign-up requests per channel | Curious |
+| 2. Sign up | Fills in store details, uploads ID and freelance permit | Sign-up steps | "What is a freelance permit?" | Too many documents, too much jargon | Short steps, an explanation for each document, save and finish later | Sign-up completion rate | Confused |
+| 3. Review | Waits for approval | Application status, notification | "Was I accepted or not?" | Doesn't know where her application stands | A clear status and a published review time | Review time | Anxious |
+| 4. Set up the store | Uploads products with photos, prices and cities | My products (on mobile) | "The photo doesn't look as good as the real thing" | Photography and writing are hard for her | Mobile upload, a photo guide, description templates | First product published within a week | Learning |
+| 5. First order | Gets an order, prepares and ships it | My orders, WhatsApp notification | "I must deliver on time" | Misses the notification or gets confused by shipping | WhatsApp notification and a single "Shipped" button | Orders shipped on time | Thrilled by the first order |
+| 6. Get paid | Checks her balance and requests a payout | My wallet | "Where is my money?" | Doesn't understand the holding period | Available and held balance, with the release date of each amount | Time to payout | Waiting for her money |
+| 7. Grow | Follows reviews and adds products | Family dashboard, reports | "What sells best?" | Doesn't know how to improve | Best-selling product, reviews and tips | Monthly active families | Confident and growing |
 
-### 3. القرار
+## 3. Nawl team
 
-- **بتعمل إيه:** تقرا الوصف وتشوف الأسرة والتقييمات
-- **فين:** صفحة المنتج، صفحة المتجر
-- **بتفكر في إيه:** «الصور دي حقيقية؟ نضيف؟»
-- **نقطة الألم:** 🔴 الثقة في نضافة وجودة أكل البيت
-- **اللي هنبنيه:** 🟢 شارة أسرة موثّقة، صور حقيقية، تقييمات مشترين فعليين
-- **نقيس النجاح بـ:** إضافة للسلة %
-- **المشاعر:** متشككة
+| # | Step | Details | Screen | Risk and fix |
+|---|------|---------|--------|--------------|
+| 1 | Review family applications | Approve or reject with a reason | Families | Forged documents → manual check and private file storage |
+| 2 | Review products | Publish or return with a note | Products | |
+| 3 | Monitor orders | All child orders | Orders | |
+| 4 | Resolve an issue or refund | Refund and reverse the commission | Issues | |
+| 5 | Approve payouts | Transfer and record the reference | Payouts | The same money withdrawn twice → ledger entry the moment it is requested |
+| 6 | Review the numbers | Sales, commission, tax | Reports | |
 
-### 4. الشراء
+## Open questions
 
-- **بتعمل إيه:** تضيف من أكتر من أسرة وتدفع
-- **فين:** السلة، الدفع
-- **بتفكر في إيه:** «ليه الشحن اتحسب مرتين؟»
-- **نقطة الألم:** 🔴 مصاريف شحن لكل أسرة بتفاجئها في الآخر
-- **اللي هنبنيه:** 🟢 الشحن لكل أسرة ظاهر من صفحة المنتج، ودفع بمدى وApple Pay
-- **نقيس النجاح بـ:** إتمام الدفع %
-- **المشاعر:** قلقانة من الشحن
-
-### 5. الانتظار
-
-- **بتعمل إيه:** تستنى وتتابع حالة الطلب
-- **فين:** طلباتي، إشعارات واتساب وإيميل
-- **بتفكر في إيه:** «ليه جزء وصل وجزء لأ؟»
-- **نقطة الألم:** 🔴 طلب واحد بيوصل على دفعات
-- **اللي هنبنيه:** 🟢 حالة لكل أسرة، وإشعار عند كل خطوة
-- **نقيس النجاح بـ:** توصيل في الميعاد %
-- **المشاعر:** مستنية
-
-### 6. الاستلام والتقييم
-
-- **بتعمل إيه:** تستلم، وتجرب، وتقيّم
-- **فين:** طلباتي ← التقييم
-- **بتفكر في إيه:** «طعمه زي بيت أمي»
-- **نقطة الألم:** 🔴 لو فيه مشكلة مش عارفة تكلم مين
-- **اللي هنبنيه:** 🟢 زرار «فيه مشكلة» على كل طلب
-- **نقيس النجاح بـ:** نسبة التقييم ومتوسط النجوم
-- **المشاعر:** مبسوطة
-
-### 7. الرجوع
-
-- **بتعمل إيه:** ترجع تطلب أو تهادي حد
-- **فين:** المفضلة، إعادة الطلب
-- **بتفكر في إيه:** «أطلب لعزومة الجمعة الجاية»
-- **نقطة الألم:** 🔴 بتنسى اسم الأسرة
-- **اللي هنبنيه:** 🟢 متابعة الأسرة، وإعادة الطلب بضغطة
-- **نقيس النجاح بـ:** شراء تاني خلال 60 يوم
-- **المشاعر:** بترجع تاني
-
-
-## 2. رحلة الأسرة البائعة
-
-**الشخصية: أم فهد، 45 سنة، الرياض.** بتعمل معمول وكليجا من 20 سنة، وبتبيع على واتساب ومعارفها. **عايزة:** طلبات ثابتة، ودفع مضمون، ومتضيّعش وقتها في الردود. **قلقانة من:** التقنية المعقدة، وتأخير الفلوس.
-
-### 1. تعرف بنَوْل
-
-- **بتعمل إيه:** تسمع عن نَوْل من جروب أو جمعية أو إعلان
-- **فين:** واتساب، جمعيات، إنستجرام ← صفحة «انضمي لنَوْل»
-- **بتفكر في إيه:** «هياخدوا كام مني؟»
-- **نقطة الألم:** 🔴 العمولة ومكسبها مش واضحين
-- **اللي هنبنيه:** 🟢 حاسبة أرباح بسيطة وعمولة واضحة
-- **نقيس النجاح بـ:** طلبات تسجيل من كل قناة
-- **المشاعر:** فضول
-
-### 2. التسجيل
-
-- **بتعمل إيه:** تملا بيانات المتجر وترفع الهوية ووثيقة العمل الحر
-- **فين:** خطوات التسجيل
-- **بتفكر في إيه:** «يعني إيه وثيقة عمل حر؟»
-- **نقطة الألم:** 🔴 مستندات كتير وكلام تقني
-- **اللي هنبنيه:** 🟢 خطوات قصيرة، شرح لكل مستند، وتكمّل بعدين
-- **نقيس النجاح بـ:** نسبة إتمام التسجيل
-- **المشاعر:** متلخبطة
-
-### 3. المراجعة
-
-- **بتعمل إيه:** تستنى قبول الطلب
-- **فين:** حالة الطلب، إشعار
-- **بتفكر في إيه:** «اتقبلت ولا لأ؟»
-- **نقطة الألم:** 🔴 مش عارفة الطلب وصل لفين
-- **اللي هنبنيه:** 🟢 حالة واضحة ومدة مراجعة معلنة
-- **نقيس النجاح بـ:** وقت المراجعة
-- **المشاعر:** قلقانة
-
-### 4. تجهيز المتجر
-
-- **بتعمل إيه:** ترفع منتجاتها بالصور والأسعار والمدن
-- **فين:** منتجاتي (من الموبايل)
-- **بتفكر في إيه:** «الصورة مش حلوة زي الحقيقة»
-- **نقطة الألم:** 🔴 التصوير والكتابة صعبين عليها
-- **اللي هنبنيه:** 🟢 رفع من الموبايل، دليل تصوير، قوالب وصف
-- **نقيس النجاح بـ:** أول منتج منشور خلال أسبوع
-- **المشاعر:** بتتعلم
-
-### 5. أول طلب
-
-- **بتعمل إيه:** يجيلها طلب، تجهّزه وتشحنه
-- **فين:** طلباتي، إشعار واتساب
-- **بتفكر في إيه:** «لازم أسلّم في الميعاد»
-- **نقطة الألم:** 🔴 تفوّت الإشعار أو تتلخبط في الشحن
-- **اللي هنبنيه:** 🟢 إشعار واتساب، وزرار «اتشحن» واحد
-- **نقيس النجاح بـ:** طلبات اتشحنت في الميعاد %
-- **المشاعر:** فرحانة بأول طلب
-
-### 6. القبض
-
-- **بتعمل إيه:** تشوف رصيدها وتطلب سحب
-- **فين:** محفظتي
-- **بتفكر في إيه:** «فلوسي فين؟»
-- **نقطة الألم:** 🔴 مش فاهمة فترة الحجز
-- **اللي هنبنيه:** 🟢 رصيد متاح ورصيد محجوز وتاريخ إتاحة كل مبلغ
-- **نقيس النجاح بـ:** مدة صرف الفلوس
-- **المشاعر:** مستنية فلوسها
-
-### 7. النمو
-
-- **بتعمل إيه:** تتابع التقييمات وتزوّد منتجاتها
-- **فين:** لوحة الأسرة، التقارير
-- **بتفكر في إيه:** «إيه أكتر حاجة بتتباع؟»
-- **نقطة الألم:** 🔴 مش عارفة تحسّن إزاي
-- **اللي هنبنيه:** 🟢 أكتر منتج مبيعاً، والتقييمات، ونصايح
-- **نقيس النجاح بـ:** أسر نشطة كل شهر
-- **المشاعر:** واثقة وبتكبر
-
-
-## 3. فريق نَوْل
-
-| # | الخطوة | التفاصيل | الشاشة | الخطر والحل |
-|---|--------|----------|--------|-------------|
-| 1 | يراجع طلبات الأسر | قبول أو رفض بسبب | الأسر | مستندات مزوّرة ← تحقق يدوي وتخزين خاص للملفات |
-| 2 | يراجع المنتجات | نشر أو إرجاع بملاحظة | المنتجات | |
-| 3 | يتابع الطلبات | كل الطلبات الفرعية | الطلبات | |
-| 4 | يحل مشكلة أو استرجاع | استرجاع وعكس العمولة | المشاكل | |
-| 5 | يوافق على السحب | يحوّل ويسجّل المرجع | السحوبات | سحب نفس الفلوس مرتين ← قيد في الدفتر لحظة الطلب |
-| 6 | يشوف الأرقام | مبيعات، عمولة، ضريبة | التقارير | |
-
-## أسئلة مفتوحة
-
-- طريقة الدفع الأساسية وقت الإطلاق؟
-- الأسرة بتشحن بنفسها، ولا نتفق مع شركة شحن؟
-- مدة مراجعة طلب الأسرة المستهدفة؟
+- Main payment method at launch?
+- Does the family ship herself, or do we partner with a shipping company?
+- Target review time for a family application?

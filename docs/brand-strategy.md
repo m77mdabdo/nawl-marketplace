@@ -1,218 +1,218 @@
 # Nawl brand strategy
 
-Dec 17, 2026 · @mhmd abdo
+Dec 17, 2026 · Mohamed Abdo
 
-## أساس البراند
+## Brand foundation
 
-نَوْل سوقٌ عربي يجمع صنعة البيوت العربية في مكان واحد، ويعامل ما تصنعه الأسرة كحِرفة لها قيمة، لا كمنتج "بيتي" رخيص.
+Nawl is an Arab marketplace that brings the crafts of Arab homes together in one place, and treats what a family makes as a craft with real value, not as a cheap "home-made" product.
 
-**الغاية (Purpose)**\
-أن تكسب كل أسرة عربية رزقها من صنعة يدها، بكرامة، ومن بيتها.
+**Purpose**\
+Every Arab family can earn its living from the work of its own hands, with dignity, from home.
 
-**الرؤية (Vision)**\
-أن يصبح نَوْل البيت الأول للصنعة اليدوية والبيتية في الوطن العربي: حين يبحث أحد عن شيء "معمول باليد"، يبدأ من نَوْل.
+**Vision**\
+Nawl becomes the first home for handmade and home-made goods in the Arab world: when someone looks for something "made by hand", they start at Nawl.
 
-**المهمة (Mission)**\
-نعطي الأسرة المنتجة متجرًا محترمًا وأدوات بيع سهلة وطريقًا آمنًا لاستلام مالها، ونعطي المشتري ثقة بأن ما يشتريه أصيل ومصنوع بإتقان.
+**Mission**\
+We give productive families a respectable store, simple selling tools and a safe way to receive their money, and we give buyers confidence that what they buy is authentic and well made.
 
-**القيم**
+**Values**
 
-| القيمة | معناها في نَوْل | كيف تظهر في المنتج |
+| Value | What it means at Nawl | How it shows in the product |
 | --- | --- | --- |
-| الأصالة | كل منتج له صانع حقيقي وقصة | صفحة لكل أسرة تحكي قصتها، ومراجعة لكل منتج قبل نشره |
-| الأمانة | المال والبيانات في أمان، والحساب واضح | سجل مالي لا يُعدَّل، وعمولة معلنة، وتوضيح كل ريال |
-| الإتقان | الجودة قبل الكمية | معايير صور ووصف، وتقييمات من مشترين فعليين فقط |
-| الكرامة | الأسرة شريك لا "حالة" | لغة احترام، لا شفقة، وأدوات احترافية مثل أي تاجر |
-| القُرب | نَوْل يشبه أهل البيت | لغة دافئة، ودعم سريع على الجوال |
+| Authenticity | Every product has a real maker and a story | A page for every family that tells its story, and a review of every product before it is published |
+| Trust | Money and data are safe, and the accounts are clear | An append-only financial ledger, a published commission, and every riyal explained |
+| Craftsmanship | Quality before quantity | Photo and description standards, and reviews from verified buyers only |
+| Dignity | The family is a partner, not a "case" | Respectful language, no pity, and professional tools like any merchant |
+| Closeness | Nawl feels like the people of the house | Warm language and fast support on mobile |
 
-## الجمهور
+## Audience
 
-نَوْل يخدم جمهورين في وقت واحد، ولا ينجح إلا إذا كسب الاثنين: الأسرة التي تصنع، والمشتري الذي يبحث عن الأصيل. النطاق هو الوطن العربي، مع إطلاق تدريجي دولة بعد دولة.
+Nawl serves two audiences at once, and only succeeds if it wins both: the family that makes, and the buyer who looks for the authentic. The scope is the Arab world, launched one country at a time.
 
-**الصانعون (البائعون)**
+**Makers (vendors)**
 
-| الشخصية | من هي | ما تريده | ما يقلقها |
+| Persona | Who she is | What she wants | What worries her |
 | --- | --- | --- | --- |
-| أم فهد، 45 سنة، الرياض | تصنع المعمول والكليجا منذ 20 سنة، وتبيع عبر واتساب والمعارف | طلبات ثابتة، ودفع مضمون، وأن لا تضيّع وقتها في الردود | التقنية المعقدة، وتأخر الفلوس، والعملاء الذين لا يدفعون |
-| نور، 29 سنة، عمّان | خريجة فنون تصنع خزفًا وتطريزًا فلسطينيًا، وتبيع على إنستغرام | جمهور خارج مدينتها، وصفحة متجر تليق بشغلها | أن يُعامَل شغلها كبضاعة رخيصة، وعمولة عالية |
-| أبو سالم، 55 سنة، القاهرة | يصنع أعمال خشب وأرابيسك في ورشة منزلية مع أولاده | بيع للخليج بسعر أفضل من السوق المحلي | الشحن الدولي، وتحويل العملة |
+| Umm Fahd, 45, Riyadh | Has made ma'amoul and kleija for 20 years, sells through WhatsApp and word of mouth | Steady orders, guaranteed payment, and not wasting her time on replies | Complicated technology, late money, and customers who don't pay |
+| Noor, 29, Amman | Art graduate who makes ceramics and Palestinian embroidery, sells on Instagram | An audience outside her city, and a store page worthy of her work | Her work being treated as cheap goods, and a high commission |
+| Abu Salem, 55, Cairo | Makes woodwork and arabesque in a home workshop with his sons | Selling to the Gulf at a better price than the local market | International shipping and currency conversion |
 
-**المشترون**
+**Buyers**
 
-| الشخصية | من هي | ما تريده | ما يقلقها |
+| Persona | Who she is | What she wants | What worries her |
 | --- | --- | --- | --- |
-| ريم، 34 سنة، جدة | موظفة وأم، تشتري هدايا ومناسبات | شيء مميز وأصيل، وتوصيل في الموعد | جودة غير مضمونة، وصور لا تشبه الحقيقة |
-| خالد، 27 سنة، دبي | مغترب يحب منتجات بلده | يجد طعم البيت وصنعة بلده وهو بعيد | الشحن الدولي البطيء أو المكلف |
-| سارة، 40 سنة، الكويت | مهتمة بالتراث والديكور اليدوي | قطع فريدة لها قصة | القطع المقلدة أو المصنوعة في مصنع |
+| Reem, 34, Jeddah | Working mother, buys gifts and food for occasions | Something special and authentic, delivered on time | Unreliable quality, and photos that don't look like the real thing |
+| Khaled, 27, Dubai | Expat who loves products from home | The taste of home and his country's crafts while far away | Slow or expensive international shipping |
+| Sara, 40, Kuwait | Interested in heritage and handmade décor | Unique pieces with a story | Imitations or factory-made pieces |
 
-**ما يجمع الجمهورين:** الثقة. الصانع يريد ضمان حقه، والمشتري يريد ضمان ما يشتريه. كل قرار في نَوْل، من التصميم إلى الكود، يُقاس بسؤال: هل يزيد الثقة؟
+**What both audiences share:** trust. The maker wants her rights guaranteed, and the buyer wants what she buys guaranteed. Every decision at Nawl, from design to code, is measured by one question: does it increase trust?
 
-*ملاحظة:* هذه الشخصيات افتراضية لتوجيه التصميم. يُستحسن مقابلة 5 أسر و5 مشترين حقيقيين قبل التصميم النهائي للتأكد منها.
+*Note:* these personas are assumptions to guide the design. Interview 5 real families and 5 real buyers before the final design to confirm them.
 
-## التموضع
+## Positioning
 
-المنصات الموجودة إما تركز على المصممين والعلامات، أو تخدم أسر دولة واحدة. نَوْل يأخذ الخانة الفارغة: الأسر المنتجة، بكل أنواع صنعتها، على مستوى الوطن العربي.
+Existing platforms either focus on designers and brands, or serve the families of a single country. Nawl takes the empty space: productive families, across every kind of home craft, at the scale of the Arab world.
 
-*Diagram: نَوْل يملأ خانة فارغة: أسر منزلية على مستوى الوطن العربي (خريطة التموضع · نَوْل والمنافسون في المنطقة)*
+*Diagram: Nawl fills an empty space: home-based families across the Arab world (positioning map · Nawl and competitors in the region).*
 
-المواضع تقريبية، مأخوذة من الوصف المنشور لكل منصة، وليست قياسًا لحجمها.
+Positions are approximate, taken from each platform's published description, and are not a measure of size.
 
-**بماذا يختلف نَوْل**
+**What makes Nawl different**
 
-1. **الأسرة هي البطلة:** كل منتج مرتبط باسم وقصة ومكان، لا بمجرد متجر.
-2. **كل صنعة البيت في مكان واحد:** أكل، حِرف، عطور، ملابس.
-3. **الثقة المالية:** سجل مالي محسوب بالهللة وعمولة معلنة للأسرة من أول يوم.
-4. **مبني للجوال:** الأسرة تدير متجرها كله من هاتفها.
+1. **The family is the hero:** every product is tied to a name, a story and a place, not just a store.
+2. **All home crafts in one place:** food, crafts, perfume, clothing.
+3. **Financial trust:** a ledger calculated to the halala, and a commission published to the family from day one.
+4. **Built for mobile:** the family runs her whole store from her phone.
 
-**مصادر:** [Naseej (WEF)](https://weforum.org/videos/naseej-online-marketplace-saudi-arabia) · [Artistia (Zawya)](https://www.zawya.com/en/business/artistia-is-crafting-a-creative-ecommerce-story-for-the-middle-east-j78n69n8) · [Al Bon (The National)](https://www.thenationalnews.com/lifestyle/home/2021/08/03/al-bon-hidden-gems-of-arab-design-now-available-on-new-online-store) · [Yadawi (App Store)](https://apps.apple.com/us/app/yadawi-handmade-goods/id1612451870) · [سفرة البيت (OpenSooq)](https://sa.opensooq.com/en/search/281604632)
+**Sources:** [Naseej (WEF)](https://weforum.org/videos/naseej-online-marketplace-saudi-arabia) · [Artistia (Zawya)](https://www.zawya.com/en/business/artistia-is-crafting-a-creative-ecommerce-story-for-the-middle-east-j78n69n8) · [Al Bon (The National)](https://www.thenationalnews.com/lifestyle/home/2021/08/03/al-bon-hidden-gems-of-arab-design-now-available-on-new-online-store) · [Yadawi (App Store)](https://apps.apple.com/us/app/yadawi-handmade-goods/id1612451870) · [Sufrat Al-Bait (OpenSooq)](https://sa.opensooq.com/en/search/281604632)
 
-## الشخصية
+## Personality
 
-نَوْل هو **الحِرَفي الحكيم**: يعرف قيمة الصنعة، ويحكي قصتها بهدوء، ولا يرفع صوته ليبيع.
+Nawl is **the wise craftsman**: knows the value of craft, tells its story calmly, and never raises its voice to sell.
 
-**النموذج (Archetype):** الصانع (The Creator) مع لمسة من الحكيم (The Sage). الصانع لأن الصنعة هي القلب، والحكيم لأن نَوْل يحفظ التراث وينقله.
+**Archetype:** The Creator with a touch of The Sage. The Creator because craft is the heart; the Sage because Nawl preserves heritage and passes it on.
 
-**أربع صفات**
+**Four traits**
 
-| نَوْل… | وليس… |
+| Nawl is… | Not… |
 | --- | --- |
-| أصيل | فولكلوري أو متحفي جامد |
-| دافئ | عاطفي مبالغ أو يستدر الشفقة |
-| راقٍ وهادئ | فاخر متعالٍ أو بعيد عن الناس |
-| موثوق ومنظم | بيروقراطي أو بارد |
+| Authentic | Folkloric or museum-stiff |
+| Warm | Over-sentimental or pity-seeking |
+| Refined and calm | Arrogantly luxurious or distant |
+| Reliable and organised | Bureaucratic or cold |
 
-**اختبار سريع لأي محتوى:** لو قرأته جدّتك ستفهمه وتبتسم، ولو قرأه مصمم محترف لن يجد فيه شيئًا رخيصًا.
+**Quick test for any content:** if your grandmother read it she would understand and smile, and if a professional designer read it he would find nothing cheap in it.
 
-## نبرة الكلام
+## Tone of voice
 
-نَوْل يتكلم بعربية بيضاء واضحة يفهمها كل العرب: فصحى خفيفة بلا تقعّر، وكلمات من البيت والسوق، ومن غير لهجة دولة بعينها.
+Nawl speaks a clear, neutral Arabic that every Arab understands: light Modern Standard Arabic without pomposity, with words from the home and the market, and no single country's dialect.
 
-**القواعد**
+**Rules**
 
-- جمل قصيرة، وفعل في أول الجملة: «اطلبي الآن» لا «يمكنكم القيام بالطلب».
-- نسمّي الصانع باسمه دائمًا: «صنعته أم فهد في الرياض» لا «منتج من البائع».
-- كلمات الصنعة بدل كلمات التجارة الباردة: «صنعة، يد، نسج، خيط» بدل «SKU، مخزون، وحدات».
-- لا مبالغة ولا علامات تعجب متتالية ولا «أفضل وأرخص».
-- لا نستخدم لغة الشفقة: الأسرة صانعة محترفة، لا «حالة» تحتاج دعمًا.
-- الإنجليزية في الواجهة الإنجليزية فقط؛ لا نخلط اللغتين في جملة واحدة.
+- Short sentences that start with the verb: «اطلبي الآن» ("Order now"), not "You may proceed to place an order".
+- Always name the maker: "Made by Umm Fahd in Riyadh", not "a product from the seller".
+- Craft words instead of cold retail words: craft, hand, weave, thread, instead of SKU, stock, units.
+- No exaggeration, no repeated exclamation marks, no "best and cheapest".
+- No pity language: the family is a professional maker, not a "case" that needs support.
+- English only in the English interface; never mix the two languages in one sentence.
 
-**النبرة حسب الموقف**
+**Tone by situation**
 
-| الموقف | النبرة | مثال |
+| Situation | Tone | Example (English rendering) |
 | --- | --- | --- |
-| ترحيب بصانعة جديدة | دافئة ومحترِمة | «أهلًا بكِ في نَوْل يا أم فهد. صنعتكِ لها بيت هنا.» |
-| تأكيد طلب | واضحة ومطمئنة | «وصل طلبكِ لثلاث أسر. ستصلكِ رسالة عند شحن كل جزء.» |
-| خطأ في الدفع | هادئة وعملية | «لم يكتمل الدفع، ولم يُخصم أي مبلغ. جرّبي بطاقة أخرى.» |
-| رفض منتج | صريحة ولطيفة | «نحتاج صورة أوضح للمنتج قبل نشره. هذه نصائح سريعة للتصوير.» |
-| تحويل أرباح | احتفالية بهدوء | «حُوّل 1,240 ريالًا إلى حسابكِ. صنعة يدكِ وصلت.» |
+| Welcoming a new maker | Warm and respectful | "Welcome to Nawl, Umm Fahd. Your craft has a home here." |
+| Order confirmation | Clear and reassuring | "Your order reached three families. You'll get a message as each part ships." |
+| Payment error | Calm and practical | "The payment didn't go through, and nothing was charged. Try another card." |
+| Product rejected | Honest and kind | "We need a clearer photo before we publish this product. Here are some quick photo tips." |
+| Payout sent | Quietly celebratory | "1,240 SAR was transferred to your account. The work of your hands has arrived." |
 
-*الأرقام في الأمثلة توضيحية فقط.*
+*Numbers in the examples are illustrative only.*
 
-## الرسائل
+## Messaging
 
-الرسالة المحورية: **كل ما في نَوْل مصنوع بيد أسرة عربية حقيقية، ومالك ومالها في أمان.**
+Core message: **everything on Nawl is made by the hands of a real Arab family, and your money and theirs is safe.**
 
-**خيارات التاجلاين**
+**Tagline options**
 
-| التاجلاين | الإحساس | ملاحظة |
+| Tagline | Feeling | Note |
 | --- | --- | --- |
-| **صنعة البيوت العربية** | واضح وجامع | الترشيح الأول: يقول ما هو نَوْل في ثلاث كلمات |
-| منسوجٌ بأيدي أهلنا | دافئ وتراثي | قوي في الإعلانات والقصص |
-| من يدٍ إلى يد | بسيط وإنساني | يعمل جيدًا بالإنجليزية: Hand to hand |
-| لكل صنعة قصة | سردي | مناسب لصفحات الأسر |
+| **صنعة البيوت العربية** (Handmade in Arab homes) | Clear and inclusive | First choice: says what Nawl is in three words |
+| منسوجٌ بأيدي أهلنا (Woven by our people's hands) | Warm and traditional | Strong in ads and stories |
+| من يدٍ إلى يد (Hand to hand) | Simple and human | Works well in English |
+| لكل صنعة قصة (Every craft has a story) | Narrative | Suits family pages |
 
-**الإنجليزية:** Nawl — Handmade in Arab homes.
+**English:** Nawl — Handmade in Arab homes.
 
-**التعريف في جملتين (Elevator pitch)**\
-نَوْل سوق عربي لما تصنعه البيوت: أكل وحلويات، تطريز وفخار، عطور وملابس. نعطي كل أسرة متجرًا ودخلًا آمنًا، ونعطي المشتري صنعة أصيلة يعرف من صنعها.
+**Elevator pitch**\
+Nawl is an Arab marketplace for what homes make: food and sweets, embroidery and pottery, perfume and clothing. We give every family a store and a safe income, and we give buyers authentic craft from a maker they know.
 
-**رسائل لكل جمهور**
+**Messages by audience**
 
-| الجمهور | ما يسمعه منا | الدليل الذي نقدمه |
+| Audience | What they hear from us | The proof we offer |
 | --- | --- | --- |
-| الأسرة المنتجة | «افتحي متجرك في دقائق، وفلوسك محفوظة ومحسوبة بالهللة» | لوحة أرباح واضحة، وعمولة معلنة، وسحب بلا تعقيد |
-| المشتري | «اشترِ من أكثر من أسرة بدفعة واحدة، واعرف من صنع ما تشتريه» | قصة كل أسرة، وتقييمات من مشترين فعليين فقط |
-| المغترب | «طعم البيت وصنعة بلدك، أينما كنت» | شحن بين الدول العربية (المرحلة الثانية) |
-| الشركاء والجهات الداعمة | «منصة تحوّل المهارة المنزلية إلى دخل منظم وقابل للقياس» | أرقام الأسر والمبيعات بعد الإطلاق |
+| Productive family | "Open your store in minutes; your money is safe and counted to the halala" | A clear earnings dashboard, a published commission, simple payouts |
+| Buyer | "Buy from several families in one payment, and know who made what you buy" | Every family's story, and reviews from verified buyers only |
+| Expat | "The taste of home and your country's crafts, wherever you are" | Shipping between Arab countries (phase two) |
+| Partners and supporting bodies | "A platform that turns home skills into organised, measurable income" | Family and sales figures after launch |
 
-## قصة الاسم ونظام التسمية
+## Name story and naming system
 
-النَّوْل هو الأداة التي تُنسج عليها الأقمشة والسجاد باليد في البيوت العربية منذ قرون. كل خيط وحده ضعيف، لكن على النول تتشابك الخيوط فتصير قطعة متينة. وهذه فكرة نَوْل: آلاف الأسر، كل أسرة خيط، والمنصة هي النول الذي يجمعها.
+The nawl (نَوْل) is the loom on which fabric and carpets have been woven by hand in Arab homes for centuries. A single thread is weak, but on the loom the threads interlace into a strong piece. That is Nawl's idea: thousands of families, each family a thread, and the platform is the loom that brings them together.
 
-**كيف يُكتب:** نَوْل بالتشكيل في الشعار والعناوين الكبيرة، و«نول» بدونه في النصوص. بالإنجليزية: Nawl، والنطق: nowl.
+**How it's written:** نَوْل with diacritics in the logo and large headings, and «نول» without them in body text. In English: Nawl, pronounced *nowl*.
 
-**نظام التسمية:** أسماء أجزاء المنصة مأخوذة من عالم النسيج، بشرط أن تبقى مفهومة فورًا. الاسم الواضح يأتي أولًا، والاسم المميز يُستخدم فقط حيث يضيف معنى.
+**Naming system:** the names of the platform's parts come from the world of weaving, as long as they stay instantly clear. The clear name comes first; the distinctive name is used only where it adds meaning.
 
-| الجزء | الاسم في الواجهة | لماذا |
+| Part | Name in the interface | Why |
 | --- | --- | --- |
-| متجر الأسرة | متجر (مع اسم الأسرة) | الوضوح أهم من الطرافة هنا |
-| لوحة تحكم البائع | مَشغَلي | كلمة مألوفة للأسر المنتجة وتعني ورشتي |
-| قسم القصص والمقالات | حكايا النَّوْل | يربط القصص بالاسم |
-| مجموعات مختارة | غُرَز | الغرزة وحدة النسيج، والمجموعة اختيار دقيق |
-| برنامج الأسر المميزة | الخيط الذهبي | شارة تقدير للأسر الأعلى جودة |
-| النشرة البريدية | من النَّوْل | خفيف وقريب |
+| Family store | Store (with the family's name) | Clarity matters more than wit here |
+| Vendor dashboard | مَشغَلي (My workshop) | A familiar word for productive families |
+| Stories and articles | حكايا النَّوْل (Tales of the loom) | Ties the stories to the name |
+| Curated collections | غُرَز (Stitches) | A stitch is the unit of weaving; a collection is a careful pick |
+| Top families programme | الخيط الذهبي (The golden thread) | A badge of recognition for the highest-quality families |
+| Newsletter | من النَّوْل (From the loom) | Light and close |
 
-الأسماء الأساسية (السلة، الطلبات، الدفع، الحساب) تبقى كما يعرفها الناس، ولا نخترع لها أسماء.
+Core names (cart, orders, checkout, account) stay as people know them; we don't invent names for them.
 
-## الاتجاه البصري
+## Visual direction
 
-الاتجاه: **نسيج يدوي على ضوء طبيعي**. ألوان الصوف والصبغات الطبيعية، وهندسة النسيج العربي التقليدي (مثل السدو) كعنصر هادئ، لا كزخرفة صاخبة. هذا موجز للمرحلة الثانية (Design System)، والقيم النهائية تُحسم هناك.
+Direction: **handwoven textile in natural light**. The colours of wool and natural dyes, and the geometry of traditional Arab weaving (such as Sadu) as a calm element, not loud decoration. This was the brief for phase two (design system); final values are set there.
 
-**الألوان المقترحة**
+**Proposed colours**
 
-| الاسم | الدور | اللون المبدئي |
+| Name | Role | Initial colour |
 | --- | --- | --- |
-| صوف | الخلفية الأساسية | `#F6F1E7` |
-| رمل | الأسطح والفواصل | `#E8DECB` |
-| كُحل | النصوص | `#2B2622` |
-| فُوّة (صبغة الفوّة الحمراء) | الأزرار واللون المميز | `#9E4F36` |
-| زيتون | اللون الثانوي والنجاح | `#6A7150` |
-| نيلة | الروابط والمعلومات | `#3A4A68` |
+| Wool (صوف) | Main background | `#F6F1E7` |
+| Sand (رمل) | Surfaces and dividers | `#E8DECB` |
+| Kohl (كُحل) | Text | `#2B2622` |
+| Fuwwa (madder red dye) | Buttons and the accent colour | `#9E4F36` |
+| Olive (زيتون) | Secondary colour and success | `#6A7150` |
+| Nila (indigo) | Links and information | `#3A4A68` |
 
-القاعدة: الخلفيات فاتحة ودافئة، ولون واحد مميز (الفُوّة) في كل شاشة. كل الألوان تُختبر على تباين WCAG AA قبل اعتمادها.
+Rule: light, warm backgrounds and one accent colour (fuwwa) per screen. Every colour is checked for WCAG AA contrast before it is approved.
 
-**الخطوط**
+**Typography**
 
-- العناوين: خط كوفي هندسي (مثل Reem Kufi)، لأن الكوفي المربع مبني على شبكة تشبه شبكة النول.
-- النصوص: خط عربي واضح للقراءة الطويلة على الجوال (مثل IBM Plex Sans Arabic أو Readex Pro).
-- اللاتيني: خط يتناسق مع العربي من نفس العائلة قدر الإمكان.
+- Headings: a geometric Kufi typeface (such as Reem Kufi), because square Kufi is built on a grid that resembles the loom's grid.
+- Body: a clear Arabic typeface for long reading on mobile (such as IBM Plex Sans Arabic or Readex Pro).
+- Latin: a typeface that matches the Arabic, from the same family where possible.
 
-**الصور**
+**Photography**
 
-- أيدٍ تعمل، خامات، وتفاصيل قريبة، في ضوء نهار طبيعي.
-- الأسر الحقيقية وورشها، لا صور مخزنة لعارضين.
-- خلفيات محايدة (كتان، خشب، حجر) تُبرز المنتج.
+- Working hands, materials and close details, in natural daylight.
+- Real families and their workshops, not stock photos of models.
+- Neutral backgrounds (linen, wood, stone) that let the product stand out.
 
-**أفكار الشعار (للمرحلة الثانية)**
+**Logo ideas (for phase two)**
 
-> **تحديث:** الشعار النهائي اعتُمد: علامة «نول» بخط عربي انسيابي داخل مربع بني، وتحتها NAWL. التفاصيل في [`brand/brand-book.md`](../brand/brand-book.md) والملفات في [`brand/logo-pack`](../brand/logo-pack).
+> **Update:** the final logo is approved: the word «نول» in flowing Arabic calligraphy inside a brown square, with NAWL underneath. Details in [`brand/brand-book.md`](../brand/brand-book.md) and files in [`brand/logo-pack`](../brand/logo-pack).
 
-1. **كلمة نَوْل بالكوفي المربع** مبنية على شبكة خيوط، والتشكيل (الفتحة والسكون) كعُقد صغيرة في النسيج.
-2. **حرف النون من خيطين متشابكين** (سدى ولُحمة)، يصلح كأيقونة للتطبيق.
-3. **شريط هندسي رفيع** مستوحى من النسيج التقليدي، يُستخدم كعنصر هوية في الحواف والتغليف والإعلانات.
+1. **نَوْل in square Kufi** built on a thread grid, with the diacritics as small knots in the weave.
+2. **The letter noon from two interlaced threads** (warp and weft), usable as an app icon.
+3. **A thin geometric band** inspired by traditional weaving, used as an identity element on edges, packaging and ads.
 
-**الأيقونات والعناصر:** خطوط رفيعة بسماكة 1.5 بكسل وأطراف مربعة، وزوايا ناعمة صغيرة، وحركة هادئة تحترم `prefers-reduced-motion`.
+**Icons and elements:** thin 1.5 px strokes with square ends, small soft corners, and calm motion that respects `prefers-reduced-motion`.
 
-## أثر نطاق الوطن العربي على المنتج والتقنية
+## What an Arab-world scope means for product and technology
 
-التوصية: **معمارية متعددة الدول من اليوم الأول، وإطلاق فعلي في دولة واحدة أولًا.** التصميم التقني الحالي مبني على السعودية والريال فقط، وهذه التغييرات تدخل في المرحلة الخامسة (تحديث الـSystem Design).
+Recommendation: **a multi-country architecture from day one, with the real launch in one country first.** The current technical design is built for Saudi Arabia and the riyal only; these changes go into phase five (system design update).
 
-| الموضوع | القرار المقترح |
+| Topic | Proposed decision |
 | --- | --- |
-| الدول | جدول دول مفعّلة؛ كل أسرة مرتبطة بدولة واحدة، والإطلاق دولة بعد دولة |
-| العملة | كل أسرة تسعّر بعملة دولتها، والمبالغ تُخزّن بأصغر وحدة (هللة، قرش، فلس) مع كود العملة، والسجل المالي بعملة الأسرة |
-| السلة | في المرحلة الأولى السلة من أسر دولة واحدة وبعملة واحدة؛ الشراء بين الدول مرحلة ثانية |
-| الأكل | يُباع داخل دولة الأسرة فقط (صلاحية وجمارك)، والحِرف والملابس يمكن شحنها دوليًا لاحقًا |
-| الضريبة | قواعد ضريبية لكل دولة في إعدادات مستقلة لا في الكود |
-| الدفع | طبقة بوابات دفع قابلة للتبديل حسب الدولة (مثلًا Moyasar أو Tap في الخليج، Paymob في مصر) |
-| اللغة | العربية أساسية + الإنجليزية، وتنسيق الأرقام والتواريخ حسب الدولة |
-| القانون | شروط وخصوصية ومستندات أسر تختلف باختلاف الدولة، وتحتاج مراجعة قانونية محلية قبل تفعيل أي دولة |
+| Countries | A table of enabled countries; every family belongs to one country, launched country by country |
+| Currency | Each family prices in her country's currency; amounts are stored in the smallest unit (halala, piastre, fils) with the currency code, and the ledger is in the family's currency |
+| Cart | In phase one the cart holds families from one country in one currency; cross-border buying is phase two |
+| Food | Sold only inside the family's country (shelf life and customs); crafts and clothing can ship internationally later |
+| Tax | Tax rules per country in separate settings, not in code |
+| Payments | A swappable payment-gateway layer per country (for example Moyasar or Tap in the Gulf, Paymob in Egypt) |
+| Language | Arabic first plus English, with number and date formats per country |
+| Legal | Terms, privacy and family documents differ by country and need local legal review before any country is enabled |
 
-## قرارات مفتوحة
+## Open decisions
 
-- [ ] التاجلاين النهائي (المقترح: «صنعة البيوت العربية»).
-- [ ] دولة الإطلاق الأولى (المقترح: السعودية، لأنك موجود فيها وتعرف سوقها).
-- [x] الشعار: علامة «نول» داخل مربع + NAWL (انظر brand/brand-book.md).
-- [ ] الخطوط النهائية بعد تجربتها على شاشات حقيقية.
-- [ ] التحقق من الشخصيات بمقابلات مع أسر ومشترين حقيقيين.
-- [ ] الدومين وتسجيل العلامة التجارية.
+- [ ] Final tagline (proposed: «صنعة البيوت العربية», Handmade in Arab homes).
+- [ ] First launch country (proposed: Saudi Arabia).
+- [x] Logo: the «نول» mark in a square + NAWL (see brand/brand-book.md).
+- [ ] Final typefaces after testing on real screens.
+- [ ] Validate the personas through interviews with real families and buyers.
+- [ ] Domain and trademark registration.

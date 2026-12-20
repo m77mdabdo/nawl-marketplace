@@ -52,10 +52,10 @@ Full details: [docs/system-design.md](docs/system-design.md).
 ```
 docs/
   system-design.md     architecture, data model, flows, REST API, security, performance, task backlog
-  user-journeys.md     buyer, vendor and team journeys with risks and screens (Arabic)
-  brand-strategy.md    audience, positioning, personality, voice, messaging (Arabic)
+  user-journeys.md     buyer, vendor and team journeys with risks and screens
+  brand-strategy.md    audience, positioning, personality, voice, messaging
 brand/
-  brand-book.md        visual identity rules (Arabic)
+  brand-book.md        visual identity rules
   tokens.json          colour, type, spacing tokens (light and dark)
   logo-pack/           every logo file, by use
 ```
