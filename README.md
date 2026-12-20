@@ -1,0 +1,68 @@
+<p align="center">
+  <img src="brand/logo-pack/1-logo-without-bag/png/full-logo/on-beige/nawl-logo-on-beige-512w.png" width="200" alt="Nawl logo">
+</p>
+
+<h1 align="center">Nawl · نَوْل</h1>
+<p align="center"><b>Handmade in Arab homes · صنعة البيوت العربية</b></p>
+
+Nawl is an Arabic-first, multi-vendor marketplace where home-based producers (الأسر المنتجة) across the Arab world sell food, crafts, perfume and clothing directly to buyers.
+
+It is built on **WordPress + WooCommerce** with a custom plugin (`nawl-core`) and a block theme (`nawl-theme`), with no third-party marketplace plugin. The project is designed end to end before any code is written: brand, visual identity, user journeys, screens, threat model and architecture.
+
+> Status: **design phase**. The code starts after phase 6.
+
+## Roadmap
+
+| # | Phase | Status | Output |
+|---|-------|--------|--------|
+| 1 | Brand strategy | ✅ Done | [docs/brand-strategy.md](docs/brand-strategy.md) |
+| 2 | Visual identity and logo | ✅ Done | [brand/](brand/) |
+| 3 | User journeys | 🔄 In progress | docs/user-journeys.md |
+| 4 | Sitemap, wireframes, UI screens | ⏳ Next | docs/ux/ |
+| 5 | Threat model, performance budget, ADRs, multi-country architecture | ⏳ | docs/architecture/ |
+| 6 | Final review checklist | ⏳ | docs/checklist.md |
+| 7 | Build: plugin + theme, tests, CI | ⏳ | src/ |
+
+## Architecture at a glance
+
+- **Stack:** WordPress, WooCommerce (HPOS), custom plugin `nawl-core` (namespace `Nawl\Core`, REST `nawl/v1`), block theme `nawl-theme`.
+- **Marketplace core:** vendor stores, parent/child order split per vendor (Action Scheduler), commissions and VAT, an append-only ledger in integer halalas, payouts with row locking.
+- **Security:** roles and capabilities with ownership checks on every action, nonces, sanitised input and escaped output, prepared SQL, rate limiting.
+- **Quality:** PHPCS (WordPress standards), PHPStan, PHPUnit, Playwright end-to-end tests, GitHub Actions.
+- **Scope:** Arab world, multi-country and multi-currency ready, launching in one country first.
+
+Full details: [docs/system-design.md](docs/system-design.md).
+
+## Brand
+
+| | |
+|---|---|
+| Name | نَوْل / Nawl. A traditional loom: many hands, one fabric. |
+| Colours | Brown `#302117`, beige `#F3E4C8`, terracotta `#9E4F36`, olive, indigo |
+| Type | Reem Kufi (display), IBM Plex Sans Arabic (text), Montserrat (wordmark) |
+| Logo pack | [brand/logo-pack](brand/logo-pack): SVG and PNG, app icons, favicons, screens, bag mockup |
+| Brand book | [brand/brand-book.md](brand/brand-book.md) and design tokens in [brand/tokens.json](brand/tokens.json) |
+
+<p align="center">
+  <img src="brand/logo-pack/3-logo-with-bag/png/nawl-bag-on-beige-512w.png" width="260" alt="Nawl shopping bag">
+</p>
+
+## Repository structure
+
+```
+docs/
+  system-design.md     architecture, data model, flows, REST API, security, performance, task backlog
+  brand-strategy.md    audience, positioning, personality, voice, messaging (Arabic)
+brand/
+  brand-book.md        visual identity rules (Arabic)
+  tokens.json          colour, type, spacing tokens (light and dark)
+  logo-pack/           every logo file, by use
+```
+
+## Author
+
+**Mohamed Abdo**, Full Stack Developer. [mohamedabdoo.com](https://mohamedabdoo.com)
+
+---
+
+© 2026 Mohamed Abdo. The Nawl name, logo and brand assets are not licensed for reuse.

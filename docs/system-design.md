@@ -1,0 +1,432 @@
+# Nawl (نَوْل) — Multi-vendor marketplace system design
+
+Dec 17, 2026 · @mhmd abdo
+
+## Overview
+
+Nawl (نَوْل) is a bilingual Arabic/English marketplace where home-based productive families sell homemade food, crafts and handmade goods, and the platform earns a commission on every sale. It runs on WordPress + WooCommerce, with all marketplace logic in custom code: no Dokan, WCFM or other multi-vendor plugin.
+
+**Goals**
+
+- A portfolio-grade codebase: custom plugin, custom tables, REST API, block theme, tests and CI that a reviewer can read on GitHub.
+- A working MVP that real families could use: open a store, list products, receive orders, track earnings, request payouts.
+- Saudi-first: SAR, Arabic RTL by default, mobile-first (most vendors manage their store from a phone).
+
+**Scope by phase**
+
+| Area | MVP (6 weeks) | Phase 2 |
+| --- | --- | --- |
+| Vendors | Apply, document upload, admin approval, store page | Vendor staff accounts, store vacations |
+| Products | Vendor creates and edits products, admin moderation | Bulk import, variations templates |
+| Checkout | One cart and one payment across many vendors, split into sub-orders | Scheduled delivery slots |
+| Shipping | Per-vendor flat rate by city + local pickup | Courier API integration |
+| Money | Commission engine, vendor ledger, payout requests, refunds | Automatic bank transfers, ZATCA e-invoices for commission |
+| Trust | Product reviews, vendor rating | Disputes and returns center |
+| Discovery | Category and city filters, vendor directory, JSON-LD | Search by distance, featured vendors |
+
+**Success criteria for the MVP**
+
+- A customer buys from 3 vendors in one checkout and pays once; each vendor sees only their own sub-order.
+- For every completed sub-order, vendor net + platform commission = sub-order total, to the halala.
+- A vendor can never read or change another vendor’s products, orders, ledger or payouts (covered by tests).
+- PHPCS (WordPress-Extra) reports 0 errors; PHPStan passes; CI is green on every push.
+- Live demo on a staging domain with seeded demo vendors and products.
+
+## Actors and roles
+
+Four roles cover the MVP; every marketplace action is gated by a custom capability, never by checking a role name.
+
+| Role | Who | Key capabilities |
+| --- | --- | --- |
+| `customer` (WooCommerce) | Shopper | Buy, review purchased products, see own orders |
+| `nawl_vendor` | Approved productive family | `nawl_manage_own_products`, `nawl_view_own_orders`, `nawl_update_own_order_status`, `nawl_view_own_ledger`, `nawl_request_payout`, `upload_files` |
+| `nawl_moderator` | Marketplace staff | `nawl_moderate_vendors`, `nawl_moderate_products`, `nawl_view_all_orders` |
+| `administrator` | Owner | All of the above + `nawl_manage_payouts`, `nawl_manage_settings` |
+
+**Rules**
+
+- A user who applies gets `nawl_vendor` only after approval; until then they stay `customer` with a vendor row in status `pending`.
+- Ownership is checked on every read and write: `vendor_id` of the object must equal the current user’s vendor id (helper `nawl_current_vendor_id()`), in addition to the capability.
+- Vendors never enter wp-admin. `admin_init` redirects users who only have `nawl_vendor` to the frontend vendor dashboard, and the admin bar is hidden for them.
+- Suspending a vendor keeps their data, unpublishes their products and blocks payout requests.
+
+## Architecture
+
+Two pieces of custom code sit on WordPress + WooCommerce: `nawl-core` (all marketplace logic) and `nawl-theme` (all presentation). WooCommerce is extended only through hooks, filters and public APIs, never edited.
+
+*Diagram: nawl-core adds the marketplace on top of WooCommerce through hooks (System architecture · theme, WooCommerce, nawl-core, data)*
+
+Customers and vendors only touch the theme and its blocks; staff work in wp-admin; everything marketplace-specific runs in nawl-core and stores its data in its own tables.
+
+**Stack**
+
+| Layer | Choice |
+| --- | --- |
+| Runtime | PHP 8.2+, MySQL 8, Nginx, Redis |
+| CMS + commerce | WordPress (latest), WooCommerce (latest) with HPOS |
+| Custom code | `nawl-core` plugin (OOP, PSR-4, namespace `Nawl\Core`), `nawl-theme` block theme |
+| Frontend | Gutenberg blocks (apiVersion 3), Interactivity API, `@wordpress/scripts` |
+| Background jobs | Action Scheduler (ships with WooCommerce) |
+| Local dev | `wp-env` (Docker), WP-CLI |
+
+**nawl-core folder structure**
+
+```
+nawl-core/
+├── nawl-core.php          # header, constants, bootstrap
+├── uninstall.php
+├── composer.json          # PSR-4: Nawl\Core\ => src/
+├── src/
+│   ├── Plugin.php         # service container, hooks registration
+│   ├── Install/           # Schema, Upgrader
+│   ├── Auth/              # Roles, Ownership
+│   ├── Vendors/           # Repository, Application, Documents
+│   ├── Products/          # VendorProductGuard, Moderation
+│   ├── Shipping/          # Packages, VendorRateMethod
+│   ├── Orders/            # OrderSplitter, StatusSync, ShippedStatus
+│   ├── Money/             # Halalas, CommissionCalculator, Ledger
+│   ├── Payouts/           # PayoutService
+│   ├── Rest/              # nawl/v1 controllers
+│   ├── Admin/             # Settings, list tables
+│   ├── Emails/            # WC_Email subclasses
+│   ├── Seo/               # JSON-LD, sitemaps
+│   └── Cli/               # wp nawl seed
+├── blocks/                # nawl/* dynamic blocks (block.json + render.php)
+├── templates/emails/
+├── languages/
+└── tests/                 # unit/, integration/
+```
+
+Each module registers its own hooks from one `register()` method, so modules can be tested and switched off on their own.
+
+## Data model
+
+WooCommerce keeps owning products, orders and customers; six custom tables hold everything marketplace-specific, created with `dbDelta()` and versioned by the option `nawl_db_version`.
+
+**Reuse of WooCommerce data**
+
+- Product ownership = `wp_posts.post_author` (already indexed) + meta `_nawl_vendor_id` for fast joins in reports.
+- Orders: one parent order (what the customer pays) + one child order per vendor (`parent_id` = parent order). Child orders carry meta `_nawl_vendor_id`. All order access goes through `wc_get_order()` / `wc_get_orders()` so HPOS works; the plugin declares HPOS compatibility.
+- Money is stored as `DECIMAL(12,2)` in SAR and calculated in PHP as integer halalas (`nawl_to_halalas()`), never as floats.
+
+**Custom tables** (prefix `{$wpdb->prefix}nawl_`)
+
+| Table | Key columns | Indexes |
+| --- | --- | --- |
+| `vendors` | `id`, `user_id`, `store_name`, `slug`, `status` (pending, approved, suspended, rejected), `city`, `phone`, `bio`, `logo_id`, `banner_id`, `commission_rate` (NULL = global), `payout_details_enc`, `rating_avg`, `rating_count`, `created_at`, `updated_at` | UNIQUE `user_id`, UNIQUE `slug`, `status`, `city` |
+| `vendor_docs` | `id`, `vendor_id`, `doc_type`, `file_path` (private folder, not the media library), `status`, `reviewed_by`, `reviewed_at`, `note` | `vendor_id` |
+| `commissions` | `id`, `order_id` (child), `parent_order_id`, `vendor_id`, `gross`, `shipping`, `rate`, `commission`, `vat_on_commission`, `vendor_net`, `status` (pending, earned, reversed), `created_at` | UNIQUE `order_id`, (`vendor_id`, `status`) |
+| `ledger` | `id`, `vendor_id`, `entry_type` (sale\_credit, commission\_debit, refund\_debit, payout\_debit, adjustment), `amount` (signed), `balance_after`, `ref_type`, `ref_id`, `available_at`, `created_by`, `created_at` | (`vendor_id`, `id`), (`ref_type`, `ref_id`), `available_at` |
+| `payouts` | `id`, `vendor_id`, `amount`, `status` (requested, approved, paid, rejected), `method`, `transfer_ref`, `admin_note`, `requested_at`, `processed_by`, `processed_at` | (`vendor_id`, `status`), `status` |
+| `vendor_shipping` | `id`, `vendor_id`, `city`, `fee`, `free_over`, `delivery_days`, `pickup_enabled` | UNIQUE (`vendor_id`, `city`) |
+
+**Integrity rules**
+
+- The ledger is append-only: no UPDATE or DELETE from code. Corrections are new `adjustment` rows with a reason.
+- Vendor balance = the last `balance_after` for that vendor; available balance = sum of rows with `available_at <= NOW()`.
+- `payout_details_enc` (bank name, IBAN) is encrypted with `sodium_crypto_secretbox()` using a key defined in `wp-config.php` (`NAWL_ENC_KEY`), never stored in plain text and never sent in REST responses except masked (last 4).
+
+## Core flows
+
+The money path is the heart of the system: one payment in, split per vendor, commission booked when a sub-order completes, cash out through payout requests.
+
+**1. Vendor onboarding**
+
+1. Logged-in user opens `/become-a-vendor` and submits store name, city, phone, bio and documents (ID + freelance or commercial permit).
+2. Plugin creates a `vendors` row (`pending`) and stores files in `wp-content/uploads/nawl-private/` (blocked by `.htaccess` / Nginx rule, served only through a capability-checked download endpoint).
+3. Moderator approves or rejects with a note. Approval adds the `nawl_vendor` role, creates default shipping rows, and emails the vendor.
+
+**2. Product listing**
+
+1. Vendor creates a product from the frontend dashboard; it is saved as `pending` with `post_author` = vendor.
+2. Moderator publishes or returns it with a note. Setting `nawl_auto_publish_trusted` lets approved vendors skip review after N published products.
+
+**3. Cart and shipping**
+
+1. `woocommerce_cart_shipping_packages` groups cart items into one package per vendor.
+2. The `nawl_vendor_rate` shipping method returns each vendor’s fee for the customer’s city (free above `free_over`, or local pickup).
+3. The customer sees one shipping line per vendor and pays one total.
+
+**4. Order splitting**
+
+1. Hook on order creation (`woocommerce_checkout_order_created` for classic checkout and `woocommerce_store_api_checkout_order_processed` for block checkout).
+2. If the order has items from 2+ vendors, enqueue an Action Scheduler job `nawl_split_order` (idempotent: skipped if children already exist).
+3. The job creates one child order per vendor with its line items, shipping line and totals, `parent_id` = parent, meta `_nawl_vendor_id`. Stock is reduced only once (on the parent).
+4. Payment stays on the parent. When the parent becomes `processing`, children move to `processing`; vendors then move their own child to `shipped` (custom status `wc-nawl-shipped`) and `completed`. Parent completes when all children complete.
+
+**5. Commission and ledger**
+
+1. On child `processing`: write a `commissions` row as `pending` with rate = vendor override or global rate (default set in settings), commission and VAT on commission.
+2. On child `completed`: mark commission `earned`, and write two ledger rows: `sale_credit` (+gross) and `commission_debit` (−commission − VAT), both with `available_at` = now + hold days (setting, default 7).
+3. Formula: `vendor_net = gross + shipping − commission − vat_on_commission`, rounded per line in halalas.
+
+**6. Refunds and cancellations**
+
+1. A refund on a child order (`woocommerce_order_refunded`) writes `refund_debit` for the refunded amount and gives back the matching share of commission.
+2. Cancelling a child before completion sets its commission to `reversed`; no ledger rows are needed because none were written yet.
+
+**7. Payouts**
+
+1. Vendor requests a payout up to their available balance (minimum set in settings).
+2. A `payout_debit` row is written immediately, so the same money cannot be requested twice.
+3. Admin approves, transfers outside the system, then marks it `paid` with the bank reference. A rejected payout writes a reversing `adjustment` row.
+
+**8. Reviews**
+
+Only verified buyers can review (WooCommerce setting). After each approved review, the vendor’s `rating_avg` and `rating_count` are recalculated from their products’ reviews.
+
+## REST API and hooks
+
+All marketplace endpoints live under `nawl/v1`; each route has a `permission_callback` (capability + ownership) and an `args` schema with `sanitize_callback` and `validate_callback`. The vendor dashboard uses this API with the `wp_rest` nonce.
+
+| Method | Route | Access | Purpose |
+| --- | --- | --- | --- |
+| GET | `/vendors` | Public | Approved vendors, filter by city/category, paginated |
+| GET | `/vendors/{slug}` | Public | Store profile, rating, product count |
+| POST | `/vendor/apply` | Logged-in | Submit vendor application + documents |
+| GET, PATCH | `/vendor/me` | `nawl_vendor` | Read and update own store profile |
+| GET, PUT | `/vendor/shipping` | `nawl_vendor` | Own shipping rates by city |
+| GET | `/vendor/orders` | `nawl_vendor` | Own child orders, filter by status |
+| PATCH | `/vendor/orders/{id}` | `nawl_vendor` + owner | Move to `shipped` or `completed` only |
+| GET | `/vendor/ledger` | `nawl_vendor` | Own ledger rows, paginated |
+| GET | `/vendor/balance` | `nawl_vendor` | Total and available balance |
+| POST | `/vendor/payouts` | `nawl_vendor` | Request a payout |
+| GET | `/admin/payouts` | `nawl_manage_payouts` | Payout queue |
+| PATCH | `/admin/payouts/{id}` | `nawl_manage_payouts` | Approve, reject or mark paid |
+| PATCH | `/admin/vendors/{id}` | `nawl_moderate_vendors` | Approve, reject or suspend |
+
+Vendor products use the WooCommerce REST API (`wc/v3/products`) filtered through `woocommerce_rest_check_permissions` and `woocommerce_rest_product_object_query`, so vendors only see and edit their own products.
+
+**WooCommerce hooks used**
+
+| Hook | Use |
+| --- | --- |
+| `woocommerce_cart_shipping_packages` | One shipping package per vendor |
+| `woocommerce_shipping_methods` | Register `nawl_vendor_rate` |
+| `woocommerce_checkout_order_created`, `woocommerce_store_api_checkout_order_processed` | Queue the order split |
+| `woocommerce_order_status_changed` | Sync parent/child status, book commission |
+| `woocommerce_order_refunded` | Ledger reversal |
+| `wc_order_statuses`, `woocommerce_register_shop_order_post_statuses` | Custom `wc-nawl-shipped` status |
+| `before_woocommerce_init` | Declare HPOS and cart/checkout blocks compatibility |
+
+**Hooks the plugin exposes** (so it stays extensible): filters `nawl_commission_rate`, `nawl_hold_days`, `nawl_split_order_items`; actions `nawl_vendor_approved`, `nawl_order_split`, `nawl_commission_earned`, `nawl_payout_paid`.
+
+## Security, privacy and compliance
+
+Every request path is checked for capability, ownership, nonce and input/output safety; this is the checklist each task’s review must pass.
+
+**Application security**
+
+- `defined( 'ABSPATH' ) || exit;` at the top of every PHP file.
+- Capability + ownership in every REST `permission_callback`, admin page and AJAX handler (no `__return_true` except on public read routes).
+- Nonces: `wp_rest` for the REST API, `wp_nonce_field()` / `check_admin_referer()` for admin forms.
+- Input: `sanitize_text_field()`, `absint()`, `sanitize_email()`, `wc_format_decimal()` for money; output: `esc_html()`, `esc_attr()`, `esc_url()`, `wp_kses_post()`.
+- SQL only through `$wpdb->prepare()` or `$wpdb->insert()/update()` with formats; table names from a single constant map.
+- Uploads: allow-list of MIME types (jpg, png, webp, pdf) checked with `wp_check_filetype_and_ext()`, max 5 MB, random file names, private folder for vendor documents.
+- Rate limiting with transients on `/vendor/apply`, login and payout requests (for example 5 attempts per 15 minutes per user/IP).
+- Money safety: payout request runs inside a DB transaction with a row lock on the vendor (`SELECT ... FOR UPDATE`) so two parallel requests cannot overdraw.
+- Production: `WP_DEBUG` false, `DISALLOW_FILE_EDIT` true, secrets only in `wp-config.php` / environment, `.env` and keys never committed.
+
+**Privacy**
+
+- Vendors see the buyer’s name, phone and delivery address only for their own active orders; the address is hidden 30 days after completion (setting).
+- Register personal-data exporters and erasers (`wp_privacy_personal_data_exporters` / `_erasers`) for vendor data.
+- Saudi Personal Data Protection Law (PDPL): privacy policy page, consent checkbox on vendor application, data stored only as long as needed. Confirm exact obligations with a legal advisor before launch.
+
+**Tax (Saudi Arabia)**
+
+- The platform’s commission is a service subject to 15% VAT, stored separately as `vat_on_commission`.
+- Saudi VAT registration is mandatory above SAR 375,000 of annual taxable supplies and optional from SAR 187,500 ([ZATCA](https://www.zatca.gov.sa/en/eServices/Pages/eServices_002.aspx)); many productive families sit below that, so product prices default to VAT-exempt per vendor, with a per-vendor “VAT registered” flag and VAT number for those above it.
+- ZATCA e-invoices (FATOORAH) for the platform’s commission invoices are Phase 2; confirm the setup with an accountant.
+
+## Performance and scalability
+
+The target is a fast store page on a phone over 4G: LCP under 2.5 s and no query count that grows with the number of products on a page.
+
+- **HPOS on** from day one; all order reads through `wc_get_orders()` with `meta_query` only on indexed keys, vendor filters on custom tables instead of postmeta where possible.
+- **No N+1**: vendor data for product grids is loaded in one query (`nawl_prime_vendors( $ids )`) and kept in the object cache.
+- **Object cache**: Redis (`redis-cache` plugin) on the server; vendor profile, balance and rating cached with cache groups and cleared on change.
+- **Background work** through Action Scheduler: order splitting, commission booking, emails, rating recalculation, nightly ledger check (sum of rows = last `balance_after`).
+- **Assets**: scripts and styles enqueued only on pages that use them; block styles loaded per block (`wp_enqueue_block_style`); no jQuery on the frontend dashboard.
+- **Images**: WebP, fixed `add_image_size()` sizes for grid and store banner, `loading="lazy"` except the first image above the fold, explicit width and height.
+- **Page cache** for public pages (store, product, category); logged-in, cart, checkout and dashboard pages excluded.
+- **Pagination** everywhere: REST routes cap `per_page` at 50; admin tables use `WP_List_Table` with server-side paging.
+
+## UI/UX
+
+A custom block theme (`nawl-theme`) with Arabic RTL as the default and English as the second language; the vendor dashboard lives on the frontend, built with custom blocks and the Interactivity API on top of the `nawl/v1` API.
+
+**Pages**
+
+| Page | URL | Audience | Main content |
+| --- | --- | --- | --- |
+| Home | `/` | Everyone | Categories, featured stores, newest products, “how it works” for families |
+| Shop | `/shop` | Customers | Filters by category, city, price, rating |
+| Store | `/store/{slug}` | Customers | Banner, bio, rating, shipping info, products |
+| Vendors directory | `/stores` | Customers | All approved stores with city filter |
+| Product | `/product/{slug}` | Customers | Gallery, price, vendor card, reviews |
+| Cart and checkout | `/cart`, `/checkout` | Customers | Items grouped by vendor, one shipping line per vendor |
+| Become a vendor | `/become-a-vendor` | Visitors | Benefits, steps, application form |
+| Vendor dashboard | `/vendor-dashboard` | Vendors | Overview, products, orders, earnings, payouts, store settings |
+| My account | `/my-account` | Customers | Orders (with sub-order status per vendor), reviews |
+
+**Custom blocks** (`nawl/*`, apiVersion 3, dynamic with `render.php`): vendor card, vendor grid, store header, vendor products, shipping-by-city notice, earnings summary, orders table, payout request form.
+
+**Design direction**
+
+- Warm, handmade feel without looking like a template: cream backgrounds, one terracotta accent, deep green-black text, real photos of products, generous spacing.
+- Arabic-first type: IBM Plex Sans Arabic (UI) + a display face for headings; English falls back to IBM Plex Sans.
+- Logical CSS properties only (`margin-inline-start`, `padding-inline`) so RTL and LTR need no separate stylesheet.
+- Mobile-first dashboard: bottom tab bar on phones, big touch targets (min 44 px), order status changed in one tap.
+- Motion respects `prefers-reduced-motion`; contrast meets WCAG AA.
+
+**Design tokens** (`theme.json`)
+
+| Token | Value | Use |
+| --- | --- | --- |
+| `base` | `#FBF7F0` | Page background |
+| `surface` | `#FFFFFF` | Cards |
+| `contrast` | `#1E2A24` | Text |
+| `accent` | `#C2552D` | Buttons, links, active states |
+| `muted` | `#6B6B63` | Secondary text |
+| `border` | `#E7DFD2` | Dividers, inputs |
+| `success` / `warning` / `danger` | `#2F7D4F` / `#B7791F` / `#B42318` | Order and payout statuses |
+| Font sizes | 14 / 16 / 20 / 28 / 40 px (fluid) | Small, body, h3, h2, h1 |
+| Radius | 6 px controls, 12 px cards |  |
+| Spacing scale | 4 / 8 / 12 / 16 / 24 / 32 / 48 / 64 px |  |
+
+## Testing, quality and DevOps
+
+Nothing is called done until its tests run green in CI and the output is shown; the money logic (split, commission, ledger, payouts) gets the heaviest coverage.
+
+| Layer | Tool | What it covers |
+| --- | --- | --- |
+| Code style | PHPCS + WPCS (`WordPress-Extra`, `WordPress-Docs`) | Escaping, nonces, prefixes, i18n, formatting |
+| Static analysis | PHPStan level 6 + `szepeviktor/phpstan-wordpress` + WooCommerce stubs | Types, wrong arguments, dead code |
+| Unit | PHPUnit + Brain Monkey | Pure calculators: commission, halala rounding, balance |
+| Integration | PHPUnit + `WP_UnitTestCase` (WP test suite + WooCommerce) | Order split, status sync, ledger rows, REST permissions, ownership |
+| End-to-end | Playwright (`@wordpress/e2e-test-utils-playwright`) | Multi-vendor checkout, vendor ships order, payout request |
+| JS | `@wordpress/scripts` lint + build | Blocks and dashboard scripts |
+
+**Must-have test cases**
+
+- Cart with items from 3 vendors produces 3 child orders with correct items, shipping and totals.
+- Running the split job twice creates no duplicates.
+- Vendor A gets 403 on vendor B’s order, ledger, product and payout (every route).
+- Commission + vendor net = sub-order total for rates 0%, 7.5%, 10%, 15% and odd prices (e.g. 9.99 × 3).
+- Refund after completion writes the right reversal; a payout cannot exceed available balance, even with 2 parallel requests.
+
+**Environments and pipeline**
+
+- Local: `wp-env` (Docker) with WooCommerce, `nawl-core`, `nawl-theme` and a WP-CLI seeder `wp nawl seed --vendors=8 --products=60` for demo data.
+- Repo: monorepo `nawl` with `plugins/nawl-core`, `themes/nawl-theme`, `tests/e2e`, `.github/workflows`; Composer and npm lock files committed.
+- CI (GitHub Actions) on every push and PR: PHPCS, PHPStan, PHPUnit on PHP 8.2 and 8.3 × latest WordPress + WooCommerce, JS build, Playwright on main.
+- Deploy: GitHub Actions builds artifacts and rsyncs the plugin and theme to a staging site on a VPS; production deploy is manual and needs your approval.
+- Git: conventional commits, authored as Mohamed Abdo only.
+
+## Task backlog
+
+19 tasks over 6 weeks; the money path (tasks 9 to 13) is the critical part, so tasks 1 to 11 are P0 and must finish by the end of week 4.
+
+| # | Task | Priority | Status | Depends on | Week |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Repo, wp-env, tooling and CI | P0 | Not started | — | 1 |
+| 2 | `nawl-core` bootstrap and DB schema v1 | P0 | Not started | 1 | 1 |
+| 3 | Roles and capabilities | P0 | Not started | 2 | 1 |
+| 4 | Block theme skeleton, tokens, RTL | P0 | Not started | 1 | 1 |
+| 5 | Vendor application and approval | P0 | Not started | 3 | 2 |
+| 6 | Store page and vendors directory | P0 | Not started | 4, 5 | 2 |
+| 7 | Vendor product management | P0 | Not started | 5 | 2–3 |
+| 8 | Per-vendor shipping | P0 | Not started | 7 | 3 |
+| 9 | Order splitting and status sync | P0 | Not started | 8 | 3 |
+| 10 | Commission engine and ledger | P0 | Not started | 9 | 4 |
+| 11 | Vendor dashboard: orders and earnings | P0 | Not started | 9, 10 | 4 |
+| 12 | Refunds and cancellations | P1 | Not started | 10 | 5 |
+| 13 | Payouts | P1 | Not started | 10 | 5 |
+| 14 | Reviews and vendor rating | P1 | Not started | 9 | 5 |
+| 15 | Payment gateway in sandbox mode | P1 | Not started | 9 | 5 |
+| 16 | Email notifications | P1 | Not started | 5, 9, 13 | 5 |
+| 17 | SEO and JSON-LD | P1 | Not started | 6 | 6 |
+| 18 | E2E, security and performance pass | P0 | Not started | 1–17 | 6 |
+| 19 | Demo seeder and staging deploy | P1 | Not started | 18 | 6 |
+
+**Task specs**
+
+- 1\. Repo, wp-env, tooling and CI
+
+  **Goal:** a repo where every push is linted, analysed and tested. **Files:** `.wp-env.json`, `composer.json`, `phpcs.xml.dist`, `phpstan.neon.dist`, `phpunit.xml.dist`, `package.json`, `.github/workflows/ci.yml`, `README.md`. **Requirements:** WordPress + WooCommerce in wp-env, WPCS WordPress-Extra, PHPStan level 6 with WP and WC stubs, PHP 8.2/8.3 matrix. **Acceptance:** `npx wp-env start` gives a working site; `composer lint`, `composer analyse`, `composer test` run locally and in CI; CI green on the first commit. **Tests:** one smoke test proving the plugin loads.
+- 2\. nawl-core bootstrap and DB schema v1
+
+  **Goal:** plugin skeleton and the six custom tables. **Files:** `nawl-core.php`, `src/Plugin.php`, `src/Install/Schema.php`, `src/Install/Upgrader.php`, `uninstall.php`, `languages/nawl-core.pot`. **Requirements:** PSR-4 autoload, WooCommerce dependency check with admin notice, `dbDelta()` schema, `nawl_db_version` upgrades, HPOS and blocks compatibility declared, uninstall drops data only if the “delete data on uninstall” setting is on. **Acceptance:** activation creates all tables with indexes; re-activation changes nothing; site without WooCommerce shows a notice, no fatal. **Tests:** schema created, upgrade from v0 to v1, dependency notice.
+- 3\. Roles and capabilities
+
+  **Goal:** roles from section “Actors and roles”. **Files:** `src/Auth/Roles.php`, `src/Auth/Ownership.php`. **Requirements:** add roles on activation, remove on uninstall, `nawl_current_vendor_id()`, `nawl_user_owns( $type, $id )`, vendor redirected out of wp-admin. **Acceptance:** each role has exactly the listed capabilities. **Tests:** capability matrix, ownership helper true/false cases, wp-admin redirect.
+- 4\. Block theme skeleton, tokens, RTL
+
+  **Goal:** `nawl-theme` with the design tokens. **Files:** `theme.json`, `style.css`, `functions.php`, `templates/*.html`, `parts/header.html`, `parts/footer.html`, `patterns/*.php`. **Requirements:** tokens from the UI/UX table, logical CSS only, Arabic default + English, WooCommerce templates (shop, product, cart, checkout) styled. **Acceptance:** home, shop, product, cart pages look right in Arabic and English on 360 px and 1440 px widths; Lighthouse accessibility ≥ 90. **Tests:** theme.json validates; visual check screenshots in the PR.
+- 5\. Vendor application and approval
+
+  **Goal:** onboarding flow 1. **Files:** `src/Vendors/VendorRepository.php`, `src/Vendors/ApplicationController.php`, `src/Vendors/Documents.php`, `src/Admin/VendorsListTable.php`, `blocks/vendor-apply/`. **Requirements:** REST `POST /vendor/apply`, private document storage, rate limit, admin list with approve/reject/suspend + note, role switch on approval. **Acceptance:** a user applies, admin approves, user becomes vendor and gets an email; documents not reachable by direct URL. **Tests:** apply validation errors, duplicate application blocked, non-admin cannot approve, document URL returns 403.
+- 6\. Store page and vendors directory
+
+  **Goal:** public `/store/{slug}` and `/stores`. **Files:** `src/Frontend/StoreRewrite.php`, `blocks/store-header/`, `blocks/vendor-grid/`, `blocks/vendor-card/`, `templates/store.html`. **Requirements:** rewrite rule + query var, only approved vendors visible, city filter, pagination, primed vendor data (no N+1). **Acceptance:** suspended store returns 404; directory query count stays flat from 10 to 50 vendors. **Tests:** rewrite resolves slug, 404 for pending/suspended, `GET /vendors` filters.
+- 7\. Vendor product management
+
+  **Goal:** vendors manage their own products from the dashboard. **Files:** `src/Products/VendorProductGuard.php`, `src/Products/Moderation.php`, `src/Dashboard/ProductsView.php`. **Requirements:** create/edit via `wc/v3/products` restricted to own products, new products `pending`, moderation queue for staff, image upload limits. **Acceptance:** vendor sees only own products; cannot publish without review; cannot edit another vendor’s product by changing the ID. **Tests:** REST ownership 403s, pending on create, moderator publish.
+- 8\. Per-vendor shipping
+
+  **Goal:** one shipping package and rate per vendor. **Files:** `src/Shipping/Packages.php`, `src/Shipping/VendorRateMethod.php`, `src/Shipping/ShippingController.php`. **Requirements:** `woocommerce_cart_shipping_packages` split, city-based fee, free-over threshold, local pickup, vendor edits rates via `/vendor/shipping`. **Acceptance:** cart with 3 vendors shows 3 shipping lines with each vendor’s fee for the chosen city. **Tests:** package split, free-over rule, unknown city falls back to vendor default.
+- 9\. Order splitting and status sync
+
+  **Goal:** flow 4. **Files:** `src/Orders/OrderSplitter.php`, `src/Orders/StatusSync.php`, `src/Orders/ShippedStatus.php`. **Requirements:** hook both checkouts, Action Scheduler job, idempotent, child totals match, stock reduced once, `wc-nawl-shipped` status, parent completes when all children complete, HPOS-safe APIs only. **Acceptance:** customer pays once; each vendor sees one child order; totals of children = parent. **Tests:** 1-vendor order not split, 3-vendor split, double run no duplicates, status sync both ways.
+- 10\. Commission engine and ledger
+
+  **Goal:** flow 5. **Files:** `src/Money/Halalas.php`, `src/Money/CommissionCalculator.php`, `src/Money/Ledger.php`, `src/Money/CommissionListener.php`, `src/Admin/Settings.php`. **Requirements:** global + per-vendor rate, `nawl_commission_rate` filter, VAT on commission, hold days, append-only ledger, nightly integrity check. **Acceptance:** for every completed child order, commission + VAT + vendor net = total to the halala. **Tests:** data-provider cases for rates and odd prices, earned only on completion, ledger never updated, integrity check flags a tampered row.
+- 11\. Vendor dashboard: orders and earnings
+
+  **Goal:** the vendor’s daily screen. **Files:** `blocks/vendor-dashboard/` (Interactivity API store), `src/Rest/VendorOrdersController.php`, `src/Rest/VendorLedgerController.php`. **Requirements:** overview (today’s orders, available balance), orders list with one-tap status change, ledger table, mobile bottom tabs. **Acceptance:** vendor ships and completes an order from a phone; balance updates after completion. **Tests:** REST permission and ownership on every route, allowed status transitions only.
+- 12\. Refunds and cancellations
+
+  **Goal:** flow 6. **Files:** `src/Money/RefundListener.php`. **Requirements:** partial and full refunds on child orders, proportional commission return, cancellation reverses pending commission. **Acceptance:** after a full refund, the vendor’s balance for that order is zero. **Tests:** partial refund math, refund after payout leaves a negative balance that blocks the next payout.
+- 13\. Payouts
+
+  **Goal:** flow 7. **Files:** `src/Payouts/PayoutService.php`, `src/Rest/PayoutsController.php`, `src/Admin/PayoutsListTable.php`. **Requirements:** minimum amount, available balance only, transaction + row lock, admin approve/reject/mark paid with reference, masked IBAN. **Acceptance:** vendor cannot request more than available; rejected payout restores the balance. **Tests:** two parallel requests, reject restores, non-admin cannot mark paid.
+- 14\. Reviews and vendor rating
+
+  **Goal:** trust signals. **Files:** `src/Reviews/VendorRating.php`. **Requirements:** verified-buyer reviews only, async recalculation of `rating_avg` / `rating_count`. **Acceptance:** rating on store page matches the average of approved reviews. **Tests:** recalculation after approve, unapprove and delete.
+- 15\. Payment gateway in sandbox mode
+
+  **Goal:** real card flow without real money. **Files:** gateway setup and config docs in `README.md`. **Requirements:** a Saudi gateway (Moyasar or Tap) in test mode with its published test cards; keys in `wp-config.php` constants, never in the repo. **Acceptance:** a multi-vendor order is paid with a test card and splits correctly. **Tests:** E2E checkout with a test card.
+- 16\. Email notifications
+
+  **Goal:** keep vendors and customers informed. **Files:** `src/Emails/*.php` (extending `WC_Email`), `templates/emails/*.php`. **Requirements:** vendor approved/rejected, new order for vendor, order shipped for customer, payout paid; sent through Action Scheduler; Arabic and English. **Acceptance:** each email appears in WooCommerce > Settings > Emails and can be turned off. **Tests:** email triggered once per event (captured with `tests_retrieve_phpmailer_instance()`).
+- 17\. SEO and JSON-LD
+
+  **Goal:** stores and products are found on Google. **Files:** `src/Seo/StoreSchema.php`, `src/Seo/Sitemaps.php`. **Requirements:** store pages in the core sitemap, `Organization`/`Store` JSON-LD on store pages without duplicating the SEO plugin’s graph, meta titles and descriptions per store, hreflang for AR/EN. **Acceptance:** Rich Results Test shows no errors for a store and a product page. **Tests:** schema output escaped with `wp_json_encode()`, one graph per page.
+- 18\. E2E, security and performance pass
+
+  **Goal:** release quality. **Files:** `tests/e2e/*.spec.ts`, `docs/security-review.md`. **Requirements:** Playwright flows from the testing section, full security checklist review, Query Monitor check of every main page, Lighthouse on mobile. **Acceptance:** all E2E green; no unescaped output, missing nonce or unprepared SQL left; home and store LCP < 2.5 s on the staging server. **Tests:** the E2E suite itself.
+- 19\. Demo seeder and staging deploy
+
+  **Goal:** a live demo for the CV. **Files:** `src/Cli/SeedCommand.php`, `.github/workflows/deploy-staging.yml`, `docs/deploy.md`. **Requirements:** `wp nawl seed` creates clearly fake demo vendors, products and orders; staging deploy on push to `main`; production deploy manual with your approval. **Acceptance:** staging URL shows a full marketplace with demo data; README has screenshots and the demo link. **Tests:** seeder runs twice without duplicates.
+
+## Risks and open decisions
+
+The biggest risk is the order split and money logic; it is built and tested before any polish work.
+
+| Risk | Impact | Mitigation |
+| --- | --- | --- |
+| Order split breaks with a WooCommerce update | Wrong vendor orders | Only public WC APIs, integration tests in CI against latest WC, pin WC version in production |
+| Rounding errors in commissions | Money mismatch | Integer halalas, per-line rounding rule, nightly ledger integrity check |
+| Double payouts | Money loss | Debit on request, transaction + row lock, parallel-request test |
+| Scope creep over 6 weeks | Late demo | Phase 2 list is frozen; P1 tasks drop before P0 tasks slip |
+| Vendors find the dashboard hard on phones | Low adoption | Mobile-first design, test with 2–3 real families before launch |
+
+**Open decisions**
+
+- [ ] Name chosen: Nawl (نَوْل). A web search found no marketplace or brand like ours with this name; before a real launch, check the domain (nawl.sa / nawl.com) and the trademark register at the Saudi Authority for Intellectual Property (SAIP).
+- [ ] Which documents a vendor must upload (freelance permit, commercial registration, or ID only) — confirm current Saudi requirements.
+- [ ] Default commission rate and payout hold days.
+- [ ] Payment gateway for the demo: Moyasar or Tap.
+- [ ] Hosting for staging and production (existing Hostinger VPS or a new server).
+- [ ] Confirm VAT and PDPL handling with an accountant and a legal advisor before a real launch.
