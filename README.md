@@ -18,8 +18,8 @@ It is built on **WordPress + WooCommerce** with a custom plugin (`nawl-core`) an
 | 1 | Brand strategy | ✅ Done | [docs/brand-strategy.md](docs/brand-strategy.md) |
 | 2 | Visual identity and logo | ✅ Done | [brand/](brand/) |
 | 3 | User journeys | ✅ Done (launch decisions set) | [docs/user-journeys.md](docs/user-journeys.md) |
-| 4 | Sitemap, wireframes, UI screens | 🔄 In progress: sitemap done | [docs/sitemap.md](docs/sitemap.md) |
-| 5 | Threat model, performance budget, ADRs, multi-country architecture | ⏳ | docs/architecture/ |
+| 4 | Sitemap, wireframes, UI screens | ✅ Done (5 open decisions) | [docs/sitemap.md](docs/sitemap.md), [docs/ui-screens.md](docs/ui-screens.md) |
+| 5 | Threat model, performance budget, ADRs, multi-country architecture | 🔄 Next | docs/architecture/ |
 | 6 | Final review checklist | ⏳ | docs/checklist.md |
 | 7 | Build: plugin + theme, tests, CI | ⏳ | src/ |
 
@@ -56,7 +56,10 @@ docs/
   system-design.md     architecture, data model, flows, REST API, security, performance, task backlog
   user-journeys.md     buyer, vendor and team journeys with risks and screens
   sitemap.md           pages and routes for buyer, family dashboard and admin
+  ui-screens.md        wireframes, screens, components and microcopy
   brand-strategy.md    audience, positioning, personality, voice, messaging
+design/
+  screens/             rendered wireframes and UI screens
 brand/
   brand-book.md        visual identity rules
   tokens.json          colour, type, spacing tokens (light and dark)
