@@ -83,7 +83,7 @@ Screens use real photography from Unsplash (free licence), colour-graded to the 
 | 2 | Registration | 4 steps, document upload with "What is this?", finish later | [vendor-02-registration](../design/screens/vendor-02-registration.jpg) |
 | 3 | Review status | Decision deadline shown as a time, what to do meanwhile, rejection reason and resubmit | [vendor-03-review-status](../design/screens/vendor-03-review-status.jpg) |
 | 4 | Home | Getting-started checklist, today's KPIs, today's orders | [vendor-04-home-checklist](../design/screens/vendor-04-home-checklist.jpg) |
-| 5 | Add product | Photos, description template, price, preparation time, weekly quantity, shipping per city | [vendor-05-add-product](../design/screens/vendor-05-add-product.jpg) |
+| 5 | Add product | Photos, description template, price, preparation time, weekly quantity, shipping per city; options with their own price and stock; food information (ingredients, allergens, shelf life, storage); parcel type; accept custom orders | [vendor-05-add-product](../design/screens/vendor-05-add-product.jpg) |
 | 6 | Order detail | Buyer notes from chat, earnings after commission, one "Shipped" button | [vendor-06-order-detail](../design/screens/vendor-06-order-detail.jpg) |
 | 7 | Wallet | Available, held until delivery, on the way; statement | [vendor-07-wallet](../design/screens/vendor-07-wallet.jpg) |
 | 8 | Settings | Vacation mode, shipping fees per city, notifications, bank account | [vendor-08-settings-vacation](../design/screens/vendor-08-settings-vacation.jpg) |

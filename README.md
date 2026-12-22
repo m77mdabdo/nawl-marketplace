@@ -61,6 +61,7 @@ docs/
   sitemap.md           pages and routes for buyer, family dashboard and admin
   ui-screens.md        wireframes, screens, states, components and microcopy
   review.md            design review of phases 1 to 5: findings and fixes
+  simulated-test.md    walkthrough of the prototype as 10 fictional home businesses
   architecture/        threat model, performance budget, multi-country plan, ADRs
   api/                 OpenAPI 3.1 spec for nawl/v1
   brand-strategy.md    audience, positioning, personality, voice, messaging
