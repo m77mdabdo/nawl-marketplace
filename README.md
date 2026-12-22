@@ -67,6 +67,7 @@ docs/
   ads.md               ads readiness: events, server-side conversions, consent, UTM, creative rules
   seo.md               SEO rules, templates, structured data, build checklist
   dashboard-audit.md   task-based audit of the family and admin dashboards
+  simulated-test-10000.md rule-based run with 10,000 businesses (script: scripts/sim10000.py)
   simulated-test-1000.md rule-based run with 1,000 businesses and integration failures (script: scripts/sim1000.py)
   architecture/        threat model, performance budget, multi-country plan, integrations, ADRs
   api/                 OpenAPI 3.1 spec for nawl/v1
