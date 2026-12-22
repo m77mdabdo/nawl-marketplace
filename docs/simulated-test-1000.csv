@@ -1,0 +1,1001 @@
+id,name,category,city,launch_city,result,details
+1,مطبخ غادة,عبايات,الرياض,True,pass,bulk_upload: pass | long_prep: pass | relative_bank: pass | webhook_delay: pass | courier_rejects: pass
+2,مطبخ سعد,أكل وحلويات,الرياض,True,pass,pickup: pass | courier_rejects: pass
+3,أم ليان,ملابس أطفال,أبها,False,blocked,city: blocked | bulk_upload: pass | gift: pass | bnpl: pass | zatca_invoice_fail: pass
+4,حرفة أسماء,ملابس أطفال,الرياض,True,pass,bnpl: pass | gateway_partial: pass | tracking_stale: pass | email_bounce: pass
+5,سفرة هند,منتجات رقمية,مكة المكرمة,False,blocked,city: blocked | digital: blocked
+6,خيرات سلمى,خدمات منزلية,جدة,True,blocked,services: blocked
+7,حرفة العنود,أكل وحلويات,الرياض,True,pass,notify_me: pass | accessibility_buyer: pass | vacation: pass | tracking_stale: pass
+8,حرفة الهنوف,ملابس أطفال,الدمام والخبر,True,pass,variants: pass | relative_bank: pass | voice_owner: pass | address_api_down: pass
+9,مطبخ الهنوف,ملابس أطفال,الرياض,True,limit,notify_me: pass | variants: pass | personalise: limit | gateway_partial: pass | zatca_invoice_fail: pass
+10,خيرات ريم,ملابس أطفال,حائل,False,blocked,city: blocked | gift: pass | zatca_invoice_fail: pass | double_charge: pass
+11,دار منيرة,تمور وقهوة,الرياض,True,limit,gcc_buyers: limit | b2b_invoice: limit | tiered: pass | vacation: pass | zatca_invoice_fail: pass | address_api_down: pass
+12,دار الجوهرة,ملابس أطفال,الأحساء,False,blocked,city: blocked | bulk_upload: pass | variants: pass | voice_owner: pass | whatsapp_fail: pass | double_charge: pass
+13,روائح الجوهرة,أكل وحلويات,الرياض,True,pass,variants: pass | pickup: pass | zatca_invoice_fail: pass
+14,روائح الجوهرة,أكل وحلويات,جدة,True,pass,capacity: pass | gift: pass | accessibility_buyer: pass | tracking_stale: pass
+15,ركن نورة,تمور وقهوة,بريدة,True,pass,coupon: pass | preorder: pass | peak_traffic: pass | zatca_invoice_fail: pass
+16,مطبخ حصة,أكل وحلويات,الرياض,True,limit,notify_me: pass | subscription: limit | gateway_partial: pass
+17,مطبخ عبير,عبايات,أبها,False,blocked,city: blocked | custom: pass | variants: pass | voice_owner: pass | accessibility_buyer: pass | gateway_partial: pass | webhook_delay: pass
+18,نكهة سلمى,تطريز,المدينة المنورة,False,blocked,city: blocked | custom: pass | bulk_upload: pass | variants: pass | accessibility_buyer: pass | zatca_invoice_fail: pass
+19,حرفة مها,أكل وحلويات,الرياض,True,limit,coupon: pass | subscription: limit | notify_me: pass | helper: limit | address_api_down: pass | whatsapp_fail: pass | peak_traffic: pass
+20,سفرة مها,عطور وبخور,الرياض,True,limit,gcc_buyers: limit | gift: pass | address_api_down: pass | whatsapp_fail: pass
+21,ركن الهنوف,تمور وقهوة,أبها,False,blocked,city: blocked | tiered: pass | multi_city: limit | voice_owner: pass | email_bounce: pass | address_api_down: pass
+22,ركن العنود,تطريز,المدينة المنورة,False,blocked,city: blocked | variants: pass | coupon: pass | relative_bank: pass | vacation: pass | courier_rejects: pass | email_bounce: pass | zatca_invoice_fail: pass
+23,حرفة حصة,فخار وحرف يدوية,جدة,True,limit,gift: pass | english: limit | long_prep: pass
+24,دار هند,أكل وحلويات,المدينة المنورة,False,blocked,city: blocked | gift: pass | voice_owner: pass | vacation: pass | peak_traffic: pass
+25,ركن منيرة,أكل وحلويات,جازان,False,blocked,city: blocked | long_prep: pass | preorder: pass | helper: limit | voice_owner: pass | peak_traffic: pass
+26,بيت جود,فخار وحرف يدوية,الرياض,True,limit,dispute_video: pass | english: limit | whatsapp_fail: pass | courier_rejects: pass
+27,روائح وعد,تطريز,المدينة المنورة,False,blocked,city: blocked | long_prep: pass | bulk_upload: pass | voice_owner: pass | webhook_delay: pass | zatca_invoice_fail: pass
+28,أنامل منيرة,أكل وحلويات,الرياض,True,limit,variants: pass | subscription: limit | relative_bank: pass | webhook_delay: pass
+29,لمسات الهنوف,عبايات,الرياض,True,limit,english: limit | variants: pass | gcc_buyers: limit | relative_bank: pass | tracking_stale: pass
+30,روائح منيرة,أكل وحلويات,الرياض,True,pass,bnpl: pass | gift: pass | voice_owner: pass | double_charge: pass | webhook_delay: pass
+31,لمسات جود,أكل وحلويات,الرياض,True,limit,subscription: limit | pickup: pass | voice_owner: pass | address_api_down: pass
+32,أنامل سعد,تمور وقهوة,مكة المكرمة,False,blocked,city: blocked | gift: pass | preorder: pass | voice_owner: pass | webhook_delay: pass
+33,نكهة مها,أكل وحلويات,الرياض,True,limit,coupon: pass | b2b_invoice: limit | long_prep: pass | voice_owner: pass | email_bounce: pass | webhook_delay: pass
+34,خيرات الجوهرة,أكل وحلويات,الرياض,True,limit,capacity: pass | preorder: pass | b2b_invoice: limit | vacation: pass | double_charge: pass
+35,أم سعد,ملابس أطفال,مكة المكرمة,False,blocked,city: blocked | notify_me: pass | variants: pass | zatca_invoice_fail: pass | tracking_stale: pass
+36,نكهة لطيفة,ولائم مجمّدة,الأحساء,False,blocked,city: blocked | pickup: pass | vacation: pass | double_charge: pass | otp_delay: pass
+37,نكهة العنود,خدمات منزلية,جازان,False,blocked,city: blocked | services: blocked
+38,روائح عبير,أكل وحلويات,الرياض,True,pass,coupon: pass | variants: pass | pickup: pass | accessibility_buyer: pass | peak_traffic: pass
+39,أنامل حصة,أكل وحلويات,جدة,True,pass,long_prep: pass | courier_rejects: pass | zatca_invoice_fail: pass
+40,مطبخ سلمى,ملابس أطفال,جدة,True,limit,notify_me: pass | helper: limit | otp_delay: pass
+41,لمسات نورة,عطور وبخور,جازان,False,blocked,city: blocked | variants: pass | voice_owner: pass | peak_traffic: pass | tracking_stale: pass
+42,ركن شهد,فخار وحرف يدوية,الرياض,True,pass,custom: pass | gift: pass | accessibility_buyer: pass | webhook_delay: pass | gateway_partial: pass | whatsapp_fail: pass
+43,دار سلمى,فخار وحرف يدوية,الأحساء,False,blocked,city: blocked | long_prep: pass | custom: pass | dispute_video: pass | otp_delay: pass | address_api_down: pass
+44,مطبخ سعد,فخار وحرف يدوية,حائل,False,blocked,city: blocked | fragile: pass | accessibility_buyer: pass | email_bounce: pass
+45,حرفة لطيفة,خدمات منزلية,الدمام والخبر,True,blocked,services: blocked
+46,مطبخ سعد,خدمات منزلية,حائل,False,blocked,city: blocked | services: blocked
+47,سفرة مها,ولائم مجمّدة,الرياض,True,limit,pickup: pass | cod: limit | relative_bank: pass | whatsapp_fail: pass | address_api_down: pass | email_bounce: pass
+48,خيرات مها,عطور وبخور,الدمام والخبر,True,limit,coupon: pass | liquid: pass | b2b_invoice: limit | accessibility_buyer: pass | helper: limit | address_api_down: pass | otp_delay: pass | email_bounce: pass
+49,مطبخ سعد,أكل وحلويات,المدينة المنورة,False,blocked,city: blocked | custom: pass | bnpl: pass | courier_rejects: pass
+50,نكهة فهد,صابون ومستحضرات عناية,جدة,True,blocked,licence: blocked
+51,روائح الهنوف,تطريز,مكة المكرمة,False,blocked,city: blocked | english: limit | long_prep: pass | voice_owner: pass | helper: limit | zatca_invoice_fail: pass
+52,خيرات مها,عطور وبخور,جدة,True,limit,bnpl: pass | variants: pass | b2b_invoice: limit | accessibility_buyer: pass | bnpl_declined: pass
+53,خيرات ليان,أكل وحلويات,الدمام والخبر,True,pass,tiered: pass | notify_me: pass | variants: pass | double_charge: pass | email_bounce: pass
+54,مطبخ لطيفة,تطريز,مكة المكرمة,False,blocked,city: blocked | personalise: limit | english: limit | variants: pass | email_bounce: pass | courier_rejects: pass | webhook_delay: pass
+55,خيرات ريم,أكل وحلويات,حائل,False,blocked,city: blocked | tiered: pass | coupon: pass | courier_rejects: pass
+56,مطبخ غادة,منتجات رقمية,بريدة,True,blocked,digital: blocked
+57,خيرات لطيفة,أكل وحلويات,الرياض,True,limit,capacity: pass | subscription: limit | relative_bank: pass | courier_rejects: pass
+58,أم لطيفة,عبايات,بريدة,True,limit,english: limit | courier_rejects: pass | otp_delay: pass
+59,نكهة شهد,خدمات منزلية,الرياض,True,blocked,services: blocked
+60,حرفة شهد,أكل وحلويات,الدمام والخبر,True,limit,personalise: limit | subscription: limit | voice_owner: pass | vacation: pass | gateway_partial: pass | double_charge: pass
+61,حرفة عبير,أكل وحلويات,بريدة,True,limit,long_prep: pass | personalise: limit | relative_bank: pass
+62,ركن الجوهرة,تطريز,الدمام والخبر,True,limit,custom: pass | english: limit | address_api_down: pass | gateway_partial: pass
+63,بيت نورة,تطريز,الدمام والخبر,True,limit,long_prep: pass | personalise: limit | otp_delay: pass
+64,دار الهنوف,عطور وبخور,الرياض,True,pass,gift: pass | zatca_invoice_fail: pass | address_api_down: pass
+65,ركن جود,أكل وحلويات,الرياض,True,pass,long_prep: pass | tiered: pass | accessibility_buyer: pass | relative_bank: pass | zatca_invoice_fail: pass
+66,سفرة ليان,عبايات,المدينة المنورة,False,blocked,city: blocked | bulk_upload: pass | english: limit | accessibility_buyer: pass | zatca_invoice_fail: pass | email_bounce: pass
+67,حرفة سعد,أكل وحلويات,الأحساء,False,blocked,city: blocked | capacity: pass | preorder: pass | helper: limit | courier_rejects: pass
+68,حرفة وعد,عطور وبخور,الرياض,True,pass,variants: pass | bnpl: pass | gift: pass | courier_rejects: pass
+69,سفرة أسماء,عطور وبخور,الرياض,True,limit,b2b_invoice: limit | variants: pass | voice_owner: pass | gateway_partial: pass
+70,دار هند,أكل وحلويات,جدة,True,pass,custom: pass | vacation: pass | webhook_delay: pass
+71,نكهة مها,أكل وحلويات,جدة,True,pass,variants: pass | long_prep: pass | gift: pass | otp_delay: pass
+72,لمسات أسماء,أكل وحلويات,الدمام والخبر,True,pass,variants: pass | gift: pass
+73,حرفة الجوهرة,أكل وحلويات,حائل,False,blocked,city: blocked | bnpl: pass | preorder: pass | webhook_delay: pass | email_bounce: pass | bnpl_declined: pass
+74,روائح شهد,عطور وبخور,الرياض,True,limit,gift: pass | b2b_invoice: limit | vacation: pass | double_charge: pass | email_bounce: pass | zatca_invoice_fail: pass
+75,حرفة نورة,أكل وحلويات,حائل,False,blocked,city: blocked | b2b_invoice: limit | personalise: limit | long_prep: pass | relative_bank: pass | zatca_invoice_fail: pass | tracking_stale: pass
+76,بيت غادة,أكل وحلويات,تبوك,False,blocked,city: blocked | custom: pass | coupon: pass | preorder: pass | helper: limit
+77,أنامل عبير,أكل وحلويات,الرياض,True,pass,custom: pass | coupon: pass | email_bounce: pass
+78,حرفة منيرة,عبايات,الدمام والخبر,True,limit,gcc_buyers: limit | notify_me: pass | otp_delay: pass | email_bounce: pass
+79,أم نورة,صابون ومستحضرات عناية,الأحساء,False,blocked,city: blocked | licence: blocked
+80,أنامل وعد,ملابس أطفال,أبها,False,blocked,city: blocked | variants: pass | personalise: limit | voice_owner: pass | webhook_delay: pass
+81,بيت شهد,أكل وحلويات,الرياض,True,limit,capacity: pass | subscription: limit | relative_bank: pass | address_api_down: pass | courier_rejects: pass | zatca_invoice_fail: pass
+82,حرفة منيرة,أكل وحلويات,جدة,True,pass,notify_me: pass | capacity: pass | vacation: pass | zatca_invoice_fail: pass
+83,مطبخ ليان,أكل وحلويات,الرياض,True,pass,pickup: pass | voice_owner: pass | webhook_delay: pass
+84,ركن هند,فخار وحرف يدوية,جازان,False,blocked,city: blocked | long_prep: pass | dispute_video: pass | gift: pass | email_bounce: pass | whatsapp_fail: pass
+85,بيت منيرة,ولائم مجمّدة,حائل,False,blocked,city: blocked | notify_me: pass | cod: limit | gateway_partial: pass | peak_traffic: pass
+86,سفرة جود,أكل وحلويات,المدينة المنورة,False,blocked,city: blocked | preorder: pass | tiered: pass | bnpl: pass | helper: limit | voice_owner: pass | peak_traffic: pass
+87,مطبخ وعد,تمور وقهوة,الدمام والخبر,True,limit,gcc_buyers: limit | gift: pass | variants: pass | gateway_partial: pass
+88,خيرات حصة,عطور وبخور,الدمام والخبر,True,pass,gift: pass | accessibility_buyer: pass | whatsapp_fail: pass
+89,مطبخ ريم,صابون ومستحضرات عناية,الرياض,True,blocked,licence: blocked
+90,سفرة شهد,أكل وحلويات,الدمام والخبر,True,limit,personalise: limit | email_bounce: pass
+91,لمسات منيرة,أكل وحلويات,المدينة المنورة,False,blocked,city: blocked | subscription: limit | gift: pass | accessibility_buyer: pass | whatsapp_fail: pass | zatca_invoice_fail: pass
+92,لمسات منيرة,صابون ومستحضرات عناية,الرياض,True,blocked,licence: blocked
+93,أنامل العنود,ملابس أطفال,الرياض,True,limit,personalise: limit | notify_me: pass | relative_bank: pass | tracking_stale: pass | otp_delay: pass | webhook_delay: pass
+94,بيت منيرة,أكل وحلويات,جدة,True,pass,bnpl: pass | voice_owner: pass | whatsapp_fail: pass
+95,أنامل غادة,منتجات رقمية,الرياض,True,blocked,digital: blocked
+96,سفرة فهد,خدمات منزلية,مكة المكرمة,False,blocked,city: blocked | services: blocked
+97,نكهة جود,تمور وقهوة,الدمام والخبر,True,limit,variants: pass | b2b_invoice: limit | preorder: pass | voice_owner: pass | relative_bank: pass | whatsapp_fail: pass
+98,خيرات منيرة,فخار وحرف يدوية,مكة المكرمة,False,blocked,city: blocked | dispute_video: pass | fragile: pass | long_prep: pass | accessibility_buyer: pass | voice_owner: pass | courier_rejects: pass | peak_traffic: pass
+99,مطبخ عبير,أكل وحلويات,الدمام والخبر,True,limit,preorder: pass | gift: pass | helper: limit | double_charge: pass | otp_delay: pass
+100,أم سعد,أكل وحلويات,جدة,True,limit,subscription: limit | tiered: pass | variants: pass | webhook_delay: pass | double_charge: pass | gateway_partial: pass
+101,حرفة شهد,عبايات,الدمام والخبر,True,pass,long_prep: pass | webhook_delay: pass | otp_delay: pass
+102,بيت ريم,تمور وقهوة,جازان,False,blocked,city: blocked | multi_city: limit | accessibility_buyer: pass | relative_bank: pass | webhook_delay: pass | double_charge: pass
+103,بيت نورة,أكل وحلويات,الرياض,True,limit,personalise: limit | custom: pass | preorder: pass | peak_traffic: pass
+104,ركن العنود,فخار وحرف يدوية,الرياض,True,pass,dispute_video: pass | custom: pass | otp_delay: pass
+105,لمسات غادة,منتجات رقمية,المدينة المنورة,False,blocked,city: blocked | digital: blocked
+106,خيرات سلمى,ولائم مجمّدة,الرياض,True,limit,chilled: limit | cod: limit | subscription: limit | zatca_invoice_fail: pass | gateway_partial: pass
+107,أم نورة,أكل وحلويات,مكة المكرمة,False,blocked,city: blocked | variants: pass | whatsapp_fail: pass | double_charge: pass
+108,مطبخ عبير,أكل وحلويات,جدة,True,pass,custom: pass | notify_me: pass | gateway_partial: pass | tracking_stale: pass
+109,دار ليان,أكل وحلويات,الرياض,True,pass,custom: pass | coupon: pass | voice_owner: pass | whatsapp_fail: pass
+110,لمسات جود,منتجات رقمية,الدمام والخبر,True,blocked,digital: blocked
+111,دار غادة,عبايات,مكة المكرمة,False,blocked,city: blocked | coupon: pass | bulk_upload: pass | notify_me: pass | voice_owner: pass | gateway_partial: pass
+112,دار فهد,عبايات,جدة,True,pass,notify_me: pass
+113,خيرات هند,خدمات منزلية,الرياض,True,blocked,services: blocked
+114,لمسات سعد,أكل وحلويات,الرياض,True,limit,bnpl: pass | coupon: pass | subscription: limit | voice_owner: pass | accessibility_buyer: pass | zatca_invoice_fail: pass | courier_rejects: pass | webhook_delay: pass
+115,مطبخ جود,أكل وحلويات,جدة,True,limit,coupon: pass | helper: limit | zatca_invoice_fail: pass | otp_delay: pass
+116,خيرات الهنوف,أكل وحلويات,حائل,False,blocked,city: blocked | personalise: limit | tiered: pass | otp_delay: pass
+117,حرفة عبير,تطريز,تبوك,False,blocked,city: blocked | variants: pass | coupon: pass | voice_owner: pass | vacation: pass | whatsapp_fail: pass
+118,لمسات أسماء,صابون ومستحضرات عناية,جدة,True,blocked,licence: blocked
+119,أم مها,ملابس أطفال,الرياض,True,limit,personalise: limit | tracking_stale: pass | peak_traffic: pass
+120,دار ليان,عطور وبخور,جدة,True,limit,liquid: pass | coupon: pass | helper: limit | relative_bank: pass
+121,سفرة نورة,تطريز,جدة,True,pass,custom: pass | gift: pass | coupon: pass | accessibility_buyer: pass | courier_rejects: pass
+122,بيت عبير,أكل وحلويات,الرياض,True,pass,bnpl: pass | double_charge: pass | webhook_delay: pass
+123,حرفة هند,أكل وحلويات,بريدة,True,limit,bnpl: pass | capacity: pass | tiered: pass | bnpl_refund: limit | address_api_down: pass
+124,دار عبير,تطريز,جدة,True,pass,variants: pass | vacation: pass | peak_traffic: pass
+125,خيرات العنود,أكل وحلويات,جدة,True,limit,custom: pass | tiered: pass | helper: limit | otp_delay: pass | peak_traffic: pass
+126,بيت الهنوف,عطور وبخور,أبها,False,blocked,city: blocked | bnpl: pass | peak_traffic: pass
+127,سفرة نورة,تطريز,الرياض,True,pass,coupon: pass | variants: pass | accessibility_buyer: pass | double_charge: pass
+128,ركن هند,أكل وحلويات,الرياض,True,limit,b2b_invoice: limit | bnpl: pass | long_prep: pass | zatca_invoice_fail: pass
+129,أنامل ليان,أكل وحلويات,الرياض,True,pass,coupon: pass | tiered: pass | gateway_partial: pass | whatsapp_fail: pass
+130,خيرات أسماء,صابون ومستحضرات عناية,الأحساء,False,blocked,city: blocked | licence: blocked
+131,سفرة منيرة,تمور وقهوة,جدة,True,pass,coupon: pass | preorder: pass | gift: pass | voice_owner: pass | tracking_stale: pass | double_charge: pass | zatca_invoice_fail: pass
+132,خيرات سعد,عبايات,الرياض,True,limit,english: limit | variants: pass | helper: limit | accessibility_buyer: pass | otp_delay: pass
+133,بيت عبير,عطور وبخور,المدينة المنورة,False,blocked,city: blocked | liquid: pass | b2b_invoice: limit | peak_traffic: pass | whatsapp_fail: pass
+134,أنامل عبير,عبايات,أبها,False,blocked,city: blocked | bulk_upload: pass | english: limit | coupon: pass | whatsapp_fail: pass
+135,سفرة وعد,ولائم مجمّدة,جدة,True,limit,capacity: pass | subscription: limit | vacation: pass | gateway_partial: pass | otp_delay: pass
+136,روائح شهد,أكل وحلويات,الأحساء,False,blocked,city: blocked | capacity: pass | coupon: pass | voice_owner: pass | otp_delay: pass
+137,خيرات وعد,عطور وبخور,بريدة,True,limit,b2b_invoice: limit | variants: pass | relative_bank: pass | accessibility_buyer: pass | whatsapp_fail: pass | address_api_down: pass | peak_traffic: pass
+138,لمسات ريم,ملابس أطفال,المدينة المنورة,False,blocked,city: blocked | notify_me: pass | zatca_invoice_fail: pass | courier_rejects: pass
+139,دار وعد,تطريز,المدينة المنورة,False,blocked,city: blocked | bulk_upload: pass | custom: pass | long_prep: pass | accessibility_buyer: pass | gateway_partial: pass
+140,نكهة سلمى,عطور وبخور,الأحساء,False,blocked,city: blocked | liquid: pass | otp_delay: pass | peak_traffic: pass
+141,روائح غادة,تطريز,الرياض,True,limit,long_prep: pass | custom: pass | helper: limit | whatsapp_fail: pass
+142,مطبخ غادة,أكل وحلويات,مكة المكرمة,False,blocked,city: blocked | variants: pass | vacation: pass | zatca_invoice_fail: pass | courier_rejects: pass
+143,بيت سعد,عطور وبخور,جازان,False,blocked,city: blocked | b2b_invoice: limit | relative_bank: pass | helper: limit | courier_rejects: pass | double_charge: pass | address_api_down: pass
+144,أم الهنوف,خدمات منزلية,الرياض,True,blocked,services: blocked
+145,أم ليان,عطور وبخور,المدينة المنورة,False,blocked,city: blocked | liquid: pass | gift: pass | coupon: pass | tracking_stale: pass | gateway_partial: pass
+146,خيرات غادة,أكل وحلويات,المدينة المنورة,False,blocked,city: blocked | gift: pass | capacity: pass | zatca_invoice_fail: pass | peak_traffic: pass
+147,سفرة عبير,منتجات رقمية,المدينة المنورة,False,blocked,city: blocked | digital: blocked
+148,دار منيرة,أكل وحلويات,بريدة,True,limit,bnpl: pass | capacity: pass | subscription: limit | voice_owner: pass | helper: limit | tracking_stale: pass | gateway_partial: pass
+149,دار الهنوف,تطريز,مكة المكرمة,False,blocked,city: blocked | coupon: pass | long_prep: pass | relative_bank: pass | email_bounce: pass | webhook_delay: pass
+150,نكهة منيرة,أكل وحلويات,جدة,True,limit,subscription: limit | variants: pass | gateway_partial: pass
+151,أم الهنوف,خدمات منزلية,أبها,False,blocked,city: blocked | services: blocked
+152,لمسات وعد,أكل وحلويات,جازان,False,blocked,city: blocked | pickup: pass
+153,نكهة لطيفة,فخار وحرف يدوية,تبوك,False,blocked,city: blocked | long_prep: pass | english: limit | relative_bank: pass | tracking_stale: pass | otp_delay: pass
+154,لمسات فهد,صابون ومستحضرات عناية,الرياض,True,blocked,licence: blocked
+155,سفرة الهنوف,منتجات رقمية,الرياض,True,blocked,digital: blocked
+156,لمسات ريم,تمور وقهوة,الدمام والخبر,True,pass,preorder: pass | vacation: pass | tracking_stale: pass
+157,خيرات نورة,عطور وبخور,الدمام والخبر,True,limit,gcc_buyers: limit | accessibility_buyer: pass | vacation: pass | whatsapp_fail: pass | gateway_partial: pass
+158,سفرة مها,تطريز,الرياض,True,pass,variants: pass | zatca_invoice_fail: pass | courier_rejects: pass
+159,دار هند,عبايات,الرياض,True,limit,coupon: pass | english: limit | helper: limit | vacation: pass | email_bounce: pass | address_api_down: pass | whatsapp_fail: pass
+160,دار الهنوف,تطريز,الرياض,True,limit,personalise: limit | english: limit | long_prep: pass | gateway_partial: pass | whatsapp_fail: pass | double_charge: pass
+161,أم ليان,منتجات رقمية,بريدة,True,blocked,digital: blocked
+162,نكهة مها,فخار وحرف يدوية,جدة,True,pass,custom: pass | email_bounce: pass | courier_rejects: pass | zatca_invoice_fail: pass
+163,ركن لطيفة,فخار وحرف يدوية,الرياض,True,pass,long_prep: pass | custom: pass | zatca_invoice_fail: pass | courier_rejects: pass
+164,ركن وعد,عبايات,الرياض,True,pass,long_prep: pass | custom: pass | vacation: pass | webhook_delay: pass | gateway_partial: pass | address_api_down: pass
+165,ركن هند,عطور وبخور,مكة المكرمة,False,blocked,city: blocked | bnpl: pass | gift: pass | whatsapp_fail: pass
+166,دار وعد,فخار وحرف يدوية,الدمام والخبر,True,pass,long_prep: pass | relative_bank: pass | accessibility_buyer: pass | webhook_delay: pass
+167,أنامل العنود,عبايات,مكة المكرمة,False,blocked,city: blocked | long_prep: pass | variants: pass | notify_me: pass | vacation: pass | helper: limit | email_bounce: pass | tracking_stale: pass | whatsapp_fail: pass
+168,نكهة سلمى,ولائم مجمّدة,الرياض,True,pass,notify_me: pass | vacation: pass | address_api_down: pass | otp_delay: pass
+169,ركن وعد,عطور وبخور,جازان,False,blocked,city: blocked | coupon: pass | b2b_invoice: limit | peak_traffic: pass
+170,خيرات فهد,فخار وحرف يدوية,بريدة,True,pass,long_prep: pass | dispute_video: pass | relative_bank: pass | peak_traffic: pass
+171,حرفة وعد,أكل وحلويات,جدة,True,limit,bnpl: pass | email_bounce: pass | gateway_partial: pass | bnpl_refund: limit
+172,سفرة ريم,أكل وحلويات,الدمام والخبر,True,limit,tiered: pass | capacity: pass | subscription: limit | relative_bank: pass | double_charge: pass | courier_rejects: pass | otp_delay: pass
+173,دار شهد,عبايات,الرياض,True,pass,long_prep: pass | bnpl: pass | voice_owner: pass | relative_bank: pass | email_bounce: pass | courier_rejects: pass
+174,روائح شهد,خدمات منزلية,الرياض,True,blocked,services: blocked
+175,حرفة ريم,أكل وحلويات,الرياض,True,limit,b2b_invoice: limit | coupon: pass | whatsapp_fail: pass | double_charge: pass
+176,بيت سعد,أكل وحلويات,الأحساء,False,blocked,city: blocked | variants: pass | preorder: pass | accessibility_buyer: pass | relative_bank: pass | whatsapp_fail: pass | double_charge: pass
+177,أنامل شهد,فخار وحرف يدوية,الرياض,True,pass,long_prep: pass | fragile: pass
+178,مطبخ شهد,أكل وحلويات,الرياض,True,limit,personalise: limit | relative_bank: pass | courier_rejects: pass
+179,بيت هند,عبايات,الرياض,True,limit,english: limit | email_bounce: pass | gateway_partial: pass | whatsapp_fail: pass
+180,أم نورة,خدمات منزلية,الدمام والخبر,True,blocked,services: blocked
+181,مطبخ ريم,عبايات,جدة,True,limit,variants: pass | bnpl: pass | accessibility_buyer: pass | voice_owner: pass | gateway_partial: pass | bnpl_refund: limit | peak_traffic: pass
+182,لمسات جود,تمور وقهوة,جدة,True,pass,gift: pass | voice_owner: pass | accessibility_buyer: pass | address_api_down: pass
+183,أنامل فهد,أكل وحلويات,بريدة,True,limit,custom: pass | long_prep: pass | b2b_invoice: limit | relative_bank: pass | helper: limit | otp_delay: pass | courier_rejects: pass
+184,خيرات الهنوف,أكل وحلويات,الرياض,True,limit,gift: pass | notify_me: pass | pickup: pass | helper: limit | otp_delay: pass
+185,مطبخ الجوهرة,أكل وحلويات,جدة,True,pass,capacity: pass | gift: pass | accessibility_buyer: pass | double_charge: pass
+186,ركن وعد,عطور وبخور,المدينة المنورة,False,blocked,city: blocked | b2b_invoice: limit | liquid: pass | bnpl: pass | helper: limit | voice_owner: pass | bnpl_declined: pass | gateway_partial: pass | peak_traffic: pass
+187,أم سعد,أكل وحلويات,تبوك,False,blocked,city: blocked | capacity: pass | long_prep: pass | coupon: pass | courier_rejects: pass
+188,حرفة منيرة,تطريز,الرياض,True,pass,long_prep: pass | accessibility_buyer: pass | webhook_delay: pass
+189,نكهة سلمى,تطريز,جدة,True,limit,custom: pass | personalise: limit | relative_bank: pass | gateway_partial: pass | whatsapp_fail: pass
+190,نكهة الجوهرة,أكل وحلويات,الرياض,True,pass,long_prep: pass | double_charge: pass | tracking_stale: pass
+191,دار العنود,فخار وحرف يدوية,حائل,False,blocked,city: blocked | fragile: pass | custom: pass | courier_rejects: pass
+192,ركن سلمى,أكل وحلويات,المدينة المنورة,False,blocked,city: blocked | subscription: limit | preorder: pass | coupon: pass | accessibility_buyer: pass | webhook_delay: pass | courier_rejects: pass
+193,دار سلمى,أكل وحلويات,مكة المكرمة,False,blocked,city: blocked | b2b_invoice: limit | subscription: limit | zatca_invoice_fail: pass
+194,نكهة سلمى,أكل وحلويات,الرياض,True,limit,subscription: limit | helper: limit
+195,أم غادة,تطريز,الدمام والخبر,True,pass,variants: pass | bulk_upload: pass | double_charge: pass
+196,خيرات سلمى,تطريز,الرياض,True,limit,personalise: limit | english: limit | accessibility_buyer: pass | helper: limit | otp_delay: pass
+197,روائح مها,فخار وحرف يدوية,جدة,True,pass,dispute_video: pass | fragile: pass | vacation: pass | tracking_stale: pass
+198,ركن حصة,أكل وحلويات,الدمام والخبر,True,pass,long_prep: pass | notify_me: pass | webhook_delay: pass | address_api_down: pass | tracking_stale: pass
+199,لمسات منيرة,أكل وحلويات,جدة,True,limit,coupon: pass | long_prep: pass | personalise: limit | gateway_partial: pass | webhook_delay: pass | tracking_stale: pass
+200,حرفة سلمى,عبايات,الدمام والخبر,True,pass,bulk_upload: pass | coupon: pass | peak_traffic: pass | tracking_stale: pass
+201,بيت وعد,أكل وحلويات,أبها,False,blocked,city: blocked | subscription: limit | variants: pass | preorder: pass | double_charge: pass | courier_rejects: pass
+202,لمسات الهنوف,ملابس أطفال,جدة,True,limit,personalise: limit | gift: pass | accessibility_buyer: pass | double_charge: pass | whatsapp_fail: pass
+203,بيت مها,ولائم مجمّدة,الرياض,True,limit,subscription: limit | capacity: pass | pickup: pass | vacation: pass | courier_rejects: pass | whatsapp_fail: pass
+204,خيرات سعد,عبايات,مكة المكرمة,False,blocked,city: blocked | coupon: pass | bulk_upload: pass | long_prep: pass | double_charge: pass | whatsapp_fail: pass
+205,مطبخ منيرة,ملابس أطفال,بريدة,True,pass,variants: pass | gift: pass | bnpl: pass | webhook_delay: pass
+206,مطبخ سلمى,ولائم مجمّدة,جدة,True,limit,subscription: limit | chilled: limit | address_api_down: pass
+207,نكهة جود,عبايات,الدمام والخبر,True,limit,variants: pass | custom: pass | bnpl: pass | helper: limit | email_bounce: pass | gateway_partial: pass
+208,نكهة أسماء,ولائم مجمّدة,الدمام والخبر,True,limit,cod: limit | address_api_down: pass
+209,دار غادة,أكل وحلويات,الرياض,True,pass,variants: pass | capacity: pass | long_prep: pass | accessibility_buyer: pass | courier_rejects: pass | gateway_partial: pass
+210,أنامل ليان,أكل وحلويات,المدينة المنورة,False,blocked,city: blocked | long_prep: pass | subscription: limit | relative_bank: pass | otp_delay: pass | zatca_invoice_fail: pass | webhook_delay: pass
+211,لمسات نورة,عبايات,مكة المكرمة,False,blocked,city: blocked | english: limit | bnpl: pass | coupon: pass | accessibility_buyer: pass | courier_rejects: pass
+212,نكهة فهد,فخار وحرف يدوية,الرياض,True,limit,fragile: pass | gift: pass | english: limit | accessibility_buyer: pass | tracking_stale: pass | peak_traffic: pass | otp_delay: pass
+213,حرفة أسماء,تمور وقهوة,الرياض,True,limit,gift: pass | multi_city: limit | gcc_buyers: limit | relative_bank: pass | address_api_down: pass | whatsapp_fail: pass | email_bounce: pass
+214,حرفة ليان,عبايات,الرياض,True,pass,bulk_upload: pass | variants: pass | relative_bank: pass | gateway_partial: pass
+215,مطبخ ريم,تمور وقهوة,مكة المكرمة,False,blocked,city: blocked | preorder: pass | vacation: pass | relative_bank: pass | email_bounce: pass | gateway_partial: pass
+216,ركن الجوهرة,منتجات رقمية,المدينة المنورة,False,blocked,city: blocked | digital: blocked
+217,مطبخ منيرة,ولائم مجمّدة,بريدة,True,limit,subscription: limit | capacity: pass | chilled: limit | voice_owner: pass | courier_rejects: pass | peak_traffic: pass | whatsapp_fail: pass
+218,حرفة العنود,خدمات منزلية,الرياض,True,blocked,services: blocked
+219,بيت نورة,أكل وحلويات,جازان,False,blocked,city: blocked | coupon: pass | subscription: limit | vacation: pass | peak_traffic: pass
+220,روائح جود,صابون ومستحضرات عناية,جدة,True,blocked,licence: blocked
+221,نكهة مها,أكل وحلويات,الأحساء,False,blocked,city: blocked | bnpl: pass | personalise: limit | email_bounce: pass | double_charge: pass | bnpl_refund: limit
+222,روائح نورة,أكل وحلويات,جدة,True,limit,subscription: limit | tiered: pass | zatca_invoice_fail: pass | peak_traffic: pass
+223,لمسات ليان,تطريز,الدمام والخبر,True,limit,bulk_upload: pass | personalise: limit
+224,خيرات سلمى,أكل وحلويات,حائل,False,blocked,city: blocked | coupon: pass | gift: pass | custom: pass | relative_bank: pass | helper: limit | otp_delay: pass
+225,ركن هند,تمور وقهوة,بريدة,True,limit,multi_city: limit | preorder: pass | tracking_stale: pass
+226,لمسات سلمى,عبايات,الدمام والخبر,True,pass,custom: pass | notify_me: pass | double_charge: pass | zatca_invoice_fail: pass
+227,خيرات الهنوف,أكل وحلويات,مكة المكرمة,False,blocked,city: blocked | pickup: pass | custom: pass | email_bounce: pass
+228,نكهة لطيفة,تطريز,الرياض,True,limit,english: limit | coupon: pass | webhook_delay: pass
+229,لمسات سعد,ولائم مجمّدة,المدينة المنورة,False,blocked,city: blocked | notify_me: pass | peak_traffic: pass
+230,مطبخ الهنوف,تمور وقهوة,بريدة,True,limit,multi_city: limit | coupon: pass | relative_bank: pass | courier_rejects: pass | email_bounce: pass
+231,نكهة هند,تطريز,جدة,True,limit,custom: pass | personalise: limit | coupon: pass | vacation: pass | double_charge: pass | otp_delay: pass
+232,نكهة منيرة,فخار وحرف يدوية,مكة المكرمة,False,blocked,city: blocked | heavy: pass | webhook_delay: pass
+233,نكهة سعد,أكل وحلويات,المدينة المنورة,False,blocked,city: blocked | pickup: pass | gift: pass | bnpl: pass | courier_rejects: pass | zatca_invoice_fail: pass
+234,نكهة غادة,ولائم مجمّدة,جازان,False,blocked,city: blocked | cod: limit | notify_me: pass | double_charge: pass | tracking_stale: pass | zatca_invoice_fail: pass
+235,ركن نورة,ولائم مجمّدة,الرياض,True,limit,cod: limit | subscription: limit | helper: limit | courier_rejects: pass | gateway_partial: pass | address_api_down: pass
+236,نكهة فهد,أكل وحلويات,الدمام والخبر,True,pass,coupon: pass | peak_traffic: pass
+237,ركن مها,أكل وحلويات,أبها,False,blocked,city: blocked | coupon: pass | capacity: pass | voice_owner: pass | relative_bank: pass | whatsapp_fail: pass | otp_delay: pass
+238,أم وعد,خدمات منزلية,الأحساء,False,blocked,city: blocked | services: blocked
+239,حرفة لطيفة,أكل وحلويات,جدة,True,pass,gift: pass | long_prep: pass | peak_traffic: pass
+240,نكهة العنود,أكل وحلويات,جازان,False,blocked,city: blocked | long_prep: pass | capacity: pass | gateway_partial: pass
+241,روائح الجوهرة,ولائم مجمّدة,الأحساء,False,blocked,city: blocked | chilled: blocked | capacity: pass | accessibility_buyer: pass | vacation: pass | address_api_down: pass
+242,حرفة فهد,ولائم مجمّدة,جدة,True,limit,chilled: limit | relative_bank: pass | tracking_stale: pass | courier_rejects: pass
+243,بيت جود,عطور وبخور,الدمام والخبر,True,pass,gift: pass | bnpl: pass | relative_bank: pass | tracking_stale: pass | email_bounce: pass | webhook_delay: pass
+244,بيت حصة,عبايات,الرياض,True,pass,bulk_upload: pass | coupon: pass | address_api_down: pass | double_charge: pass
+245,لمسات سعد,فخار وحرف يدوية,الرياض,True,limit,long_prep: pass | gift: pass | heavy: pass | helper: limit | webhook_delay: pass | whatsapp_fail: pass
+246,حرفة نورة,أكل وحلويات,جدة,True,pass,pickup: pass | notify_me: pass | peak_traffic: pass
+247,خيرات ريم,فخار وحرف يدوية,جدة,True,limit,gift: pass | relative_bank: pass | helper: limit | peak_traffic: pass | webhook_delay: pass | email_bounce: pass
+248,حرفة شهد,تطريز,الرياض,True,pass,custom: pass | long_prep: pass | gift: pass | accessibility_buyer: pass | whatsapp_fail: pass
+249,لمسات نورة,أكل وحلويات,الرياض,True,pass,notify_me: pass | gift: pass | vacation: pass | otp_delay: pass | tracking_stale: pass | email_bounce: pass
+250,نكهة سعد,تمور وقهوة,جدة,True,pass,preorder: pass | gift: pass | peak_traffic: pass | webhook_delay: pass
+251,مطبخ مها,أكل وحلويات,المدينة المنورة,False,blocked,city: blocked | personalise: limit | pickup: pass | long_prep: pass | tracking_stale: pass | whatsapp_fail: pass | webhook_delay: pass
+252,أنامل لطيفة,فخار وحرف يدوية,الرياض,True,pass,dispute_video: pass | vacation: pass | email_bounce: pass
+253,ركن لطيفة,أكل وحلويات,الرياض,True,pass,long_prep: pass | coupon: pass | otp_delay: pass
+254,أم سلمى,ولائم مجمّدة,المدينة المنورة,False,blocked,city: blocked | capacity: pass | notify_me: pass | subscription: limit | relative_bank: pass | voice_owner: pass
+255,خيرات ليان,تمور وقهوة,الرياض,True,limit,gcc_buyers: limit | multi_city: limit | email_bounce: pass | tracking_stale: pass
+256,نكهة أسماء,تطريز,الرياض,True,pass,coupon: pass | gift: pass | voice_owner: pass | address_api_down: pass
+257,خيرات الهنوف,صابون ومستحضرات عناية,الرياض,True,blocked,licence: blocked
+258,ركن عبير,أكل وحلويات,الدمام والخبر,True,pass,capacity: pass | variants: pass | pickup: pass | tracking_stale: pass | webhook_delay: pass
+259,روائح الجوهرة,عطور وبخور,بريدة,True,limit,coupon: pass | b2b_invoice: limit | vacation: pass | email_bounce: pass | address_api_down: pass
+260,أم وعد,عطور وبخور,جدة,True,limit,gift: pass | gcc_buyers: limit | bnpl: pass | relative_bank: pass | email_bounce: pass | bnpl_declined: pass
+261,بيت هند,أكل وحلويات,الدمام والخبر,True,pass,preorder: pass | pickup: pass | tracking_stale: pass
+262,أم وعد,عبايات,جدة,True,pass,variants: pass | voice_owner: pass | zatca_invoice_fail: pass
+263,بيت غادة,تمور وقهوة,جدة,True,pass,coupon: pass | variants: pass | gateway_partial: pass | peak_traffic: pass
+264,ركن مها,خدمات منزلية,الدمام والخبر,True,blocked,services: blocked
+265,مطبخ سعد,أكل وحلويات,حائل,False,blocked,city: blocked | gift: pass | b2b_invoice: limit | relative_bank: pass | courier_rejects: pass | peak_traffic: pass | zatca_invoice_fail: pass
+266,خيرات شهد,منتجات رقمية,بريدة,True,blocked,digital: blocked
+267,مطبخ مها,عبايات,جدة,True,pass,long_prep: pass | notify_me: pass | voice_owner: pass | otp_delay: pass | peak_traffic: pass
+268,دار أسماء,أكل وحلويات,الرياض,True,pass,tiered: pass | gift: pass | webhook_delay: pass | whatsapp_fail: pass | zatca_invoice_fail: pass
+269,مطبخ الهنوف,منتجات رقمية,جدة,True,blocked,digital: blocked
+270,أم منيرة,أكل وحلويات,الرياض,True,limit,long_prep: pass | b2b_invoice: limit | bnpl: pass | bnpl_declined: pass | otp_delay: pass | double_charge: pass
+271,بيت العنود,أكل وحلويات,الدمام والخبر,True,pass,coupon: pass | bnpl: pass | relative_bank: pass | vacation: pass | otp_delay: pass | double_charge: pass | peak_traffic: pass
+272,سفرة سعد,فخار وحرف يدوية,الدمام والخبر,True,pass,heavy: pass | gift: pass | voice_owner: pass | otp_delay: pass | zatca_invoice_fail: pass
+273,حرفة شهد,ملابس أطفال,الدمام والخبر,True,pass,bnpl: pass | notify_me: pass | email_bounce: pass | address_api_down: pass | peak_traffic: pass
+274,لمسات ليان,أكل وحلويات,المدينة المنورة,False,blocked,city: blocked | b2b_invoice: limit | bnpl: pass | subscription: limit | accessibility_buyer: pass | bnpl_declined: pass
+275,نكهة سعد,خدمات منزلية,جدة,True,blocked,services: blocked
+276,أنامل سلمى,صابون ومستحضرات عناية,جدة,True,blocked,licence: blocked
+277,بيت هند,أكل وحلويات,المدينة المنورة,False,blocked,city: blocked | custom: pass | bnpl: pass | accessibility_buyer: pass | whatsapp_fail: pass | tracking_stale: pass | gateway_partial: pass
+278,مطبخ سلمى,ولائم مجمّدة,الدمام والخبر,True,limit,chilled: limit | cod: limit | subscription: limit | relative_bank: pass | gateway_partial: pass
+279,سفرة أسماء,خدمات منزلية,تبوك,False,blocked,city: blocked | services: blocked
+280,حرفة فهد,أكل وحلويات,مكة المكرمة,False,blocked,city: blocked | subscription: limit | address_api_down: pass | email_bounce: pass
+281,خيرات وعد,صابون ومستحضرات عناية,بريدة,True,blocked,licence: blocked
+282,نكهة وعد,أكل وحلويات,جدة,True,limit,subscription: limit | coupon: pass | email_bounce: pass
+283,سفرة سعد,تطريز,جازان,False,blocked,city: blocked | english: limit | bulk_upload: pass | zatca_invoice_fail: pass
+284,خيرات جود,عبايات,مكة المكرمة,False,blocked,city: blocked | bnpl: pass | notify_me: pass | gateway_partial: pass
+285,روائح شهد,تمور وقهوة,جدة,True,limit,gift: pass | b2b_invoice: limit | multi_city: limit | double_charge: pass | courier_rejects: pass | email_bounce: pass
+286,سفرة لطيفة,أكل وحلويات,أبها,False,blocked,city: blocked | capacity: pass | voice_owner: pass | gateway_partial: pass | zatca_invoice_fail: pass
+287,نكهة هند,عطور وبخور,حائل,False,blocked,city: blocked | variants: pass | gcc_buyers: limit | gift: pass | vacation: pass | gateway_partial: pass
+288,روائح ريم,صابون ومستحضرات عناية,المدينة المنورة,False,blocked,city: blocked | licence: blocked
+289,دار لطيفة,صابون ومستحضرات عناية,جدة,True,blocked,licence: blocked
+290,حرفة نورة,فخار وحرف يدوية,الدمام والخبر,True,pass,gift: pass | long_prep: pass | dispute_video: pass | peak_traffic: pass | tracking_stale: pass
+291,دار سعد,ولائم مجمّدة,حائل,False,blocked,city: blocked | subscription: limit | cod: limit | chilled: blocked | voice_owner: pass
+292,سفرة منيرة,فخار وحرف يدوية,الرياض,True,limit,dispute_video: pass | long_prep: pass | helper: limit | otp_delay: pass
+293,روائح غادة,أكل وحلويات,الرياض,True,pass,bnpl: pass | pickup: pass | bnpl_declined: pass
+294,خيرات نورة,خدمات منزلية,أبها,False,blocked,city: blocked | services: blocked
+295,أم شهد,تطريز,الرياض,True,limit,gift: pass | english: limit | voice_owner: pass | webhook_delay: pass
+296,أنامل الهنوف,أكل وحلويات,جدة,True,pass,capacity: pass | notify_me: pass | address_api_down: pass | courier_rejects: pass
+297,دار هند,أكل وحلويات,الرياض,True,limit,b2b_invoice: limit | notify_me: pass | address_api_down: pass
+298,نكهة نورة,عطور وبخور,الدمام والخبر,True,pass,liquid: pass | accessibility_buyer: pass | voice_owner: pass | otp_delay: pass | courier_rejects: pass
+299,خيرات عبير,منتجات رقمية,مكة المكرمة,False,blocked,city: blocked | digital: blocked
+300,لمسات فهد,فخار وحرف يدوية,جدة,True,pass,custom: pass | heavy: pass | relative_bank: pass | accessibility_buyer: pass | zatca_invoice_fail: pass
+301,خيرات عبير,تمور وقهوة,جدة,True,limit,multi_city: limit | gateway_partial: pass
+302,بيت هند,ولائم مجمّدة,جدة,True,limit,chilled: limit | cod: limit | webhook_delay: pass
+303,نكهة فهد,تمور وقهوة,جدة,True,limit,variants: pass | gcc_buyers: limit | accessibility_buyer: pass | webhook_delay: pass
+304,ركن مها,أكل وحلويات,بريدة,True,pass,tiered: pass | voice_owner: pass | accessibility_buyer: pass | webhook_delay: pass | address_api_down: pass
+305,لمسات سعد,منتجات رقمية,الرياض,True,blocked,digital: blocked
+306,دار ليان,عطور وبخور,جدة,True,pass,coupon: pass | variants: pass | zatca_invoice_fail: pass
+307,دار الهنوف,تطريز,الدمام والخبر,True,pass,variants: pass | long_prep: pass | courier_rejects: pass | email_bounce: pass
+308,بيت ريم,منتجات رقمية,جدة,True,blocked,digital: blocked
+309,بيت فهد,تمور وقهوة,الدمام والخبر,True,pass,tiered: pass | whatsapp_fail: pass | otp_delay: pass
+310,أم العنود,تمور وقهوة,جدة,True,limit,b2b_invoice: limit | variants: pass | email_bounce: pass | gateway_partial: pass
+311,ركن حصة,فخار وحرف يدوية,جدة,True,pass,gift: pass | heavy: pass | accessibility_buyer: pass | voice_owner: pass | address_api_down: pass | webhook_delay: pass | otp_delay: pass
+312,بيت نورة,تمور وقهوة,جدة,True,limit,gift: pass | helper: limit | email_bounce: pass | zatca_invoice_fail: pass
+313,أنامل شهد,تمور وقهوة,الرياض,True,limit,gift: pass | variants: pass | multi_city: limit | helper: limit | whatsapp_fail: pass
+314,روائح ريم,عبايات,الرياض,True,pass,long_prep: pass | bulk_upload: pass | tracking_stale: pass
+315,نكهة فهد,أكل وحلويات,الرياض,True,pass,pickup: pass | zatca_invoice_fail: pass | tracking_stale: pass
+316,أنامل حصة,أكل وحلويات,جازان,False,blocked,city: blocked | bnpl: pass | preorder: pass | courier_rejects: pass | peak_traffic: pass
+317,دار فهد,فخار وحرف يدوية,بريدة,True,pass,heavy: pass | fragile: pass | whatsapp_fail: pass
+318,روائح لطيفة,عطور وبخور,المدينة المنورة,False,blocked,city: blocked | gcc_buyers: limit | coupon: pass | email_bounce: pass | tracking_stale: pass
+319,نكهة وعد,خدمات منزلية,الرياض,True,blocked,services: blocked
+320,دار منيرة,أكل وحلويات,الرياض,True,pass,coupon: pass | gift: pass | capacity: pass | accessibility_buyer: pass | webhook_delay: pass | tracking_stale: pass
+321,حرفة جود,منتجات رقمية,جدة,True,blocked,digital: blocked
+322,أم عبير,صابون ومستحضرات عناية,الرياض,True,blocked,licence: blocked
+323,روائح سلمى,صابون ومستحضرات عناية,الدمام والخبر,True,blocked,licence: blocked
+324,ركن وعد,ولائم مجمّدة,الرياض,True,pass,pickup: pass | address_api_down: pass | otp_delay: pass
+325,مطبخ ليان,ملابس أطفال,الرياض,True,pass,bnpl: pass | notify_me: pass | voice_owner: pass | accessibility_buyer: pass | email_bounce: pass
+326,لمسات حصة,أكل وحلويات,الدمام والخبر,True,limit,b2b_invoice: limit | accessibility_buyer: pass | address_api_down: pass | tracking_stale: pass | whatsapp_fail: pass
+327,دار شهد,منتجات رقمية,الدمام والخبر,True,blocked,digital: blocked
+328,بيت عبير,تطريز,الرياض,True,limit,english: limit | custom: pass | vacation: pass | helper: limit | courier_rejects: pass | otp_delay: pass | address_api_down: pass
+329,مطبخ منيرة,عطور وبخور,جدة,True,pass,variants: pass | voice_owner: pass | gateway_partial: pass
+330,بيت نورة,أكل وحلويات,بريدة,True,pass,tiered: pass | webhook_delay: pass
+331,خيرات سلمى,فخار وحرف يدوية,الرياض,True,pass,custom: pass | dispute_video: pass | peak_traffic: pass | webhook_delay: pass
+332,مطبخ لطيفة,أكل وحلويات,الرياض,True,limit,capacity: pass | b2b_invoice: limit | helper: limit | otp_delay: pass | email_bounce: pass | webhook_delay: pass
+333,ركن الهنوف,ولائم مجمّدة,الرياض,True,pass,pickup: pass | zatca_invoice_fail: pass | gateway_partial: pass
+334,لمسات ليان,صابون ومستحضرات عناية,الرياض,True,blocked,licence: blocked
+335,مطبخ الجوهرة,ملابس أطفال,جازان,False,blocked,city: blocked | gift: pass | bulk_upload: pass | relative_bank: pass | whatsapp_fail: pass | email_bounce: pass | zatca_invoice_fail: pass
+336,لمسات لطيفة,أكل وحلويات,جازان,False,blocked,city: blocked | pickup: pass | tiered: pass | relative_bank: pass | email_bounce: pass | whatsapp_fail: pass
+337,ركن عبير,تطريز,حائل,False,blocked,city: blocked | personalise: limit | long_prep: pass | double_charge: pass | tracking_stale: pass
+338,سفرة نورة,فخار وحرف يدوية,الرياض,True,limit,heavy: pass | english: limit | vacation: pass | double_charge: pass
+339,سفرة ليان,صابون ومستحضرات عناية,الأحساء,False,blocked,city: blocked | licence: blocked
+340,بيت شهد,منتجات رقمية,جازان,False,blocked,city: blocked | digital: blocked
+341,بيت هند,منتجات رقمية,الرياض,True,blocked,digital: blocked
+342,نكهة شهد,أكل وحلويات,الدمام والخبر,True,limit,variants: pass | personalise: limit | whatsapp_fail: pass | double_charge: pass
+343,سفرة مها,أكل وحلويات,تبوك,False,blocked,city: blocked | preorder: pass | bnpl: pass | personalise: limit | tracking_stale: pass | gateway_partial: pass
+344,أم حصة,فخار وحرف يدوية,الدمام والخبر,True,pass,long_prep: pass | peak_traffic: pass | zatca_invoice_fail: pass
+345,نكهة حصة,أكل وحلويات,حائل,False,blocked,city: blocked | bnpl: pass | tiered: pass | gift: pass | vacation: pass | whatsapp_fail: pass | bnpl_refund: limit | tracking_stale: pass
+346,خيرات حصة,ولائم مجمّدة,بريدة,True,limit,chilled: limit | pickup: pass | zatca_invoice_fail: pass | webhook_delay: pass | otp_delay: pass
+347,سفرة الجوهرة,فخار وحرف يدوية,مكة المكرمة,False,blocked,city: blocked | heavy: pass | gift: pass | relative_bank: pass | accessibility_buyer: pass | peak_traffic: pass
+348,روائح أسماء,أكل وحلويات,مكة المكرمة,False,blocked,city: blocked | gift: pass | pickup: pass | preorder: pass | tracking_stale: pass | otp_delay: pass
+349,لمسات غادة,أكل وحلويات,جدة,True,pass,long_prep: pass | peak_traffic: pass | zatca_invoice_fail: pass
+350,روائح غادة,فخار وحرف يدوية,الدمام والخبر,True,pass,fragile: pass | dispute_video: pass | gift: pass | peak_traffic: pass | double_charge: pass | address_api_down: pass
+351,سفرة سلمى,منتجات رقمية,حائل,False,blocked,city: blocked | digital: blocked
+352,بيت منيرة,أكل وحلويات,الرياض,True,pass,coupon: pass | vacation: pass | otp_delay: pass | zatca_invoice_fail: pass | courier_rejects: pass
+353,لمسات فهد,عبايات,بريدة,True,limit,english: limit | bnpl: pass | vacation: pass | helper: limit | otp_delay: pass | peak_traffic: pass
+354,مطبخ جود,أكل وحلويات,المدينة المنورة,False,blocked,city: blocked | personalise: limit | custom: pass | accessibility_buyer: pass | relative_bank: pass | otp_delay: pass | webhook_delay: pass | email_bounce: pass
+355,أنامل فهد,أكل وحلويات,الرياض,True,limit,pickup: pass | variants: pass | helper: limit | vacation: pass | courier_rejects: pass
+356,روائح عبير,ملابس أطفال,مكة المكرمة,False,blocked,city: blocked | bnpl: pass | notify_me: pass | bulk_upload: pass | address_api_down: pass | webhook_delay: pass
+357,ركن شهد,ملابس أطفال,جدة,True,limit,variants: pass | personalise: limit | relative_bank: pass | whatsapp_fail: pass
+358,لمسات جود,فخار وحرف يدوية,الرياض,True,pass,long_prep: pass | relative_bank: pass | accessibility_buyer: pass | zatca_invoice_fail: pass | email_bounce: pass | courier_rejects: pass
+359,روائح الهنوف,خدمات منزلية,الرياض,True,blocked,services: blocked
+360,حرفة مها,تمور وقهوة,المدينة المنورة,False,blocked,city: blocked | gcc_buyers: limit | preorder: pass | otp_delay: pass | courier_rejects: pass
+361,بيت وعد,عطور وبخور,الأحساء,False,blocked,city: blocked | liquid: pass | gift: pass | helper: limit | whatsapp_fail: pass | otp_delay: pass | tracking_stale: pass
+362,نكهة سعد,صابون ومستحضرات عناية,الأحساء,False,blocked,city: blocked | licence: blocked
+363,ركن فهد,منتجات رقمية,جدة,True,blocked,digital: blocked
+364,سفرة منيرة,فخار وحرف يدوية,الرياض,True,pass,heavy: pass | email_bounce: pass | tracking_stale: pass
+365,مطبخ غادة,عطور وبخور,جدة,True,limit,gcc_buyers: limit | gift: pass | bnpl: pass | helper: limit | peak_traffic: pass | whatsapp_fail: pass | zatca_invoice_fail: pass
+366,نكهة هند,أكل وحلويات,الرياض,True,pass,capacity: pass | long_prep: pass | voice_owner: pass | tracking_stale: pass | gateway_partial: pass
+367,روائح منيرة,عبايات,جدة,True,limit,bulk_upload: pass | coupon: pass | helper: limit | courier_rejects: pass | email_bounce: pass
+368,بيت مها,عبايات,جدة,True,pass,variants: pass | notify_me: pass | bnpl: pass | peak_traffic: pass | double_charge: pass
+369,أم لطيفة,أكل وحلويات,الرياض,True,pass,coupon: pass | vacation: pass | accessibility_buyer: pass | double_charge: pass | email_bounce: pass
+370,دار أسماء,فخار وحرف يدوية,المدينة المنورة,False,blocked,city: blocked | gift: pass | fragile: pass | helper: limit | zatca_invoice_fail: pass
+371,أنامل جود,فخار وحرف يدوية,جدة,True,limit,long_prep: pass | gift: pass | helper: limit | otp_delay: pass | whatsapp_fail: pass
+372,أم العنود,فخار وحرف يدوية,الرياض,True,pass,dispute_video: pass | fragile: pass | email_bounce: pass
+373,ركن هند,أكل وحلويات,الدمام والخبر,True,pass,coupon: pass | capacity: pass | courier_rejects: pass
+374,حرفة سعد,فخار وحرف يدوية,جدة,True,pass,long_prep: pass | address_api_down: pass | gateway_partial: pass | email_bounce: pass
+375,خيرات فهد,خدمات منزلية,الرياض,True,blocked,services: blocked
+376,بيت الهنوف,تمور وقهوة,الأحساء,False,blocked,city: blocked | multi_city: limit | otp_delay: pass | email_bounce: pass
+377,لمسات نورة,ولائم مجمّدة,مكة المكرمة,False,blocked,city: blocked | capacity: pass | pickup: pass | accessibility_buyer: pass | email_bounce: pass | whatsapp_fail: pass
+378,أم سعد,عطور وبخور,الرياض,True,pass,liquid: pass | gift: pass | vacation: pass | email_bounce: pass
+379,روائح سعد,خدمات منزلية,الدمام والخبر,True,blocked,services: blocked
+380,سفرة ريم,عطور وبخور,تبوك,False,blocked,city: blocked | variants: pass | coupon: pass | gift: pass | voice_owner: pass | tracking_stale: pass
+381,أم أسماء,تمور وقهوة,المدينة المنورة,False,blocked,city: blocked | b2b_invoice: limit | gift: pass | double_charge: pass
+382,أم شهد,أكل وحلويات,مكة المكرمة,False,blocked,city: blocked | subscription: limit | pickup: pass | variants: pass | accessibility_buyer: pass | courier_rejects: pass
+383,أنامل سعد,تطريز,بريدة,True,limit,personalise: limit | coupon: pass | otp_delay: pass | webhook_delay: pass
+384,حرفة أسماء,ولائم مجمّدة,مكة المكرمة,False,blocked,city: blocked | chilled: blocked | capacity: pass | relative_bank: pass | accessibility_buyer: pass | double_charge: pass | whatsapp_fail: pass | email_bounce: pass
+385,مطبخ لطيفة,صابون ومستحضرات عناية,الرياض,True,blocked,licence: blocked
+386,ركن الجوهرة,عطور وبخور,الرياض,True,limit,coupon: pass | b2b_invoice: limit | relative_bank: pass | tracking_stale: pass | peak_traffic: pass
+387,أنامل سعد,تمور وقهوة,الرياض,True,pass,gift: pass | voice_owner: pass | email_bounce: pass
+388,دار حصة,فخار وحرف يدوية,بريدة,True,limit,english: limit | long_prep: pass | fragile: pass | accessibility_buyer: pass | voice_owner: pass
+389,حرفة لطيفة,فخار وحرف يدوية,تبوك,False,blocked,city: blocked | dispute_video: pass | fragile: pass | voice_owner: pass | address_api_down: pass | double_charge: pass
+390,روائح وعد,ملابس أطفال,المدينة المنورة,False,blocked,city: blocked | bulk_upload: pass | variants: pass | peak_traffic: pass | tracking_stale: pass | webhook_delay: pass
+391,نكهة العنود,فخار وحرف يدوية,جازان,False,blocked,city: blocked | long_prep: pass | heavy: pass | dispute_video: pass | tracking_stale: pass | whatsapp_fail: pass
+392,ركن ريم,تمور وقهوة,جدة,True,limit,b2b_invoice: limit | coupon: pass | helper: limit | vacation: pass | webhook_delay: pass | tracking_stale: pass
+393,روائح العنود,منتجات رقمية,الرياض,True,blocked,digital: blocked
+394,مطبخ مها,أكل وحلويات,الرياض,True,limit,coupon: pass | relative_bank: pass | helper: limit | otp_delay: pass | courier_rejects: pass
+395,مطبخ هند,ملابس أطفال,الرياض,True,pass,bnpl: pass | address_api_down: pass | email_bounce: pass | tracking_stale: pass
+396,مطبخ شهد,خدمات منزلية,جدة,True,blocked,services: blocked
+397,نكهة سعد,تمور وقهوة,حائل,False,blocked,city: blocked | gcc_buyers: limit | gift: pass | helper: limit | vacation: pass | otp_delay: pass
+398,روائح هند,أكل وحلويات,الرياض,True,pass,bnpl: pass | long_prep: pass | capacity: pass | vacation: pass | voice_owner: pass | otp_delay: pass | webhook_delay: pass | peak_traffic: pass
+399,مطبخ جود,عطور وبخور,الدمام والخبر,True,pass,gift: pass | liquid: pass | gateway_partial: pass | email_bounce: pass
+400,حرفة غادة,عطور وبخور,الرياض,True,pass,variants: pass | voice_owner: pass | address_api_down: pass | zatca_invoice_fail: pass
+401,مطبخ سلمى,منتجات رقمية,أبها,False,blocked,city: blocked | digital: blocked
+402,نكهة الهنوف,أكل وحلويات,الأحساء,False,blocked,city: blocked | capacity: pass | preorder: pass | variants: pass | voice_owner: pass | helper: limit | tracking_stale: pass | zatca_invoice_fail: pass
+403,لمسات وعد,عطور وبخور,جدة,True,limit,gcc_buyers: limit | b2b_invoice: limit | voice_owner: pass | courier_rejects: pass | zatca_invoice_fail: pass | otp_delay: pass
+404,دار سلمى,فخار وحرف يدوية,الرياض,True,pass,long_prep: pass | gift: pass | dispute_video: pass | voice_owner: pass | zatca_invoice_fail: pass | webhook_delay: pass
+405,ركن وعد,تطريز,جدة,True,limit,custom: pass | helper: limit | otp_delay: pass | whatsapp_fail: pass | address_api_down: pass
+406,روائح مها,ملابس أطفال,جازان,False,blocked,city: blocked | personalise: limit | bnpl: pass | bnpl_refund: limit | email_bounce: pass | zatca_invoice_fail: pass
+407,حرفة نورة,صابون ومستحضرات عناية,مكة المكرمة,False,blocked,city: blocked | licence: blocked
+408,أم نورة,أكل وحلويات,الرياض,True,limit,b2b_invoice: limit | personalise: limit | relative_bank: pass | voice_owner: pass | otp_delay: pass
+409,خيرات منيرة,تطريز,الرياض,True,limit,english: limit | relative_bank: pass | zatca_invoice_fail: pass | gateway_partial: pass | courier_rejects: pass
+410,أم أسماء,عبايات,حائل,False,blocked,city: blocked | bulk_upload: pass | gcc_buyers: limit | address_api_down: pass
+411,بيت حصة,عطور وبخور,أبها,False,blocked,city: blocked | b2b_invoice: limit | variants: pass
+412,سفرة لطيفة,تطريز,مكة المكرمة,False,blocked,city: blocked | variants: pass | coupon: pass | accessibility_buyer: pass | vacation: pass | webhook_delay: pass | courier_rejects: pass | otp_delay: pass
+413,حرفة الهنوف,فخار وحرف يدوية,بريدة,True,pass,dispute_video: pass | peak_traffic: pass
+414,أنامل نورة,خدمات منزلية,جدة,True,blocked,services: blocked
+415,مطبخ ليان,أكل وحلويات,الرياض,True,pass,tiered: pass | capacity: pass | variants: pass | voice_owner: pass | vacation: pass | courier_rejects: pass | gateway_partial: pass
+416,خيرات منيرة,أكل وحلويات,الرياض,True,limit,b2b_invoice: limit | long_prep: pass | preorder: pass | otp_delay: pass
+417,حرفة أسماء,تطريز,الرياض,True,pass,custom: pass | coupon: pass | relative_bank: pass | whatsapp_fail: pass | peak_traffic: pass
+418,نكهة مها,أكل وحلويات,الأحساء,False,blocked,city: blocked | pickup: pass | relative_bank: pass | double_charge: pass
+419,خيرات ريم,أكل وحلويات,الرياض,True,limit,coupon: pass | helper: limit | zatca_invoice_fail: pass | gateway_partial: pass | otp_delay: pass
+420,أم نورة,ملابس أطفال,الرياض,True,limit,bnpl: pass | bulk_upload: pass | helper: limit | zatca_invoice_fail: pass | tracking_stale: pass | bnpl_declined: pass
+421,روائح هند,أكل وحلويات,الرياض,True,limit,b2b_invoice: limit | gift: pass | variants: pass | double_charge: pass | gateway_partial: pass
+422,ركن حصة,فخار وحرف يدوية,الرياض,True,limit,english: limit | vacation: pass | relative_bank: pass | otp_delay: pass
+423,سفرة هند,تطريز,أبها,False,blocked,city: blocked | personalise: limit | double_charge: pass
+424,دار ريم,عطور وبخور,الرياض,True,pass,variants: pass | liquid: pass | peak_traffic: pass | webhook_delay: pass
+425,أم شهد,ملابس أطفال,المدينة المنورة,False,blocked,city: blocked | personalise: limit | bulk_upload: pass | relative_bank: pass | helper: limit | zatca_invoice_fail: pass
+426,ركن منيرة,صابون ومستحضرات عناية,الدمام والخبر,True,blocked,licence: blocked
+427,نكهة شهد,عطور وبخور,الرياض,True,limit,gcc_buyers: limit | b2b_invoice: limit | helper: limit | vacation: pass | gateway_partial: pass | courier_rejects: pass | double_charge: pass
+428,مطبخ عبير,عبايات,أبها,False,blocked,city: blocked | notify_me: pass | vacation: pass | voice_owner: pass
+429,بيت نورة,عبايات,الدمام والخبر,True,limit,bulk_upload: pass | voice_owner: pass | helper: limit | address_api_down: pass | courier_rejects: pass
+430,لمسات سعد,تمور وقهوة,بريدة,True,limit,b2b_invoice: limit | variants: pass | accessibility_buyer: pass | courier_rejects: pass
+431,أم الهنوف,عطور وبخور,بريدة,True,pass,bnpl: pass | voice_owner: pass | accessibility_buyer: pass | double_charge: pass | otp_delay: pass
+432,خيرات ليان,أكل وحلويات,المدينة المنورة,False,blocked,city: blocked | personalise: limit | variants: pass | accessibility_buyer: pass | address_api_down: pass | gateway_partial: pass
+433,حرفة هند,منتجات رقمية,جدة,True,blocked,digital: blocked
+434,نكهة لطيفة,عبايات,الرياض,True,pass,custom: pass | whatsapp_fail: pass
+435,دار منيرة,أكل وحلويات,الرياض,True,limit,custom: pass | b2b_invoice: limit | accessibility_buyer: pass | double_charge: pass | tracking_stale: pass
+436,أنامل لطيفة,فخار وحرف يدوية,جدة,True,limit,custom: pass | helper: limit | otp_delay: pass | address_api_down: pass | email_bounce: pass
+437,روائح حصة,عبايات,الدمام والخبر,True,limit,variants: pass | notify_me: pass | helper: limit | gateway_partial: pass
+438,حرفة الجوهرة,أكل وحلويات,أبها,False,blocked,city: blocked | custom: pass | pickup: pass | notify_me: pass | helper: limit | zatca_invoice_fail: pass
+439,مطبخ نورة,ولائم مجمّدة,جازان,False,blocked,city: blocked | notify_me: pass | chilled: blocked | cod: limit | whatsapp_fail: pass | zatca_invoice_fail: pass
+440,أنامل ريم,أكل وحلويات,الرياض,True,limit,personalise: limit | relative_bank: pass | voice_owner: pass | zatca_invoice_fail: pass | tracking_stale: pass
+441,دار ليان,عبايات,تبوك,False,blocked,city: blocked | variants: pass | notify_me: pass | voice_owner: pass | accessibility_buyer: pass | webhook_delay: pass
+442,لمسات عبير,أكل وحلويات,أبها,False,blocked,city: blocked | bnpl: pass | pickup: pass | vacation: pass | whatsapp_fail: pass
+443,لمسات هند,ولائم مجمّدة,تبوك,False,blocked,city: blocked | subscription: limit | pickup: pass | tracking_stale: pass
+444,نكهة غادة,أكل وحلويات,المدينة المنورة,False,blocked,city: blocked | subscription: limit | b2b_invoice: limit | whatsapp_fail: pass
+445,نكهة لطيفة,فخار وحرف يدوية,الأحساء,False,blocked,city: blocked | custom: pass | english: limit | gift: pass | relative_bank: pass | otp_delay: pass
+446,دار الهنوف,ولائم مجمّدة,بريدة,True,limit,chilled: limit | subscription: limit | capacity: pass | relative_bank: pass | double_charge: pass | email_bounce: pass
+447,أم حصة,تطريز,تبوك,False,blocked,city: blocked | variants: pass | bulk_upload: pass | email_bounce: pass
+448,أنامل مها,ملابس أطفال,الرياض,True,limit,variants: pass | personalise: limit | gateway_partial: pass | peak_traffic: pass
+449,بيت فهد,عبايات,جدة,True,limit,bulk_upload: pass | gcc_buyers: limit | long_prep: pass | voice_owner: pass | webhook_delay: pass
+450,نكهة أسماء,أكل وحلويات,الرياض,True,pass,gift: pass | webhook_delay: pass | peak_traffic: pass | zatca_invoice_fail: pass
+451,أنامل حصة,أكل وحلويات,الرياض,True,pass,bnpl: pass | tracking_stale: pass | zatca_invoice_fail: pass | email_bounce: pass
+452,نكهة حصة,عبايات,المدينة المنورة,False,blocked,city: blocked | bulk_upload: pass | gcc_buyers: limit | variants: pass | peak_traffic: pass | zatca_invoice_fail: pass
+453,بيت شهد,ملابس أطفال,الرياض,True,pass,notify_me: pass | gift: pass | address_api_down: pass | double_charge: pass
+454,دار جود,أكل وحلويات,الدمام والخبر,True,limit,pickup: pass | helper: limit | otp_delay: pass | webhook_delay: pass | double_charge: pass
+455,لمسات جود,صابون ومستحضرات عناية,جدة,True,blocked,licence: blocked
+456,أنامل الهنوف,فخار وحرف يدوية,أبها,False,blocked,city: blocked | dispute_video: pass | heavy: pass | custom: pass | accessibility_buyer: pass | voice_owner: pass | email_bounce: pass | otp_delay: pass
+457,بيت سعد,أكل وحلويات,الرياض,True,limit,b2b_invoice: limit | variants: pass | custom: pass | accessibility_buyer: pass | helper: limit | whatsapp_fail: pass | zatca_invoice_fail: pass | tracking_stale: pass
+458,مطبخ حصة,تمور وقهوة,المدينة المنورة,False,blocked,city: blocked | tiered: pass | multi_city: limit | vacation: pass | relative_bank: pass | peak_traffic: pass
+459,مطبخ الجوهرة,ولائم مجمّدة,تبوك,False,blocked,city: blocked | notify_me: pass | subscription: limit | helper: limit | whatsapp_fail: pass
+460,لمسات جود,فخار وحرف يدوية,بريدة,True,limit,english: limit | gift: pass | webhook_delay: pass
+461,روائح هند,عطور وبخور,الرياض,True,pass,variants: pass | gift: pass | courier_rejects: pass | zatca_invoice_fail: pass | email_bounce: pass
+462,أم مها,تمور وقهوة,جدة,True,limit,preorder: pass | coupon: pass | multi_city: limit | vacation: pass | double_charge: pass | otp_delay: pass
+463,ركن جود,عطور وبخور,بريدة,True,limit,bnpl: pass | gcc_buyers: limit | voice_owner: pass | relative_bank: pass | bnpl_declined: pass | courier_rejects: pass
+464,بيت حصة,فخار وحرف يدوية,الدمام والخبر,True,limit,custom: pass | heavy: pass | relative_bank: pass | helper: limit | zatca_invoice_fail: pass
+465,نكهة فهد,أكل وحلويات,الرياض,True,limit,notify_me: pass | personalise: limit | voice_owner: pass | relative_bank: pass | courier_rejects: pass
+466,أنامل غادة,منتجات رقمية,الأحساء,False,blocked,city: blocked | digital: blocked
+467,نكهة الجوهرة,فخار وحرف يدوية,جازان,False,blocked,city: blocked | long_prep: pass | heavy: pass | courier_rejects: pass | peak_traffic: pass
+468,لمسات جود,عبايات,الأحساء,False,blocked,city: blocked | english: limit | notify_me: pass | long_prep: pass | accessibility_buyer: pass
+469,أم العنود,خدمات منزلية,تبوك,False,blocked,city: blocked | services: blocked
+470,حرفة فهد,صابون ومستحضرات عناية,بريدة,True,blocked,licence: blocked
+471,بيت فهد,ملابس أطفال,بريدة,True,pass,gift: pass | variants: pass | email_bounce: pass | peak_traffic: pass
+472,خيرات لطيفة,أكل وحلويات,أبها,False,blocked,city: blocked | notify_me: pass | custom: pass | vacation: pass | otp_delay: pass
+473,مطبخ سلمى,عبايات,حائل,False,blocked,city: blocked | variants: pass | accessibility_buyer: pass | courier_rejects: pass | otp_delay: pass | tracking_stale: pass
+474,روائح حصة,أكل وحلويات,الرياض,True,limit,personalise: limit | b2b_invoice: limit | vacation: pass | peak_traffic: pass | gateway_partial: pass | address_api_down: pass
+475,روائح جود,أكل وحلويات,الرياض,True,limit,subscription: limit | variants: pass | accessibility_buyer: pass | courier_rejects: pass
+476,سفرة ليان,عبايات,تبوك,False,blocked,city: blocked | long_prep: pass | bulk_upload: pass | vacation: pass | email_bounce: pass | double_charge: pass
+477,بيت سعد,عبايات,الرياض,True,pass,coupon: pass | bulk_upload: pass
+478,نكهة جود,عبايات,بريدة,True,pass,long_prep: pass | accessibility_buyer: pass | whatsapp_fail: pass | double_charge: pass | zatca_invoice_fail: pass
+479,بيت غادة,خدمات منزلية,تبوك,False,blocked,city: blocked | services: blocked
+480,دار هند,أكل وحلويات,الرياض,True,limit,subscription: limit | accessibility_buyer: pass | double_charge: pass | email_bounce: pass | zatca_invoice_fail: pass
+481,روائح غادة,تمور وقهوة,حائل,False,blocked,city: blocked | preorder: pass | tiered: pass | variants: pass | voice_owner: pass | peak_traffic: pass
+482,ركن الجوهرة,منتجات رقمية,المدينة المنورة,False,blocked,city: blocked | digital: blocked
+483,نكهة أسماء,صابون ومستحضرات عناية,الرياض,True,blocked,licence: blocked
+484,دار شهد,تطريز,الدمام والخبر,True,limit,long_prep: pass | helper: limit | whatsapp_fail: pass
+485,بيت منيرة,أكل وحلويات,الدمام والخبر,True,limit,preorder: pass | custom: pass | b2b_invoice: limit | otp_delay: pass | address_api_down: pass
+486,روائح العنود,فخار وحرف يدوية,بريدة,True,pass,gift: pass | custom: pass | vacation: pass
+487,نكهة فهد,خدمات منزلية,الدمام والخبر,True,blocked,services: blocked
+488,أم مها,تمور وقهوة,الرياض,True,limit,multi_city: limit | helper: limit | relative_bank: pass | whatsapp_fail: pass | webhook_delay: pass
+489,حرفة أسماء,تطريز,مكة المكرمة,False,blocked,city: blocked | gift: pass | custom: pass | vacation: pass | helper: limit | peak_traffic: pass | tracking_stale: pass | webhook_delay: pass
+490,مطبخ مها,أكل وحلويات,أبها,False,blocked,city: blocked | personalise: limit | custom: pass | address_api_down: pass
+491,خيرات ليان,تطريز,المدينة المنورة,False,blocked,city: blocked | coupon: pass | whatsapp_fail: pass | zatca_invoice_fail: pass
+492,ركن الهنوف,خدمات منزلية,المدينة المنورة,False,blocked,city: blocked | services: blocked
+493,مطبخ غادة,تمور وقهوة,الأحساء,False,blocked,city: blocked | gift: pass | variants: pass | gcc_buyers: limit | webhook_delay: pass
+494,نكهة غادة,صابون ومستحضرات عناية,الرياض,True,blocked,licence: blocked
+495,خيرات شهد,فخار وحرف يدوية,الدمام والخبر,True,pass,heavy: pass | email_bounce: pass
+496,أم هند,أكل وحلويات,مكة المكرمة,False,blocked,city: blocked | tiered: pass | long_prep: pass | peak_traffic: pass
+497,روائح منيرة,عطور وبخور,الرياض,True,limit,gcc_buyers: limit | coupon: pass | otp_delay: pass | tracking_stale: pass
+498,أم شهد,تمور وقهوة,الأحساء,False,blocked,city: blocked | multi_city: limit | gift: pass | gcc_buyers: limit | peak_traffic: pass | webhook_delay: pass
+499,دار جود,ولائم مجمّدة,الدمام والخبر,True,limit,chilled: limit | subscription: limit | whatsapp_fail: pass | webhook_delay: pass
+500,أم مها,أكل وحلويات,أبها,False,blocked,city: blocked | capacity: pass | coupon: pass | vacation: pass | voice_owner: pass | peak_traffic: pass
+501,بيت نورة,ملابس أطفال,جدة,True,pass,bulk_upload: pass | notify_me: pass | relative_bank: pass | otp_delay: pass
+502,خيرات أسماء,أكل وحلويات,جدة,True,limit,long_prep: pass | personalise: limit | capacity: pass | relative_bank: pass | tracking_stale: pass | email_bounce: pass
+503,خيرات سعد,عبايات,الدمام والخبر,True,pass,variants: pass | long_prep: pass | vacation: pass
+504,ركن سلمى,أكل وحلويات,جدة,True,limit,preorder: pass | subscription: limit | vacation: pass | address_api_down: pass | webhook_delay: pass | email_bounce: pass
+505,نكهة وعد,صابون ومستحضرات عناية,مكة المكرمة,False,blocked,city: blocked | licence: blocked
+506,أم سلمى,عبايات,الدمام والخبر,True,pass,bulk_upload: pass | variants: pass
+507,أنامل عبير,صابون ومستحضرات عناية,الرياض,True,blocked,licence: blocked
+508,روائح نورة,تطريز,بريدة,True,pass,long_prep: pass | coupon: pass | relative_bank: pass
+509,ركن الجوهرة,أكل وحلويات,الرياض,True,limit,notify_me: pass | custom: pass | gift: pass | accessibility_buyer: pass | helper: limit | courier_rejects: pass | otp_delay: pass | tracking_stale: pass
+510,بيت حصة,فخار وحرف يدوية,جدة,True,pass,dispute_video: pass | zatca_invoice_fail: pass
+511,حرفة الهنوف,تطريز,أبها,False,blocked,city: blocked | english: limit | bulk_upload: pass | voice_owner: pass | vacation: pass | address_api_down: pass
+512,أنامل عبير,خدمات منزلية,بريدة,True,blocked,services: blocked
+513,ركن شهد,أكل وحلويات,الرياض,True,pass,coupon: pass | variants: pass | courier_rejects: pass | email_bounce: pass
+514,خيرات عبير,أكل وحلويات,الرياض,True,pass,notify_me: pass | custom: pass | accessibility_buyer: pass | relative_bank: pass | tracking_stale: pass
+515,سفرة مها,صابون ومستحضرات عناية,الأحساء,False,blocked,city: blocked | licence: blocked
+516,روائح فهد,أكل وحلويات,الرياض,True,limit,personalise: limit | b2b_invoice: limit | gift: pass | voice_owner: pass | zatca_invoice_fail: pass | gateway_partial: pass | address_api_down: pass
+517,نكهة العنود,أكل وحلويات,الدمام والخبر,True,pass,long_prep: pass | webhook_delay: pass | address_api_down: pass | otp_delay: pass
+518,بيت ليان,عبايات,المدينة المنورة,False,blocked,city: blocked | bulk_upload: pass | variants: pass | custom: pass | voice_owner: pass | relative_bank: pass
+519,سفرة ليان,عطور وبخور,المدينة المنورة,False,blocked,city: blocked | variants: pass | accessibility_buyer: pass | double_charge: pass | otp_delay: pass
+520,نكهة منيرة,تطريز,الرياض,True,limit,coupon: pass | personalise: limit | accessibility_buyer: pass | peak_traffic: pass | whatsapp_fail: pass
+521,مطبخ عبير,تطريز,تبوك,False,blocked,city: blocked | variants: pass | custom: pass | double_charge: pass | webhook_delay: pass
+522,أم حصة,تطريز,الدمام والخبر,True,pass,custom: pass | gift: pass | coupon: pass | zatca_invoice_fail: pass
+523,دار جود,أكل وحلويات,الرياض,True,limit,capacity: pass | personalise: limit | address_api_down: pass | peak_traffic: pass
+524,روائح غادة,أكل وحلويات,جدة,True,pass,pickup: pass | address_api_down: pass
+525,خيرات جود,تمور وقهوة,جدة,True,limit,gcc_buyers: limit | email_bounce: pass | double_charge: pass
+526,لمسات نورة,عطور وبخور,مكة المكرمة,False,blocked,city: blocked | liquid: pass | relative_bank: pass | helper: limit | webhook_delay: pass
+527,مطبخ وعد,عطور وبخور,الرياض,True,pass,variants: pass | gift: pass | whatsapp_fail: pass
+528,روائح ريم,ملابس أطفال,تبوك,False,blocked,city: blocked | gift: pass | bulk_upload: pass | voice_owner: pass | accessibility_buyer: pass
+529,روائح لطيفة,تمور وقهوة,الدمام والخبر,True,limit,gcc_buyers: limit | multi_city: limit | gateway_partial: pass
+530,خيرات ريم,أكل وحلويات,الرياض,True,pass,tiered: pass | custom: pass | gift: pass | voice_owner: pass | webhook_delay: pass
+531,أم حصة,تمور وقهوة,الرياض,True,limit,b2b_invoice: limit | preorder: pass | email_bounce: pass | courier_rejects: pass
+532,سفرة أسماء,أكل وحلويات,حائل,False,blocked,city: blocked | coupon: pass | long_prep: pass | address_api_down: pass | tracking_stale: pass | webhook_delay: pass
+533,نكهة نورة,أكل وحلويات,جدة,True,pass,preorder: pass | capacity: pass | relative_bank: pass | zatca_invoice_fail: pass
+534,دار هند,تطريز,الدمام والخبر,True,pass,gift: pass | long_prep: pass | relative_bank: pass | voice_owner: pass | double_charge: pass | whatsapp_fail: pass | email_bounce: pass
+535,دار ريم,عطور وبخور,الأحساء,False,blocked,city: blocked | b2b_invoice: limit | address_api_down: pass | zatca_invoice_fail: pass | webhook_delay: pass
+536,أنامل شهد,عطور وبخور,جدة,True,pass,liquid: pass | coupon: pass | whatsapp_fail: pass | tracking_stale: pass | otp_delay: pass
+537,روائح نورة,فخار وحرف يدوية,الدمام والخبر,True,limit,custom: pass | long_prep: pass | dispute_video: pass | helper: limit | otp_delay: pass | tracking_stale: pass
+538,حرفة لطيفة,أكل وحلويات,جدة,True,pass,long_prep: pass | preorder: pass | voice_owner: pass | courier_rejects: pass | address_api_down: pass
+539,نكهة سلمى,منتجات رقمية,الدمام والخبر,True,blocked,digital: blocked
+540,روائح أسماء,تمور وقهوة,بريدة,True,limit,gift: pass | b2b_invoice: limit | coupon: pass | voice_owner: pass | helper: limit | double_charge: pass | tracking_stale: pass
+541,أم الهنوف,عبايات,الدمام والخبر,True,limit,coupon: pass | helper: limit | peak_traffic: pass | courier_rejects: pass
+542,خيرات أسماء,تطريز,جدة,True,limit,personalise: limit | voice_owner: pass | otp_delay: pass
+543,أم غادة,أكل وحلويات,المدينة المنورة,False,blocked,city: blocked | personalise: limit | vacation: pass | gateway_partial: pass | otp_delay: pass
+544,مطبخ أسماء,عبايات,تبوك,False,blocked,city: blocked | bulk_upload: pass | variants: pass | double_charge: pass | zatca_invoice_fail: pass | webhook_delay: pass
+545,بيت العنود,عبايات,الدمام والخبر,True,limit,notify_me: pass | english: limit | voice_owner: pass | gateway_partial: pass
+546,دار العنود,فخار وحرف يدوية,الرياض,True,limit,fragile: pass | english: limit | vacation: pass | double_charge: pass | courier_rejects: pass
+547,حرفة حصة,أكل وحلويات,جدة,True,limit,gift: pass | b2b_invoice: limit | double_charge: pass | zatca_invoice_fail: pass
+548,بيت أسماء,تطريز,مكة المكرمة,False,blocked,city: blocked | variants: pass | personalise: limit | helper: limit | accessibility_buyer: pass | email_bounce: pass | peak_traffic: pass | gateway_partial: pass
+549,ركن فهد,أكل وحلويات,جازان,False,blocked,city: blocked | bnpl: pass | preorder: pass | variants: pass | courier_rejects: pass
+550,أنامل حصة,عبايات,الرياض,True,limit,english: limit | custom: pass | notify_me: pass | relative_bank: pass | tracking_stale: pass | zatca_invoice_fail: pass | courier_rejects: pass
+551,أم غادة,عبايات,الرياض,True,limit,bulk_upload: pass | gcc_buyers: limit | voice_owner: pass | vacation: pass | double_charge: pass
+552,روائح ريم,أكل وحلويات,جدة,True,pass,pickup: pass | vacation: pass | relative_bank: pass | webhook_delay: pass
+553,دار الهنوف,أكل وحلويات,المدينة المنورة,False,blocked,city: blocked | variants: pass | preorder: pass | pickup: pass | helper: limit | accessibility_buyer: pass | email_bounce: pass | webhook_delay: pass
+554,مطبخ سلمى,أكل وحلويات,جدة,True,pass,long_prep: pass | coupon: pass | vacation: pass | courier_rejects: pass
+555,أنامل جود,أكل وحلويات,الأحساء,False,blocked,city: blocked | subscription: limit | gift: pass | pickup: pass | voice_owner: pass | accessibility_buyer: pass | gateway_partial: pass
+556,نكهة منيرة,تطريز,الرياض,True,limit,gift: pass | variants: pass | helper: limit | gateway_partial: pass
+557,خيرات هند,أكل وحلويات,جدة,True,limit,gift: pass | bnpl: pass | helper: limit | vacation: pass | bnpl_declined: pass | address_api_down: pass
+558,سفرة هند,أكل وحلويات,مكة المكرمة,False,blocked,city: blocked | b2b_invoice: limit | webhook_delay: pass
+559,نكهة الهنوف,تطريز,بريدة,True,pass,custom: pass | zatca_invoice_fail: pass | webhook_delay: pass
+560,خيرات عبير,أكل وحلويات,الدمام والخبر,True,limit,personalise: limit | preorder: pass | voice_owner: pass | accessibility_buyer: pass | tracking_stale: pass | courier_rejects: pass
+561,دار هند,أكل وحلويات,الأحساء,False,blocked,city: blocked | custom: pass | double_charge: pass | whatsapp_fail: pass | otp_delay: pass
+562,مطبخ أسماء,أكل وحلويات,بريدة,True,limit,personalise: limit | accessibility_buyer: pass | address_api_down: pass | courier_rejects: pass
+563,أنامل فهد,ولائم مجمّدة,الرياض,True,limit,subscription: limit | capacity: pass | courier_rejects: pass | double_charge: pass
+564,خيرات غادة,تطريز,الرياض,True,pass,gift: pass | bulk_upload: pass | accessibility_buyer: pass | webhook_delay: pass | otp_delay: pass | peak_traffic: pass
+565,حرفة شهد,عطور وبخور,الرياض,True,limit,b2b_invoice: limit | voice_owner: pass | webhook_delay: pass
+566,أم العنود,ولائم مجمّدة,مكة المكرمة,False,blocked,city: blocked | subscription: limit | cod: limit | zatca_invoice_fail: pass
+567,نكهة لطيفة,فخار وحرف يدوية,مكة المكرمة,False,blocked,city: blocked | long_prep: pass | address_api_down: pass
+568,خيرات نورة,أكل وحلويات,الدمام والخبر,True,pass,pickup: pass | variants: pass | long_prep: pass | relative_bank: pass | gateway_partial: pass
+569,نكهة هند,خدمات منزلية,الرياض,True,blocked,services: blocked
+570,دار مها,ملابس أطفال,بريدة,True,limit,bnpl: pass | personalise: limit | accessibility_buyer: pass | vacation: pass | tracking_stale: pass
+571,مطبخ سعد,أكل وحلويات,الرياض,True,limit,tiered: pass | b2b_invoice: limit | zatca_invoice_fail: pass | courier_rejects: pass
+572,خيرات جود,أكل وحلويات,الرياض,True,pass,variants: pass | preorder: pass | relative_bank: pass | vacation: pass | peak_traffic: pass
+573,حرفة منيرة,تمور وقهوة,المدينة المنورة,False,blocked,city: blocked | preorder: pass | coupon: pass | voice_owner: pass
+574,ركن شهد,أكل وحلويات,جدة,True,pass,long_prep: pass | coupon: pass | peak_traffic: pass
+575,حرفة وعد,منتجات رقمية,الدمام والخبر,True,blocked,digital: blocked
+576,بيت شهد,صابون ومستحضرات عناية,جدة,True,blocked,licence: blocked
+577,أم الهنوف,صابون ومستحضرات عناية,جدة,True,blocked,licence: blocked
+578,بيت مها,أكل وحلويات,مكة المكرمة,False,blocked,city: blocked | b2b_invoice: limit | double_charge: pass | email_bounce: pass | tracking_stale: pass
+579,حرفة غادة,أكل وحلويات,مكة المكرمة,False,blocked,city: blocked | personalise: limit | variants: pass | capacity: pass | relative_bank: pass | vacation: pass | whatsapp_fail: pass | tracking_stale: pass
+580,بيت سعد,عبايات,الرياض,True,pass,custom: pass | voice_owner: pass | zatca_invoice_fail: pass
+581,دار نورة,ولائم مجمّدة,مكة المكرمة,False,blocked,city: blocked | capacity: pass | relative_bank: pass | accessibility_buyer: pass | address_api_down: pass
+582,روائح جود,فخار وحرف يدوية,الأحساء,False,blocked,city: blocked | english: limit | dispute_video: pass
+583,حرفة غادة,أكل وحلويات,الرياض,True,limit,bnpl: pass | b2b_invoice: limit | relative_bank: pass | address_api_down: pass
+584,أنامل ريم,تطريز,الدمام والخبر,True,limit,variants: pass | coupon: pass | helper: limit | peak_traffic: pass | zatca_invoice_fail: pass
+585,أنامل حصة,عبايات,حائل,False,blocked,city: blocked | custom: pass | long_prep: pass | voice_owner: pass | tracking_stale: pass
+586,خيرات سلمى,أكل وحلويات,الرياض,True,pass,variants: pass | pickup: pass | relative_bank: pass | double_charge: pass | otp_delay: pass
+587,بيت ريم,ولائم مجمّدة,الرياض,True,limit,capacity: pass | subscription: limit | cod: limit | webhook_delay: pass
+588,أم مها,تمور وقهوة,الرياض,True,pass,preorder: pass | coupon: pass | variants: pass | email_bounce: pass | tracking_stale: pass
+589,ركن فهد,أكل وحلويات,مكة المكرمة,False,blocked,city: blocked | variants: pass | helper: limit | zatca_invoice_fail: pass | double_charge: pass
+590,لمسات ليان,أكل وحلويات,جدة,True,limit,personalise: limit | gift: pass | accessibility_buyer: pass | whatsapp_fail: pass | otp_delay: pass | email_bounce: pass
+591,لمسات غادة,تطريز,الأحساء,False,blocked,city: blocked | bulk_upload: pass | email_bounce: pass | whatsapp_fail: pass
+592,مطبخ فهد,فخار وحرف يدوية,بريدة,True,limit,dispute_video: pass | long_prep: pass | english: limit | zatca_invoice_fail: pass | otp_delay: pass | email_bounce: pass
+593,حرفة وعد,عطور وبخور,مكة المكرمة,False,blocked,city: blocked | variants: pass | relative_bank: pass | tracking_stale: pass | double_charge: pass
+594,أنامل أسماء,صابون ومستحضرات عناية,الرياض,True,blocked,licence: blocked
+595,حرفة لطيفة,ملابس أطفال,مكة المكرمة,False,blocked,city: blocked | bnpl: pass | notify_me: pass | courier_rejects: pass
+596,بيت هند,أكل وحلويات,الرياض,True,pass,long_prep: pass | preorder: pass | double_charge: pass | tracking_stale: pass | peak_traffic: pass
+597,حرفة عبير,أكل وحلويات,جازان,False,blocked,city: blocked | tiered: pass | bnpl: pass | tracking_stale: pass | gateway_partial: pass | address_api_down: pass
+598,أنامل غادة,أكل وحلويات,جازان,False,blocked,city: blocked | custom: pass | relative_bank: pass | whatsapp_fail: pass | otp_delay: pass
+599,بيت العنود,ولائم مجمّدة,الدمام والخبر,True,limit,capacity: pass | subscription: limit | helper: limit | webhook_delay: pass
+600,سفرة سلمى,أكل وحلويات,جدة,True,pass,capacity: pass | custom: pass | double_charge: pass
+601,روائح شهد,عبايات,مكة المكرمة,False,blocked,city: blocked | bulk_upload: pass | gcc_buyers: limit | helper: limit | gateway_partial: pass | tracking_stale: pass
+602,بيت جود,أكل وحلويات,الدمام والخبر,True,pass,tiered: pass | vacation: pass | accessibility_buyer: pass | email_bounce: pass
+603,خيرات وعد,عطور وبخور,المدينة المنورة,False,blocked,city: blocked | liquid: pass | gift: pass | gateway_partial: pass
+604,حرفة الهنوف,تطريز,جدة,True,limit,long_prep: pass | personalise: limit | address_api_down: pass
+605,لمسات غادة,فخار وحرف يدوية,الأحساء,False,blocked,city: blocked | fragile: pass | long_prep: pass | dispute_video: pass | voice_owner: pass | relative_bank: pass | double_charge: pass | peak_traffic: pass
+606,بيت جود,عطور وبخور,الرياض,True,limit,liquid: pass | b2b_invoice: limit | gift: pass | voice_owner: pass | peak_traffic: pass | double_charge: pass
+607,لمسات عبير,تطريز,الرياض,True,limit,english: limit | custom: pass | accessibility_buyer: pass | vacation: pass | zatca_invoice_fail: pass | gateway_partial: pass | peak_traffic: pass
+608,بيت منيرة,أكل وحلويات,مكة المكرمة,False,blocked,city: blocked | gift: pass | custom: pass | voice_owner: pass | accessibility_buyer: pass | courier_rejects: pass | peak_traffic: pass | otp_delay: pass
+609,أم الهنوف,عطور وبخور,الدمام والخبر,True,limit,coupon: pass | b2b_invoice: limit | relative_bank: pass | whatsapp_fail: pass
+610,لمسات لطيفة,صابون ومستحضرات عناية,الأحساء,False,blocked,city: blocked | licence: blocked
+611,لمسات شهد,أكل وحلويات,جدة,True,limit,bnpl: pass | gift: pass | coupon: pass | helper: limit | peak_traffic: pass | otp_delay: pass | zatca_invoice_fail: pass
+612,بيت العنود,تطريز,أبها,False,blocked,city: blocked | long_prep: pass | gift: pass | vacation: pass | voice_owner: pass | tracking_stale: pass
+613,سفرة جود,تطريز,بريدة,True,pass,variants: pass | custom: pass | long_prep: pass | email_bounce: pass
+614,نكهة فهد,أكل وحلويات,الرياض,True,pass,pickup: pass | tiered: pass | accessibility_buyer: pass | gateway_partial: pass | courier_rejects: pass
+615,نكهة لطيفة,ولائم مجمّدة,مكة المكرمة,False,blocked,city: blocked | subscription: limit | chilled: blocked | capacity: pass | accessibility_buyer: pass | email_bounce: pass
+616,خيرات سعد,تمور وقهوة,الرياض,True,pass,tiered: pass | preorder: pass | webhook_delay: pass | tracking_stale: pass | gateway_partial: pass
+617,خيرات لطيفة,عبايات,الرياض,True,pass,custom: pass | coupon: pass | gateway_partial: pass | tracking_stale: pass
+618,مطبخ مها,أكل وحلويات,الرياض,True,limit,b2b_invoice: limit | personalise: limit | gift: pass | vacation: pass | webhook_delay: pass
+619,بيت وعد,صابون ومستحضرات عناية,الرياض,True,blocked,licence: blocked
+620,بيت ريم,عطور وبخور,مكة المكرمة,False,blocked,city: blocked | gcc_buyers: limit | coupon: pass | zatca_invoice_fail: pass
+621,أم لطيفة,فخار وحرف يدوية,الرياض,True,pass,heavy: pass | whatsapp_fail: pass | webhook_delay: pass
+622,أم جود,أكل وحلويات,مكة المكرمة,False,blocked,city: blocked | custom: pass | personalise: limit | vacation: pass | webhook_delay: pass | courier_rejects: pass
+623,مطبخ شهد,عبايات,جازان,False,blocked,city: blocked | bnpl: pass | long_prep: pass | accessibility_buyer: pass | address_api_down: pass | peak_traffic: pass | whatsapp_fail: pass
+624,دار سلمى,ملابس أطفال,الرياض,True,limit,bulk_upload: pass | variants: pass | gift: pass | voice_owner: pass | helper: limit
+625,حرفة نورة,أكل وحلويات,مكة المكرمة,False,blocked,city: blocked | b2b_invoice: limit | voice_owner: pass | double_charge: pass
+626,خيرات لطيفة,أكل وحلويات,الأحساء,False,blocked,city: blocked | notify_me: pass | pickup: pass | bnpl: pass | relative_bank: pass | webhook_delay: pass | bnpl_declined: pass | otp_delay: pass
+627,ركن سعد,تمور وقهوة,الدمام والخبر,True,limit,b2b_invoice: limit | coupon: pass | webhook_delay: pass | gateway_partial: pass
+628,مطبخ غادة,ولائم مجمّدة,أبها,False,blocked,city: blocked | capacity: pass | pickup: pass | whatsapp_fail: pass
+629,أنامل جود,عطور وبخور,الرياض,True,pass,coupon: pass | variants: pass | accessibility_buyer: pass | email_bounce: pass | peak_traffic: pass | tracking_stale: pass
+630,دار الهنوف,أكل وحلويات,تبوك,False,blocked,city: blocked | bnpl: pass | tiered: pass | gateway_partial: pass | webhook_delay: pass
+631,مطبخ غادة,فخار وحرف يدوية,الرياض,True,limit,heavy: pass | english: limit | helper: limit | tracking_stale: pass | peak_traffic: pass
+632,مطبخ سعد,أكل وحلويات,جازان,False,blocked,city: blocked | tiered: pass | notify_me: pass | peak_traffic: pass | webhook_delay: pass
+633,خيرات أسماء,فخار وحرف يدوية,حائل,False,blocked,city: blocked | gift: pass | double_charge: pass | tracking_stale: pass | peak_traffic: pass
+634,نكهة منيرة,أكل وحلويات,حائل,False,blocked,city: blocked | custom: pass | coupon: pass | personalise: limit | vacation: pass | accessibility_buyer: pass | webhook_delay: pass | address_api_down: pass | zatca_invoice_fail: pass
+635,دار ليان,أكل وحلويات,الرياض,True,pass,bnpl: pass | variants: pass | gift: pass | otp_delay: pass | double_charge: pass | courier_rejects: pass
+636,مطبخ غادة,منتجات رقمية,حائل,False,blocked,city: blocked | digital: blocked
+637,خيرات حصة,عطور وبخور,حائل,False,blocked,city: blocked | gift: pass | address_api_down: pass | whatsapp_fail: pass
+638,لمسات منيرة,أكل وحلويات,جدة,True,pass,tiered: pass | preorder: pass | accessibility_buyer: pass | relative_bank: pass | address_api_down: pass
+639,أم الهنوف,عبايات,أبها,False,blocked,city: blocked | bulk_upload: pass | english: limit | address_api_down: pass | whatsapp_fail: pass | zatca_invoice_fail: pass
+640,لمسات حصة,أكل وحلويات,جدة,True,pass,capacity: pass | notify_me: pass | whatsapp_fail: pass | address_api_down: pass
+641,حرفة الهنوف,أكل وحلويات,جدة,True,pass,capacity: pass | notify_me: pass | accessibility_buyer: pass | whatsapp_fail: pass | double_charge: pass
+642,ركن ريم,أكل وحلويات,مكة المكرمة,False,blocked,city: blocked | coupon: pass | personalise: limit | subscription: limit | voice_owner: pass | courier_rejects: pass | gateway_partial: pass | peak_traffic: pass
+643,دار سعد,منتجات رقمية,مكة المكرمة,False,blocked,city: blocked | digital: blocked
+644,دار منيرة,ملابس أطفال,الرياض,True,limit,variants: pass | personalise: limit | bulk_upload: pass | helper: limit | courier_rejects: pass | tracking_stale: pass
+645,أم سعد,عبايات,جدة,True,pass,notify_me: pass | coupon: pass | voice_owner: pass | vacation: pass | email_bounce: pass | courier_rejects: pass | peak_traffic: pass
+646,أم منيرة,أكل وحلويات,بريدة,True,limit,personalise: limit | pickup: pass | long_prep: pass | peak_traffic: pass
+647,ركن العنود,فخار وحرف يدوية,بريدة,True,pass,fragile: pass | custom: pass | relative_bank: pass
+648,لمسات عبير,ولائم مجمّدة,الرياض,True,limit,pickup: pass | cod: limit | vacation: pass | helper: limit | courier_rejects: pass | email_bounce: pass | peak_traffic: pass
+649,نكهة سعد,فخار وحرف يدوية,الرياض,True,pass,custom: pass | gift: pass | whatsapp_fail: pass
+650,نكهة شهد,تطريز,الرياض,True,pass,custom: pass | bulk_upload: pass | email_bounce: pass
+651,خيرات مها,خدمات منزلية,الأحساء,False,blocked,city: blocked | services: blocked
+652,ركن غادة,تمور وقهوة,بريدة,True,limit,tiered: pass | gcc_buyers: limit | accessibility_buyer: pass | double_charge: pass | otp_delay: pass
+653,بيت نورة,خدمات منزلية,جدة,True,blocked,services: blocked
+654,روائح منيرة,تطريز,بريدة,True,pass,bulk_upload: pass | custom: pass | relative_bank: pass | address_api_down: pass
+655,دار منيرة,أكل وحلويات,جازان,False,blocked,city: blocked | custom: pass | long_prep: pass
+656,خيرات ليان,تمور وقهوة,الدمام والخبر,True,pass,coupon: pass | peak_traffic: pass | whatsapp_fail: pass | double_charge: pass
+657,روائح عبير,فخار وحرف يدوية,مكة المكرمة,False,blocked,city: blocked | gift: pass | long_prep: pass | relative_bank: pass | whatsapp_fail: pass | peak_traffic: pass | tracking_stale: pass
+658,لمسات غادة,عبايات,الدمام والخبر,True,pass,custom: pass | accessibility_buyer: pass | whatsapp_fail: pass
+659,نكهة فهد,تطريز,الرياض,True,pass,gift: pass | custom: pass | relative_bank: pass | accessibility_buyer: pass | email_bounce: pass
+660,بيت العنود,أكل وحلويات,أبها,False,blocked,city: blocked | bnpl: pass | pickup: pass | coupon: pass | relative_bank: pass | bnpl_declined: pass | tracking_stale: pass | whatsapp_fail: pass
+661,سفرة الهنوف,ملابس أطفال,حائل,False,blocked,city: blocked | gift: pass | bulk_upload: pass | otp_delay: pass
+662,لمسات الهنوف,ولائم مجمّدة,المدينة المنورة,False,blocked,city: blocked | cod: limit | helper: limit | email_bounce: pass | peak_traffic: pass
+663,لمسات حصة,أكل وحلويات,مكة المكرمة,False,blocked,city: blocked | subscription: limit | variants: pass | accessibility_buyer: pass | vacation: pass | email_bounce: pass | otp_delay: pass | tracking_stale: pass
+664,دار ليان,أكل وحلويات,الرياض,True,limit,personalise: limit | coupon: pass | accessibility_buyer: pass | tracking_stale: pass | address_api_down: pass
+665,روائح هند,عبايات,الرياض,True,limit,english: limit | custom: pass | notify_me: pass | zatca_invoice_fail: pass | peak_traffic: pass | gateway_partial: pass
+666,دار لطيفة,تطريز,الرياض,True,pass,variants: pass | coupon: pass | relative_bank: pass | otp_delay: pass
+667,أنامل غادة,ملابس أطفال,تبوك,False,blocked,city: blocked | gift: pass | notify_me: pass | relative_bank: pass | zatca_invoice_fail: pass | otp_delay: pass
+668,لمسات الجوهرة,فخار وحرف يدوية,بريدة,True,pass,heavy: pass | custom: pass | relative_bank: pass | gateway_partial: pass
+669,لمسات جود,عبايات,المدينة المنورة,False,blocked,city: blocked | coupon: pass | bnpl: pass | custom: pass | relative_bank: pass | gateway_partial: pass
+670,ركن عبير,أكل وحلويات,الرياض,True,limit,long_prep: pass | personalise: limit | otp_delay: pass
+671,لمسات نورة,تمور وقهوة,المدينة المنورة,False,blocked,city: blocked | gcc_buyers: limit | tiered: pass | address_api_down: pass
+672,مطبخ جود,خدمات منزلية,المدينة المنورة,False,blocked,city: blocked | services: blocked
+673,ركن منيرة,عطور وبخور,جدة,True,pass,liquid: pass | gift: pass | bnpl: pass | voice_owner: pass | accessibility_buyer: pass | email_bounce: pass | gateway_partial: pass | otp_delay: pass
+674,سفرة عبير,خدمات منزلية,جدة,True,blocked,services: blocked
+675,نكهة حصة,فخار وحرف يدوية,الرياض,True,pass,custom: pass | dispute_video: pass | long_prep: pass | email_bounce: pass
+676,خيرات جود,عبايات,الدمام والخبر,True,limit,bnpl: pass | notify_me: pass | english: limit | helper: limit | relative_bank: pass | address_api_down: pass | zatca_invoice_fail: pass | whatsapp_fail: pass
+677,لمسات هند,خدمات منزلية,الرياض,True,blocked,services: blocked
+678,حرفة ريم,فخار وحرف يدوية,جازان,False,blocked,city: blocked | fragile: pass | dispute_video: pass | tracking_stale: pass | peak_traffic: pass | double_charge: pass
+679,بيت سعد,أكل وحلويات,جدة,True,limit,tiered: pass | preorder: pass | personalise: limit | tracking_stale: pass | gateway_partial: pass | address_api_down: pass
+680,نكهة هند,عبايات,جدة,True,pass,bnpl: pass | accessibility_buyer: pass | courier_rejects: pass | zatca_invoice_fail: pass
+681,حرفة هند,خدمات منزلية,الرياض,True,blocked,services: blocked
+682,لمسات ليان,خدمات منزلية,المدينة المنورة,False,blocked,city: blocked | services: blocked
+683,ركن هند,خدمات منزلية,الرياض,True,blocked,services: blocked
+684,دار هند,عبايات,الرياض,True,limit,notify_me: pass | bnpl: pass | english: limit | tracking_stale: pass | zatca_invoice_fail: pass
+685,دار فهد,أكل وحلويات,الرياض,True,limit,personalise: limit | capacity: pass | b2b_invoice: limit | email_bounce: pass | gateway_partial: pass
+686,نكهة شهد,عطور وبخور,الرياض,True,pass,liquid: pass | gateway_partial: pass
+687,ركن منيرة,أكل وحلويات,الرياض,True,pass,capacity: pass | gift: pass | gateway_partial: pass | double_charge: pass | email_bounce: pass
+688,ركن العنود,منتجات رقمية,جدة,True,blocked,digital: blocked
+689,نكهة سعد,عبايات,الدمام والخبر,True,limit,custom: pass | english: limit | voice_owner: pass | accessibility_buyer: pass | double_charge: pass | email_bounce: pass
+690,أنامل حصة,خدمات منزلية,جازان,False,blocked,city: blocked | services: blocked
+691,روائح حصة,تطريز,الرياض,True,limit,bulk_upload: pass | english: limit | variants: pass | accessibility_buyer: pass | email_bounce: pass | address_api_down: pass | peak_traffic: pass
+692,روائح جود,فخار وحرف يدوية,بريدة,True,pass,gift: pass | custom: pass | gateway_partial: pass | zatca_invoice_fail: pass
+693,حرفة العنود,أكل وحلويات,الدمام والخبر,True,limit,variants: pass | personalise: limit | voice_owner: pass | helper: limit | email_bounce: pass | double_charge: pass
+694,أنامل عبير,ولائم مجمّدة,الرياض,True,limit,pickup: pass | chilled: limit | tracking_stale: pass
+695,روائح الهنوف,خدمات منزلية,أبها,False,blocked,city: blocked | services: blocked
+696,أنامل ليان,تمور وقهوة,الأحساء,False,blocked,city: blocked | b2b_invoice: limit | gift: pass | vacation: pass | double_charge: pass | email_bounce: pass
+697,روائح منيرة,خدمات منزلية,جدة,True,blocked,services: blocked
+698,روائح منيرة,ولائم مجمّدة,المدينة المنورة,False,blocked,city: blocked | subscription: limit | notify_me: pass | courier_rejects: pass | email_bounce: pass
+699,حرفة أسماء,منتجات رقمية,تبوك,False,blocked,city: blocked | digital: blocked
+700,لمسات سعد,تطريز,الدمام والخبر,True,pass,variants: pass | bulk_upload: pass | coupon: pass | peak_traffic: pass
+701,بيت العنود,أكل وحلويات,الدمام والخبر,True,pass,tiered: pass | custom: pass | long_prep: pass | zatca_invoice_fail: pass | gateway_partial: pass
+702,دار شهد,ولائم مجمّدة,جدة,True,limit,chilled: limit | pickup: pass | notify_me: pass | voice_owner: pass | webhook_delay: pass
+703,أم غادة,ولائم مجمّدة,الدمام والخبر,True,limit,capacity: pass | chilled: limit | vacation: pass | courier_rejects: pass
+704,مطبخ سعد,أكل وحلويات,جدة,True,limit,pickup: pass | tiered: pass | helper: limit | peak_traffic: pass | whatsapp_fail: pass
+705,دار حصة,خدمات منزلية,جدة,True,blocked,services: blocked
+706,مطبخ جود,عطور وبخور,جازان,False,blocked,city: blocked | variants: pass | liquid: pass | b2b_invoice: limit | whatsapp_fail: pass
+707,لمسات العنود,أكل وحلويات,الرياض,True,pass,long_prep: pass | custom: pass | otp_delay: pass | peak_traffic: pass | email_bounce: pass
+708,روائح ريم,ملابس أطفال,الدمام والخبر,True,limit,personalise: limit | gift: pass | zatca_invoice_fail: pass | courier_rejects: pass
+709,نكهة غادة,تمور وقهوة,جدة,True,pass,variants: pass | coupon: pass | address_api_down: pass
+710,بيت العنود,أكل وحلويات,الأحساء,False,blocked,city: blocked | capacity: pass | coupon: pass | voice_owner: pass | helper: limit | double_charge: pass | courier_rejects: pass | otp_delay: pass
+711,روائح نورة,أكل وحلويات,الدمام والخبر,True,pass,coupon: pass | peak_traffic: pass
+712,أنامل لطيفة,أكل وحلويات,الرياض,True,limit,notify_me: pass | helper: limit | email_bounce: pass | peak_traffic: pass
+713,دار سعد,خدمات منزلية,جازان,False,blocked,city: blocked | services: blocked
+714,ركن ليان,تطريز,الرياض,True,limit,coupon: pass | long_prep: pass | voice_owner: pass | helper: limit | whatsapp_fail: pass | gateway_partial: pass
+715,بيت ليان,ولائم مجمّدة,جدة,True,limit,subscription: limit | pickup: pass | notify_me: pass | otp_delay: pass | address_api_down: pass
+716,سفرة الهنوف,عبايات,الرياض,True,pass,bulk_upload: pass | voice_owner: pass | whatsapp_fail: pass | address_api_down: pass
+717,روائح سعد,أكل وحلويات,بريدة,True,pass,coupon: pass | tracking_stale: pass
+718,لمسات جود,عطور وبخور,جدة,True,limit,gcc_buyers: limit | peak_traffic: pass
+719,دار الهنوف,تمور وقهوة,الرياض,True,limit,variants: pass | multi_city: limit | accessibility_buyer: pass | webhook_delay: pass
+720,لمسات نورة,تطريز,الدمام والخبر,True,pass,long_prep: pass | custom: pass | relative_bank: pass | double_charge: pass
+721,خيرات فهد,عطور وبخور,جدة,True,limit,coupon: pass | b2b_invoice: limit | peak_traffic: pass
+722,أم ليان,أكل وحلويات,الرياض,True,limit,gift: pass | b2b_invoice: limit | custom: pass | accessibility_buyer: pass | double_charge: pass | address_api_down: pass | whatsapp_fail: pass
+723,مطبخ سعد,تمور وقهوة,بريدة,True,limit,gcc_buyers: limit | preorder: pass | gift: pass | voice_owner: pass | email_bounce: pass
+724,حرفة عبير,منتجات رقمية,جدة,True,blocked,digital: blocked
+725,مطبخ هند,صابون ومستحضرات عناية,جدة,True,blocked,licence: blocked
+726,روائح جود,عبايات,الرياض,True,limit,bulk_upload: pass | notify_me: pass | helper: limit | accessibility_buyer: pass | otp_delay: pass | courier_rejects: pass
+727,روائح مها,عبايات,جدة,True,pass,variants: pass | email_bounce: pass | double_charge: pass | tracking_stale: pass
+728,خيرات الجوهرة,أكل وحلويات,الرياض,True,limit,personalise: limit | b2b_invoice: limit | email_bounce: pass
+729,ركن ليان,منتجات رقمية,أبها,False,blocked,city: blocked | digital: blocked
+730,روائح غادة,أكل وحلويات,الرياض,True,pass,gift: pass | voice_owner: pass
+731,حرفة منيرة,عطور وبخور,حائل,False,blocked,city: blocked | b2b_invoice: limit | coupon: pass | bnpl: pass | webhook_delay: pass | bnpl_declined: pass
+732,لمسات ريم,عبايات,أبها,False,blocked,city: blocked | variants: pass | notify_me: pass | whatsapp_fail: pass
+733,بيت عبير,خدمات منزلية,بريدة,True,blocked,services: blocked
+734,أنامل جود,خدمات منزلية,جدة,True,blocked,services: blocked
+735,لمسات ليان,فخار وحرف يدوية,الدمام والخبر,True,pass,heavy: pass | gift: pass | gateway_partial: pass | otp_delay: pass | address_api_down: pass
+736,دار ريم,تطريز,الرياض,True,pass,coupon: pass | custom: pass | gift: pass | voice_owner: pass | courier_rejects: pass | zatca_invoice_fail: pass | tracking_stale: pass
+737,خيرات ريم,تطريز,المدينة المنورة,False,blocked,city: blocked | gift: pass | bulk_upload: pass | address_api_down: pass | tracking_stale: pass
+738,حرفة هند,تطريز,المدينة المنورة,False,blocked,city: blocked | english: limit | voice_owner: pass | courier_rejects: pass | email_bounce: pass
+739,لمسات الهنوف,صابون ومستحضرات عناية,جدة,True,blocked,licence: blocked
+740,روائح الهنوف,أكل وحلويات,حائل,False,blocked,city: blocked | variants: pass | pickup: pass | coupon: pass | peak_traffic: pass | webhook_delay: pass | zatca_invoice_fail: pass
+741,حرفة غادة,أكل وحلويات,الدمام والخبر,True,limit,personalise: limit | vacation: pass | address_api_down: pass | tracking_stale: pass | whatsapp_fail: pass
+742,نكهة مها,فخار وحرف يدوية,بريدة,True,pass,long_prep: pass | email_bounce: pass
+743,بيت العنود,عطور وبخور,الرياض,True,limit,b2b_invoice: limit | coupon: pass | relative_bank: pass | email_bounce: pass
+744,لمسات ليان,صابون ومستحضرات عناية,الرياض,True,blocked,licence: blocked
+745,سفرة مها,أكل وحلويات,جدة,True,limit,bnpl: pass | subscription: limit | helper: limit | double_charge: pass
+746,خيرات فهد,أكل وحلويات,الرياض,True,limit,subscription: limit | tiered: pass | vacation: pass | relative_bank: pass | webhook_delay: pass | courier_rejects: pass | otp_delay: pass
+747,لمسات العنود,عبايات,تبوك,False,blocked,city: blocked | long_prep: pass | notify_me: pass | double_charge: pass | courier_rejects: pass
+748,نكهة أسماء,أكل وحلويات,المدينة المنورة,False,blocked,city: blocked | notify_me: pass | gift: pass | tracking_stale: pass
+749,بيت لطيفة,فخار وحرف يدوية,الرياض,True,pass,heavy: pass | voice_owner: pass | relative_bank: pass | peak_traffic: pass
+750,بيت فهد,فخار وحرف يدوية,الرياض,True,limit,fragile: pass | english: limit | long_prep: pass | relative_bank: pass | double_charge: pass | webhook_delay: pass | zatca_invoice_fail: pass
+751,بيت ليان,أكل وحلويات,جدة,True,pass,coupon: pass | long_prep: pass | relative_bank: pass | whatsapp_fail: pass | tracking_stale: pass
+752,لمسات عبير,أكل وحلويات,الرياض,True,limit,long_prep: pass | pickup: pass | gift: pass | helper: limit | email_bounce: pass
+753,بيت لطيفة,عبايات,الأحساء,False,blocked,city: blocked | notify_me: pass | coupon: pass | long_prep: pass | accessibility_buyer: pass | relative_bank: pass | zatca_invoice_fail: pass | courier_rejects: pass | address_api_down: pass
+754,بيت وعد,عطور وبخور,جدة,True,limit,b2b_invoice: limit | gift: pass | liquid: pass | courier_rejects: pass | peak_traffic: pass
+755,أنامل لطيفة,ملابس أطفال,الرياض,True,pass,notify_me: pass | bulk_upload: pass | double_charge: pass
+756,نكهة غادة,عطور وبخور,الدمام والخبر,True,limit,b2b_invoice: limit | gcc_buyers: limit | helper: limit | accessibility_buyer: pass | email_bounce: pass
+757,بيت حصة,أكل وحلويات,جازان,False,blocked,city: blocked | capacity: pass | notify_me: pass | subscription: limit | voice_owner: pass | vacation: pass | otp_delay: pass
+758,أم فهد,منتجات رقمية,الرياض,True,blocked,digital: blocked
+759,أنامل منيرة,صابون ومستحضرات عناية,أبها,False,blocked,city: blocked | licence: blocked
+760,ركن مها,ملابس أطفال,الدمام والخبر,True,limit,personalise: limit | vacation: pass | otp_delay: pass | courier_rejects: pass
+761,نكهة الجوهرة,أكل وحلويات,الرياض,True,limit,coupon: pass | long_prep: pass | helper: limit | relative_bank: pass | courier_rejects: pass | peak_traffic: pass | zatca_invoice_fail: pass
+762,خيرات عبير,صابون ومستحضرات عناية,جازان,False,blocked,city: blocked | licence: blocked
+763,ركن الجوهرة,عطور وبخور,الرياض,True,limit,liquid: pass | b2b_invoice: limit | address_api_down: pass
+764,حرفة جود,عطور وبخور,الدمام والخبر,True,pass,variants: pass | coupon: pass | relative_bank: pass | voice_owner: pass | tracking_stale: pass | address_api_down: pass
+765,ركن عبير,أكل وحلويات,حائل,False,blocked,city: blocked | gift: pass | coupon: pass | relative_bank: pass | double_charge: pass
+766,سفرة فهد,عبايات,المدينة المنورة,False,blocked,city: blocked | bnpl: pass | bulk_upload: pass | coupon: pass | otp_delay: pass | peak_traffic: pass | whatsapp_fail: pass
+767,بيت ريم,ملابس أطفال,الرياض,True,pass,gift: pass | variants: pass | bnpl: pass | vacation: pass | whatsapp_fail: pass | courier_rejects: pass
+768,ركن حصة,فخار وحرف يدوية,مكة المكرمة,False,blocked,city: blocked | fragile: pass | dispute_video: pass | peak_traffic: pass | otp_delay: pass
+769,ركن الهنوف,أكل وحلويات,الرياض,True,pass,coupon: pass | tiered: pass | capacity: pass | accessibility_buyer: pass | address_api_down: pass | webhook_delay: pass
+770,أم مها,أكل وحلويات,الرياض,True,pass,gift: pass | custom: pass | bnpl: pass | otp_delay: pass
+771,لمسات جود,عبايات,الأحساء,False,blocked,city: blocked | long_prep: pass | variants: pass | bnpl: pass | vacation: pass | bnpl_declined: pass
+772,روائح غادة,تمور وقهوة,الأحساء,False,blocked,city: blocked | coupon: pass | variants: pass | gift: pass | helper: limit | relative_bank: pass | peak_traffic: pass
+773,لمسات الهنوف,أكل وحلويات,المدينة المنورة,False,blocked,city: blocked | long_prep: pass | pickup: pass | preorder: pass | relative_bank: pass | vacation: pass | address_api_down: pass
+774,لمسات غادة,ولائم مجمّدة,الرياض,True,limit,chilled: limit | cod: limit | pickup: pass | voice_owner: pass | vacation: pass | webhook_delay: pass
+775,بيت شهد,أكل وحلويات,جدة,True,limit,personalise: limit | gift: pass | preorder: pass | helper: limit | voice_owner: pass
+776,نكهة هند,عبايات,الدمام والخبر,True,limit,long_prep: pass | english: limit | gcc_buyers: limit | gateway_partial: pass | tracking_stale: pass
+777,نكهة فهد,عطور وبخور,بريدة,True,pass,bnpl: pass | liquid: pass | relative_bank: pass | email_bounce: pass
+778,لمسات الجوهرة,تمور وقهوة,المدينة المنورة,False,blocked,city: blocked | gcc_buyers: limit | coupon: pass | helper: limit | accessibility_buyer: pass | courier_rejects: pass | gateway_partial: pass
+779,نكهة حصة,خدمات منزلية,الرياض,True,blocked,services: blocked
+780,سفرة هند,تمور وقهوة,مكة المكرمة,False,blocked,city: blocked | preorder: pass | b2b_invoice: limit | email_bounce: pass | whatsapp_fail: pass
+781,حرفة الهنوف,أكل وحلويات,الدمام والخبر,True,pass,custom: pass | notify_me: pass | long_prep: pass | otp_delay: pass
+782,أم منيرة,أكل وحلويات,بريدة,True,limit,tiered: pass | custom: pass | bnpl: pass | accessibility_buyer: pass | bnpl_declined: pass | bnpl_refund: limit
+783,ركن الجوهرة,عطور وبخور,أبها,False,blocked,city: blocked | variants: pass | helper: limit | peak_traffic: pass
+784,أم مها,تطريز,جازان,False,blocked,city: blocked | variants: pass | long_prep: pass | gift: pass | helper: limit | address_api_down: pass | webhook_delay: pass | otp_delay: pass
+785,أنامل أسماء,تمور وقهوة,الرياض,True,pass,tiered: pass | courier_rejects: pass | zatca_invoice_fail: pass
+786,بيت مها,أكل وحلويات,حائل,False,blocked,city: blocked | notify_me: pass | custom: pass | vacation: pass | peak_traffic: pass
+787,لمسات الجوهرة,تطريز,الرياض,True,pass,bulk_upload: pass | coupon: pass | long_prep: pass | relative_bank: pass | webhook_delay: pass | otp_delay: pass
+788,خيرات عبير,عبايات,الرياض,True,pass,bnpl: pass | bnpl_declined: pass | zatca_invoice_fail: pass
+789,مطبخ سلمى,عطور وبخور,الرياض,True,limit,variants: pass | gcc_buyers: limit | bnpl: pass | whatsapp_fail: pass | bnpl_refund: limit | peak_traffic: pass
+790,أنامل ريم,تمور وقهوة,جدة,True,limit,multi_city: limit | b2b_invoice: limit | coupon: pass | accessibility_buyer: pass | gateway_partial: pass | double_charge: pass
+791,سفرة أسماء,أكل وحلويات,الرياض,True,pass,notify_me: pass | courier_rejects: pass
+792,دار حصة,أكل وحلويات,تبوك,False,blocked,city: blocked | coupon: pass | b2b_invoice: limit | accessibility_buyer: pass | otp_delay: pass
+793,روائح ليان,أكل وحلويات,بريدة,True,pass,gift: pass | notify_me: pass | vacation: pass | peak_traffic: pass
+794,أم منيرة,أكل وحلويات,الرياض,True,pass,gift: pass | coupon: pass | tiered: pass | email_bounce: pass | whatsapp_fail: pass
+795,دار نورة,ولائم مجمّدة,الدمام والخبر,True,limit,pickup: pass | subscription: limit | cod: limit | helper: limit
+796,ركن غادة,ملابس أطفال,أبها,False,blocked,city: blocked | bulk_upload: pass | bnpl: pass | vacation: pass | accessibility_buyer: pass | courier_rejects: pass | bnpl_declined: pass
+797,حرفة سلمى,أكل وحلويات,الرياض,True,pass,custom: pass | variants: pass | pickup: pass | vacation: pass | whatsapp_fail: pass
+798,مطبخ عبير,عطور وبخور,المدينة المنورة,False,blocked,city: blocked | bnpl: pass | otp_delay: pass
+799,بيت نورة,عبايات,جدة,True,pass,custom: pass | zatca_invoice_fail: pass
+800,بيت هند,أكل وحلويات,أبها,False,blocked,city: blocked | b2b_invoice: limit | variants: pass | address_api_down: pass
+801,نكهة جود,ملابس أطفال,الدمام والخبر,True,limit,personalise: limit | helper: limit | vacation: pass | email_bounce: pass | double_charge: pass
+802,بيت العنود,صابون ومستحضرات عناية,جدة,True,blocked,licence: blocked
+803,سفرة مها,عطور وبخور,الرياض,True,limit,b2b_invoice: limit | helper: limit | otp_delay: pass
+804,نكهة عبير,عبايات,أبها,False,blocked,city: blocked | bulk_upload: pass | variants: pass | accessibility_buyer: pass | whatsapp_fail: pass | peak_traffic: pass
+805,حرفة عبير,عطور وبخور,الرياض,True,pass,coupon: pass | gift: pass | peak_traffic: pass | webhook_delay: pass
+806,خيرات حصة,منتجات رقمية,الدمام والخبر,True,blocked,digital: blocked
+807,أم مها,عطور وبخور,الرياض,True,limit,bnpl: pass | peak_traffic: pass | zatca_invoice_fail: pass | bnpl_refund: limit
+808,ركن منيرة,صابون ومستحضرات عناية,حائل,False,blocked,city: blocked | licence: blocked
+809,ركن جود,صابون ومستحضرات عناية,الرياض,True,blocked,licence: blocked
+810,أنامل سعد,ملابس أطفال,جدة,True,pass,notify_me: pass | otp_delay: pass | whatsapp_fail: pass
+811,لمسات الجوهرة,ولائم مجمّدة,بريدة,True,limit,cod: limit | capacity: pass | subscription: limit | accessibility_buyer: pass | zatca_invoice_fail: pass | courier_rejects: pass | tracking_stale: pass
+812,ركن عبير,عبايات,الرياض,True,limit,long_prep: pass | english: limit | gateway_partial: pass
+813,أم ليان,أكل وحلويات,مكة المكرمة,False,blocked,city: blocked | variants: pass | personalise: limit | relative_bank: pass | gateway_partial: pass | webhook_delay: pass
+814,لمسات ليان,أكل وحلويات,الرياض,True,limit,bnpl: pass | coupon: pass | helper: limit | bnpl_declined: pass
+815,بيت ليان,أكل وحلويات,الرياض,True,pass,gift: pass | notify_me: pass | vacation: pass | peak_traffic: pass
+816,بيت سعد,منتجات رقمية,الدمام والخبر,True,blocked,digital: blocked
+817,سفرة حصة,أكل وحلويات,الدمام والخبر,True,pass,coupon: pass | tiered: pass | preorder: pass | otp_delay: pass | tracking_stale: pass
+818,أنامل الجوهرة,صابون ومستحضرات عناية,الرياض,True,blocked,licence: blocked
+819,أنامل ريم,فخار وحرف يدوية,الرياض,True,pass,dispute_video: pass | gateway_partial: pass | zatca_invoice_fail: pass | peak_traffic: pass
+820,سفرة شهد,أكل وحلويات,المدينة المنورة,False,blocked,city: blocked | coupon: pass | pickup: pass | otp_delay: pass | gateway_partial: pass
+821,لمسات الجوهرة,عبايات,أبها,False,blocked,city: blocked | gcc_buyers: limit | relative_bank: pass | peak_traffic: pass
+822,دار الجوهرة,ملابس أطفال,جدة,True,pass,variants: pass | bnpl: pass | bnpl_declined: pass
+823,مطبخ حصة,عطور وبخور,مكة المكرمة,False,blocked,city: blocked | b2b_invoice: limit | gcc_buyers: limit | accessibility_buyer: pass | courier_rejects: pass | gateway_partial: pass
+824,مطبخ عبير,تمور وقهوة,الرياض,True,limit,variants: pass | b2b_invoice: limit | relative_bank: pass | accessibility_buyer: pass | courier_rejects: pass | webhook_delay: pass
+825,مطبخ مها,صابون ومستحضرات عناية,أبها,False,blocked,city: blocked | licence: blocked
+826,أنامل نورة,عبايات,الرياض,True,limit,custom: pass | coupon: pass | helper: limit | email_bounce: pass | webhook_delay: pass
+827,حرفة سلمى,عطور وبخور,جدة,True,limit,b2b_invoice: limit | bnpl: pass | variants: pass | voice_owner: pass | vacation: pass | peak_traffic: pass | webhook_delay: pass | zatca_invoice_fail: pass
+828,مطبخ عبير,فخار وحرف يدوية,الدمام والخبر,True,pass,fragile: pass | long_prep: pass | vacation: pass | peak_traffic: pass | whatsapp_fail: pass
+829,سفرة سلمى,أكل وحلويات,بريدة,True,limit,coupon: pass | gift: pass | helper: limit | voice_owner: pass | tracking_stale: pass | peak_traffic: pass
+830,حرفة فهد,ملابس أطفال,مكة المكرمة,False,blocked,city: blocked | variants: pass | personalise: limit | relative_bank: pass | email_bounce: pass | double_charge: pass
+831,دار ليان,صابون ومستحضرات عناية,الرياض,True,blocked,licence: blocked
+832,نكهة منيرة,تمور وقهوة,مكة المكرمة,False,blocked,city: blocked | gift: pass | preorder: pass | vacation: pass | gateway_partial: pass
+833,بيت ريم,أكل وحلويات,جدة,True,limit,b2b_invoice: limit | voice_owner: pass | email_bounce: pass
+834,بيت فهد,أكل وحلويات,الأحساء,False,blocked,city: blocked | b2b_invoice: limit | subscription: limit | helper: limit | accessibility_buyer: pass | address_api_down: pass | zatca_invoice_fail: pass
+835,روائح لطيفة,خدمات منزلية,الرياض,True,blocked,services: blocked
+836,نكهة شهد,تمور وقهوة,جدة,True,limit,b2b_invoice: limit | multi_city: limit | vacation: pass | relative_bank: pass | email_bounce: pass | address_api_down: pass
+837,أم مها,عبايات,الرياض,True,limit,long_prep: pass | gcc_buyers: limit | voice_owner: pass | accessibility_buyer: pass | email_bounce: pass | zatca_invoice_fail: pass | address_api_down: pass
+838,حرفة لطيفة,ملابس أطفال,الرياض,True,limit,bnpl: pass | variants: pass | personalise: limit | relative_bank: pass | courier_rejects: pass | gateway_partial: pass | otp_delay: pass
+839,حرفة حصة,أكل وحلويات,الرياض,True,limit,subscription: limit | accessibility_buyer: pass
+840,دار العنود,عبايات,مكة المكرمة,False,blocked,city: blocked | bulk_upload: pass | long_prep: pass | webhook_delay: pass
+841,حرفة لطيفة,تطريز,بريدة,True,limit,gift: pass | long_prep: pass | english: limit | accessibility_buyer: pass | email_bounce: pass | double_charge: pass
+842,لمسات غادة,أكل وحلويات,بريدة,True,pass,capacity: pass | custom: pass | double_charge: pass
+843,ركن شهد,تطريز,تبوك,False,blocked,city: blocked | personalise: limit | variants: pass | custom: pass | gateway_partial: pass | otp_delay: pass | double_charge: pass
+844,خيرات حصة,تطريز,مكة المكرمة,False,blocked,city: blocked | long_prep: pass | voice_owner: pass | vacation: pass | gateway_partial: pass
+845,روائح جود,عبايات,الرياض,True,limit,bulk_upload: pass | english: limit | helper: limit | voice_owner: pass | tracking_stale: pass | peak_traffic: pass
+846,روائح غادة,فخار وحرف يدوية,الرياض,True,pass,long_prep: pass | relative_bank: pass | voice_owner: pass
+847,خيرات غادة,أكل وحلويات,الأحساء,False,blocked,city: blocked | variants: pass | bnpl: pass | gateway_partial: pass
+848,أنامل الجوهرة,تمور وقهوة,مكة المكرمة,False,blocked,city: blocked | b2b_invoice: limit | helper: limit | peak_traffic: pass | tracking_stale: pass
+849,خيرات سعد,تطريز,مكة المكرمة,False,blocked,city: blocked | personalise: limit | coupon: pass | bulk_upload: pass | vacation: pass | peak_traffic: pass | double_charge: pass | webhook_delay: pass
+850,ركن عبير,أكل وحلويات,أبها,False,blocked,city: blocked | bnpl: pass | b2b_invoice: limit | gift: pass | helper: limit | voice_owner: pass | bnpl_refund: limit | double_charge: pass | gateway_partial: pass
+851,أم هند,أكل وحلويات,المدينة المنورة,False,blocked,city: blocked | preorder: pass | variants: pass | b2b_invoice: limit | accessibility_buyer: pass | voice_owner: pass | gateway_partial: pass | whatsapp_fail: pass
+852,أم ريم,عطور وبخور,مكة المكرمة,False,blocked,city: blocked | bnpl: pass | b2b_invoice: limit | helper: limit | gateway_partial: pass | bnpl_declined: pass | courier_rejects: pass
+853,أنامل سلمى,عطور وبخور,الدمام والخبر,True,limit,coupon: pass | bnpl: pass | gcc_buyers: limit | vacation: pass | accessibility_buyer: pass | peak_traffic: pass | bnpl_declined: pass | webhook_delay: pass
+854,أنامل الجوهرة,أكل وحلويات,الرياض,True,limit,pickup: pass | subscription: limit | accessibility_buyer: pass | zatca_invoice_fail: pass | webhook_delay: pass
+855,مطبخ أسماء,صابون ومستحضرات عناية,الرياض,True,blocked,licence: blocked
+856,نكهة جود,أكل وحلويات,الرياض,True,limit,pickup: pass | b2b_invoice: limit | variants: pass | courier_rejects: pass | otp_delay: pass
+857,أم نورة,فخار وحرف يدوية,الرياض,True,limit,english: limit | gift: pass | long_prep: pass | accessibility_buyer: pass | helper: limit | courier_rejects: pass | tracking_stale: pass
+858,أم ريم,أكل وحلويات,حائل,False,blocked,city: blocked | gift: pass | helper: limit | courier_rejects: pass
+859,لمسات ليان,تطريز,الدمام والخبر,True,limit,personalise: limit | english: limit | long_prep: pass | relative_bank: pass | vacation: pass
+860,سفرة ليان,ملابس أطفال,الرياض,True,limit,gift: pass | personalise: limit | helper: limit | accessibility_buyer: pass | tracking_stale: pass | whatsapp_fail: pass | peak_traffic: pass
+861,مطبخ لطيفة,أكل وحلويات,الرياض,True,limit,variants: pass | subscription: limit | otp_delay: pass | webhook_delay: pass | courier_rejects: pass
+862,ركن هند,أكل وحلويات,مكة المكرمة,False,blocked,city: blocked | long_prep: pass | accessibility_buyer: pass | email_bounce: pass | peak_traffic: pass | zatca_invoice_fail: pass
+863,مطبخ مها,أكل وحلويات,الرياض,True,pass,gift: pass | capacity: pass | peak_traffic: pass
+864,بيت نورة,تمور وقهوة,الرياض,True,limit,coupon: pass | gift: pass | helper: limit | webhook_delay: pass
+865,أنامل حصة,أكل وحلويات,بريدة,True,pass,preorder: pass | capacity: pass | voice_owner: pass | webhook_delay: pass | address_api_down: pass | courier_rejects: pass
+866,روائح عبير,عطور وبخور,أبها,False,blocked,city: blocked | variants: pass | gift: pass | coupon: pass | vacation: pass | relative_bank: pass | whatsapp_fail: pass | otp_delay: pass
+867,مطبخ فهد,تمور وقهوة,الرياض,True,pass,coupon: pass | gift: pass | double_charge: pass
+868,دار حصة,أكل وحلويات,الأحساء,False,blocked,city: blocked | subscription: limit | courier_rejects: pass
+869,روائح سلمى,عبايات,الأحساء,False,blocked,city: blocked | gcc_buyers: limit | accessibility_buyer: pass | gateway_partial: pass
+870,أم لطيفة,تطريز,الرياض,True,pass,gift: pass | voice_owner: pass | tracking_stale: pass
+871,لمسات شهد,أكل وحلويات,الرياض,True,limit,b2b_invoice: limit | custom: pass | peak_traffic: pass
+872,خيرات هند,فخار وحرف يدوية,جدة,True,limit,custom: pass | long_prep: pass | helper: limit | otp_delay: pass | double_charge: pass
+873,نكهة هند,فخار وحرف يدوية,الرياض,True,pass,heavy: pass | vacation: pass | gateway_partial: pass
+874,خيرات نورة,أكل وحلويات,الدمام والخبر,True,limit,bnpl: pass | variants: pass | voice_owner: pass | bnpl_refund: limit | double_charge: pass
+875,نكهة منيرة,أكل وحلويات,الرياض,True,pass,tiered: pass | capacity: pass | custom: pass | gateway_partial: pass
+876,سفرة جود,أكل وحلويات,جدة,True,pass,variants: pass | vacation: pass | gateway_partial: pass | tracking_stale: pass
+877,ركن وعد,عطور وبخور,المدينة المنورة,False,blocked,city: blocked | gift: pass | peak_traffic: pass | courier_rejects: pass
+878,لمسات العنود,ولائم مجمّدة,بريدة,True,limit,cod: limit | pickup: pass | voice_owner: pass | otp_delay: pass | gateway_partial: pass
+879,ركن غادة,أكل وحلويات,بريدة,True,limit,long_prep: pass | bnpl: pass | helper: limit | whatsapp_fail: pass | bnpl_refund: limit
+880,خيرات عبير,تمور وقهوة,تبوك,False,blocked,city: blocked | preorder: pass | gift: pass | coupon: pass | relative_bank: pass | email_bounce: pass | whatsapp_fail: pass
+881,دار أسماء,تمور وقهوة,المدينة المنورة,False,blocked,city: blocked | gcc_buyers: limit | tiered: pass | tracking_stale: pass
+882,لمسات غادة,أكل وحلويات,حائل,False,blocked,city: blocked | bnpl: pass | relative_bank: pass | peak_traffic: pass
+883,أنامل العنود,أكل وحلويات,جدة,True,limit,b2b_invoice: limit | variants: pass | email_bounce: pass | double_charge: pass | address_api_down: pass
+884,أنامل منيرة,تمور وقهوة,مكة المكرمة,False,blocked,city: blocked | tiered: pass | relative_bank: pass | peak_traffic: pass | tracking_stale: pass | zatca_invoice_fail: pass
+885,بيت سلمى,أكل وحلويات,الرياض,True,pass,tiered: pass | tracking_stale: pass | double_charge: pass
+886,خيرات الهنوف,عبايات,مكة المكرمة,False,blocked,city: blocked | english: limit | variants: pass | relative_bank: pass | vacation: pass | zatca_invoice_fail: pass
+887,بيت مها,أكل وحلويات,الرياض,True,pass,long_prep: pass | bnpl: pass | tiered: pass | voice_owner: pass | webhook_delay: pass
+888,سفرة نورة,أكل وحلويات,الرياض,True,pass,preorder: pass | custom: pass | gateway_partial: pass | zatca_invoice_fail: pass | whatsapp_fail: pass
+889,خيرات غادة,أكل وحلويات,جدة,True,pass,variants: pass | notify_me: pass | zatca_invoice_fail: pass
+890,لمسات عبير,تمور وقهوة,الرياض,True,pass,preorder: pass | coupon: pass | gift: pass | gateway_partial: pass | courier_rejects: pass | peak_traffic: pass
+891,بيت هند,فخار وحرف يدوية,بريدة,True,limit,english: limit | fragile: pass | whatsapp_fail: pass | address_api_down: pass
+892,روائح جود,فخار وحرف يدوية,بريدة,True,limit,long_prep: pass | heavy: pass | voice_owner: pass | helper: limit | double_charge: pass
+893,دار عبير,صابون ومستحضرات عناية,الرياض,True,blocked,licence: blocked
+894,مطبخ أسماء,صابون ومستحضرات عناية,جدة,True,blocked,licence: blocked
+895,حرفة ريم,منتجات رقمية,المدينة المنورة,False,blocked,city: blocked | digital: blocked
+896,مطبخ حصة,فخار وحرف يدوية,حائل,False,blocked,city: blocked | dispute_video: pass | helper: limit | voice_owner: pass | double_charge: pass
+897,روائح غادة,عبايات,جدة,True,limit,notify_me: pass | gcc_buyers: limit | accessibility_buyer: pass | double_charge: pass
+898,ركن الهنوف,أكل وحلويات,جدة,True,pass,capacity: pass | voice_owner: pass | otp_delay: pass | webhook_delay: pass | address_api_down: pass
+899,خيرات مها,أكل وحلويات,حائل,False,blocked,city: blocked | notify_me: pass | capacity: pass | whatsapp_fail: pass
+900,ركن وعد,أكل وحلويات,تبوك,False,blocked,city: blocked | preorder: pass | tracking_stale: pass | whatsapp_fail: pass | double_charge: pass
+901,سفرة العنود,عبايات,مكة المكرمة,False,blocked,city: blocked | bnpl: pass | english: limit | bulk_upload: pass | relative_bank: pass | zatca_invoice_fail: pass
+902,دار العنود,عبايات,الدمام والخبر,True,limit,gcc_buyers: limit | variants: pass | whatsapp_fail: pass | email_bounce: pass
+903,حرفة ريم,عطور وبخور,الرياض,True,limit,b2b_invoice: limit | coupon: pass | voice_owner: pass | webhook_delay: pass
+904,مطبخ ليان,منتجات رقمية,الرياض,True,blocked,digital: blocked
+905,ركن نورة,ولائم مجمّدة,الدمام والخبر,True,limit,notify_me: pass | cod: limit | voice_owner: pass | courier_rejects: pass
+906,بيت سلمى,تطريز,جدة,True,limit,custom: pass | personalise: limit | helper: limit | address_api_down: pass | peak_traffic: pass
+907,ركن منيرة,ولائم مجمّدة,مكة المكرمة,False,blocked,city: blocked | subscription: limit | cod: limit | accessibility_buyer: pass | tracking_stale: pass | gateway_partial: pass
+908,ركن نورة,ملابس أطفال,المدينة المنورة,False,blocked,city: blocked | personalise: limit | notify_me: pass | helper: limit | whatsapp_fail: pass | peak_traffic: pass
+909,نكهة سلمى,عطور وبخور,الرياض,True,pass,liquid: pass | gift: pass | voice_owner: pass | whatsapp_fail: pass
+910,أم مها,أكل وحلويات,جدة,True,limit,b2b_invoice: limit | custom: pass | bnpl: pass | webhook_delay: pass | zatca_invoice_fail: pass | address_api_down: pass
+911,حرفة غادة,أكل وحلويات,أبها,False,blocked,city: blocked | gift: pass | courier_rejects: pass | double_charge: pass
+912,مطبخ الهنوف,أكل وحلويات,جدة,True,limit,long_prep: pass | notify_me: pass | preorder: pass | voice_owner: pass | helper: limit | double_charge: pass | email_bounce: pass
+913,سفرة العنود,أكل وحلويات,جدة,True,pass,tiered: pass | notify_me: pass | pickup: pass | vacation: pass
+914,دار لطيفة,أكل وحلويات,الرياض,True,limit,subscription: limit | whatsapp_fail: pass | otp_delay: pass | gateway_partial: pass
+915,لمسات الجوهرة,أكل وحلويات,الرياض,True,pass,gift: pass | zatca_invoice_fail: pass | courier_rejects: pass | webhook_delay: pass
+916,لمسات هند,ولائم مجمّدة,الدمام والخبر,True,limit,chilled: limit | vacation: pass | double_charge: pass | whatsapp_fail: pass
+917,لمسات هند,أكل وحلويات,الرياض,True,pass,pickup: pass | gift: pass | double_charge: pass | peak_traffic: pass | gateway_partial: pass
+918,أم شهد,تمور وقهوة,الرياض,True,limit,tiered: pass | gcc_buyers: limit | variants: pass | email_bounce: pass | peak_traffic: pass
+919,بيت وعد,أكل وحلويات,جدة,True,limit,subscription: limit | bnpl: pass | email_bounce: pass
+920,حرفة لطيفة,أكل وحلويات,جدة,True,limit,b2b_invoice: limit | coupon: pass | tiered: pass | gateway_partial: pass | tracking_stale: pass
+921,لمسات ريم,أكل وحلويات,جدة,True,limit,notify_me: pass | accessibility_buyer: pass | helper: limit | webhook_delay: pass
+922,خيرات جود,تطريز,مكة المكرمة,False,blocked,city: blocked | coupon: pass | bulk_upload: pass | long_prep: pass | double_charge: pass
+923,سفرة غادة,أكل وحلويات,الرياض,True,limit,bnpl: pass | b2b_invoice: limit | gateway_partial: pass | tracking_stale: pass
+924,سفرة الجوهرة,ملابس أطفال,جدة,True,limit,personalise: limit | bnpl: pass | double_charge: pass | bnpl_declined: pass
+925,خيرات جود,عبايات,مكة المكرمة,False,blocked,city: blocked | notify_me: pass | long_prep: pass | coupon: pass | relative_bank: pass | double_charge: pass | courier_rejects: pass
+926,أم نورة,عبايات,الأحساء,False,blocked,city: blocked | english: limit | long_prep: pass | bnpl: pass | accessibility_buyer: pass | zatca_invoice_fail: pass | bnpl_declined: pass | peak_traffic: pass
+927,حرفة هند,أكل وحلويات,جدة,True,limit,tiered: pass | bnpl: pass | personalise: limit | courier_rejects: pass
+928,نكهة سلمى,ولائم مجمّدة,الدمام والخبر,True,limit,pickup: pass | subscription: limit | peak_traffic: pass
+929,ركن فهد,فخار وحرف يدوية,مكة المكرمة,False,blocked,city: blocked | heavy: pass | gift: pass | voice_owner: pass | zatca_invoice_fail: pass
+930,خيرات جود,أكل وحلويات,الدمام والخبر,True,pass,bnpl: pass | long_prep: pass | tiered: pass | gateway_partial: pass
+931,روائح شهد,عبايات,الرياض,True,pass,long_prep: pass | bnpl: pass | variants: pass | courier_rejects: pass | gateway_partial: pass
+932,نكهة ليان,منتجات رقمية,الرياض,True,blocked,digital: blocked
+933,أنامل فهد,تطريز,مكة المكرمة,False,blocked,city: blocked | bulk_upload: pass | english: limit | gateway_partial: pass | otp_delay: pass
+934,دار هند,أكل وحلويات,الدمام والخبر,True,limit,gift: pass | custom: pass | personalise: limit | double_charge: pass | address_api_down: pass
+935,روائح العنود,عطور وبخور,الرياض,True,pass,bnpl: pass | relative_bank: pass | otp_delay: pass
+936,أنامل ليان,ولائم مجمّدة,الرياض,True,limit,cod: limit | pickup: pass | zatca_invoice_fail: pass | whatsapp_fail: pass | otp_delay: pass
+937,مطبخ منيرة,أكل وحلويات,جازان,False,blocked,city: blocked | long_prep: pass | notify_me: pass | helper: limit | peak_traffic: pass
+938,حرفة الجوهرة,أكل وحلويات,جدة,True,pass,custom: pass | preorder: pass | relative_bank: pass | otp_delay: pass
+939,لمسات الجوهرة,صابون ومستحضرات عناية,الرياض,True,blocked,licence: blocked
+940,نكهة جود,عطور وبخور,الرياض,True,limit,liquid: pass | helper: limit | vacation: pass | zatca_invoice_fail: pass | whatsapp_fail: pass
+941,أم حصة,أكل وحلويات,الرياض,True,limit,coupon: pass | pickup: pass | voice_owner: pass | helper: limit | webhook_delay: pass
+942,خيرات الهنوف,عبايات,المدينة المنورة,False,blocked,city: blocked | bnpl: pass | variants: pass | helper: limit | vacation: pass | email_bounce: pass | gateway_partial: pass | bnpl_refund: limit
+943,أم الجوهرة,ملابس أطفال,الأحساء,False,blocked,city: blocked | notify_me: pass | email_bounce: pass
+944,مطبخ لطيفة,ولائم مجمّدة,الرياض,True,limit,chilled: limit | pickup: pass | zatca_invoice_fail: pass
+945,أم هند,ملابس أطفال,جدة,True,limit,personalise: limit | gift: pass | relative_bank: pass | whatsapp_fail: pass | email_bounce: pass
+946,حرفة مها,أكل وحلويات,الأحساء,False,blocked,city: blocked | subscription: limit | long_prep: pass | gateway_partial: pass
+947,نكهة مها,عطور وبخور,الرياض,True,pass,variants: pass | coupon: pass | liquid: pass | tracking_stale: pass
+948,أم عبير,ولائم مجمّدة,الرياض,True,pass,capacity: pass | tracking_stale: pass | peak_traffic: pass | email_bounce: pass
+949,مطبخ غادة,تطريز,الرياض,True,pass,variants: pass | otp_delay: pass | webhook_delay: pass | peak_traffic: pass
+950,خيرات غادة,منتجات رقمية,المدينة المنورة,False,blocked,city: blocked | digital: blocked
+951,دار فهد,فخار وحرف يدوية,أبها,False,blocked,city: blocked | gift: pass | dispute_video: pass | peak_traffic: pass
+952,حرفة منيرة,تطريز,الدمام والخبر,True,limit,custom: pass | personalise: limit | helper: limit | courier_rejects: pass
+953,أنامل شهد,صابون ومستحضرات عناية,جدة,True,blocked,licence: blocked
+954,روائح غادة,أكل وحلويات,جدة,True,limit,bnpl: pass | tiered: pass | pickup: pass | bnpl_refund: limit | whatsapp_fail: pass
+955,نكهة الهنوف,صابون ومستحضرات عناية,جدة,True,blocked,licence: blocked
+956,مطبخ جود,أكل وحلويات,مكة المكرمة,False,blocked,city: blocked | gift: pass | tracking_stale: pass | address_api_down: pass
+957,حرفة الهنوف,ولائم مجمّدة,الرياض,True,limit,capacity: pass | chilled: limit | notify_me: pass | accessibility_buyer: pass | double_charge: pass | address_api_down: pass
+958,بيت ريم,خدمات منزلية,الدمام والخبر,True,blocked,services: blocked
+959,حرفة عبير,ملابس أطفال,تبوك,False,blocked,city: blocked | gift: pass | notify_me: pass | accessibility_buyer: pass | voice_owner: pass | address_api_down: pass
+960,نكهة غادة,خدمات منزلية,مكة المكرمة,False,blocked,city: blocked | services: blocked
+961,مطبخ ريم,عبايات,الأحساء,False,blocked,city: blocked | bnpl: pass | notify_me: pass | custom: pass | voice_owner: pass | vacation: pass | webhook_delay: pass | bnpl_declined: pass | tracking_stale: pass
+962,أنامل أسماء,أكل وحلويات,تبوك,False,blocked,city: blocked | subscription: limit | variants: pass | address_api_down: pass | zatca_invoice_fail: pass | email_bounce: pass
+963,لمسات جود,عطور وبخور,الرياض,True,limit,b2b_invoice: limit | gift: pass | gcc_buyers: limit | helper: limit | email_bounce: pass
+964,نكهة جود,عطور وبخور,أبها,False,blocked,city: blocked | gcc_buyers: limit | accessibility_buyer: pass | relative_bank: pass | gateway_partial: pass | courier_rejects: pass
+965,روائح هند,منتجات رقمية,الرياض,True,blocked,digital: blocked
+966,بيت فهد,تطريز,جدة,True,limit,long_prep: pass | coupon: pass | variants: pass | helper: limit | peak_traffic: pass
+967,ركن مها,أكل وحلويات,الرياض,True,pass,capacity: pass | pickup: pass | notify_me: pass | relative_bank: pass | address_api_down: pass | email_bounce: pass | whatsapp_fail: pass
+968,أم ليان,أكل وحلويات,جدة,True,limit,bnpl: pass | preorder: pass | helper: limit | zatca_invoice_fail: pass | otp_delay: pass | peak_traffic: pass
+969,دار جود,ولائم مجمّدة,جدة,True,limit,chilled: limit | accessibility_buyer: pass | helper: limit | otp_delay: pass | whatsapp_fail: pass | zatca_invoice_fail: pass
+970,أنامل حصة,أكل وحلويات,جدة,True,pass,custom: pass | variants: pass | zatca_invoice_fail: pass
+971,لمسات سلمى,أكل وحلويات,حائل,False,blocked,city: blocked | pickup: pass | bnpl: pass | personalise: limit | accessibility_buyer: pass | courier_rejects: pass
+972,نكهة الجوهرة,أكل وحلويات,الرياض,True,pass,long_prep: pass | gift: pass | vacation: pass | relative_bank: pass | double_charge: pass
+973,ركن فهد,تمور وقهوة,جدة,True,pass,preorder: pass | accessibility_buyer: pass | tracking_stale: pass | zatca_invoice_fail: pass | email_bounce: pass
+974,دار غادة,تمور وقهوة,مكة المكرمة,False,blocked,city: blocked | variants: pass | b2b_invoice: limit | voice_owner: pass | relative_bank: pass | peak_traffic: pass | gateway_partial: pass
+975,سفرة جود,خدمات منزلية,مكة المكرمة,False,blocked,city: blocked | services: blocked
+976,روائح الهنوف,ولائم مجمّدة,الأحساء,False,blocked,city: blocked | subscription: limit | cod: limit | vacation: pass | gateway_partial: pass
+977,خيرات ليان,خدمات منزلية,الرياض,True,blocked,services: blocked
+978,أم أسماء,منتجات رقمية,الرياض,True,blocked,digital: blocked
+979,ركن وعد,عطور وبخور,الدمام والخبر,True,pass,bnpl: pass | liquid: pass | gift: pass | vacation: pass | voice_owner: pass | email_bounce: pass | webhook_delay: pass
+980,دار أسماء,عبايات,بريدة,True,limit,english: limit | whatsapp_fail: pass | otp_delay: pass
+981,حرفة مها,أكل وحلويات,جدة,True,limit,subscription: limit | tiered: pass | tracking_stale: pass | email_bounce: pass
+982,لمسات لطيفة,منتجات رقمية,مكة المكرمة,False,blocked,city: blocked | digital: blocked
+983,ركن العنود,تطريز,جدة,True,limit,personalise: limit | coupon: pass | accessibility_buyer: pass | webhook_delay: pass | peak_traffic: pass | gateway_partial: pass
+984,أنامل جود,أكل وحلويات,الدمام والخبر,True,pass,preorder: pass | long_prep: pass | voice_owner: pass | vacation: pass | email_bounce: pass | address_api_down: pass | webhook_delay: pass
+985,مطبخ لطيفة,تمور وقهوة,الأحساء,False,blocked,city: blocked | gift: pass | gcc_buyers: limit | gateway_partial: pass | tracking_stale: pass
+986,حرفة الهنوف,عطور وبخور,الرياض,True,limit,gcc_buyers: limit | whatsapp_fail: pass
+987,دار جود,ولائم مجمّدة,الدمام والخبر,True,limit,chilled: limit | pickup: pass | tracking_stale: pass | peak_traffic: pass
+988,خيرات حصة,عبايات,مكة المكرمة,False,blocked,city: blocked | long_prep: pass | bulk_upload: pass | courier_rejects: pass | gateway_partial: pass | address_api_down: pass
+989,سفرة جود,أكل وحلويات,المدينة المنورة,False,blocked,city: blocked | pickup: pass | variants: pass | relative_bank: pass | whatsapp_fail: pass
+990,روائح سعد,عطور وبخور,جدة,True,limit,b2b_invoice: limit | otp_delay: pass | zatca_invoice_fail: pass
+991,سفرة غادة,صابون ومستحضرات عناية,الرياض,True,blocked,licence: blocked
+992,أم لطيفة,فخار وحرف يدوية,مكة المكرمة,False,blocked,city: blocked | gift: pass | heavy: pass | relative_bank: pass | address_api_down: pass | gateway_partial: pass
+993,حرفة وعد,عطور وبخور,الرياض,True,limit,gcc_buyers: limit | coupon: pass | tracking_stale: pass | otp_delay: pass | email_bounce: pass
+994,بيت جود,خدمات منزلية,الرياض,True,blocked,services: blocked
+995,أنامل الجوهرة,تمور وقهوة,بريدة,True,limit,gcc_buyers: limit | helper: limit | zatca_invoice_fail: pass
+996,لمسات نورة,عبايات,الرياض,True,pass,long_prep: pass | coupon: pass | variants: pass | whatsapp_fail: pass
+997,نكهة لطيفة,عبايات,حائل,False,blocked,city: blocked | english: limit | notify_me: pass | accessibility_buyer: pass | vacation: pass | address_api_down: pass
+998,ركن منيرة,فخار وحرف يدوية,الرياض,True,limit,long_prep: pass | gift: pass | helper: limit | email_bounce: pass
+999,ركن الهنوف,فخار وحرف يدوية,الدمام والخبر,True,pass,dispute_video: pass | fragile: pass | gift: pass | gateway_partial: pass | address_api_down: pass
+1000,أنامل غادة,فخار وحرف يدوية,حائل,False,blocked,city: blocked | gift: pass | custom: pass | email_bounce: pass

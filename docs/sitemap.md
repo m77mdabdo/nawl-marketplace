@@ -76,8 +76,13 @@ Mobile tab bar: Home · Orders · Products · Messages · Wallet.
 
 ## Open questions (need a decision)
 
-1. English version at launch, or Arabic only?
-2. Can a buyer check out as a guest?
-3. Which cities at launch?
-4. Discount coupons at launch?
+Decided on 2026-12-22 in [ADR 0016](architecture/adr/0016-second-round-of-launch-scope-decisions.md):
+
+1. ~~English at launch?~~ Arabic only at launch; English after launch.
+2. ~~Guest checkout?~~ No password needed: the phone code at checkout creates the account.
+3. ~~Launch cities?~~ Riyadh, Jeddah, Dammam and Khobar, Buraidah; other cities join a waiting list.
+4. ~~Coupons?~~ Families create their own codes; Nawl-wide campaigns are paid by Nawl.
+
+Still open:
+
 5. Must a family selling food upload a health certificate or municipal licence? To be confirmed with the official authority before it becomes a registration requirement.

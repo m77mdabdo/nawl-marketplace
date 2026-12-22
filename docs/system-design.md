@@ -424,7 +424,7 @@ Nothing is called done until its tests run green in CI and the output is shown; 
 
 ## Task backlog
 
-34 tasks over 7 weeks (tasks 25 to 34 came from the PWA decision and Phase 5); the money path (tasks 9 to 13) is the critical part, so tasks 1 to 11 and the notification service (task 20) are P0 and must finish by the end of week 4. Payment webhooks (task 22) are P0 in week 5.
+41 tasks over 7 weeks (tasks 25 to 34 came from the PWA decision and Phase 5; 35 to 41 from the design review and the simulated walkthroughs, ADRs 0014 to 0016); the money path (tasks 9 to 13) is the critical part, so tasks 1 to 11 and the notification service (task 20) are P0 and must finish by the end of week 4. Payment webhooks (task 22) are P0 in week 5.
 
 | # | Task | Priority | Status | Depends on | Week |
 | --- | --- | --- | --- | --- | --- |
@@ -445,7 +445,7 @@ Nothing is called done until its tests run green in CI and the output is shown; 
 | 15 | Payment gateway in sandbox mode | P1 | Not started | 9 | 5 |
 | 16 | Email templates (sent through task 20) | P1 | Not started | 20 | 5 |
 | 17 | SEO and JSON-LD | P1 | Not started | 6 | 6 |
-| 18 | E2E, security and performance pass | P0 | Not started | 1–25, 27–31, 34–36 | 6 |
+| 18 | E2E, security and performance pass | P0 | Not started | 1–25, 27–31, 34–40 | 6 |
 | 19 | Demo seeder and staging deploy | P1 | Not started | 18 | 6 |
 | 20 | Notification service: in-app, email, WhatsApp | P0 | Not started | 2, 3 | 4 |
 | 21 | Buyer–vendor chat | P1 | Not started | 9, 20 | 5 |
@@ -464,6 +464,11 @@ Nothing is called done until its tests run green in CI and the output is shown; 
 | 34 | Vacation mode, preparation time and weekly stock | P1 | Not started | 7 | 4 |
 | 35 | Custom orders: requests and offers in the chat (ADR 0014) | P1 | Not started | 9, 15, 21 | 5 |
 | 36 | Launch rules (ADR 0015): parcel types and same-city chilled food, company invoices and vendor VAT number, relative payout accounts, helper accounts | P1 | Not started | 3, 5, 7, 8, 13 | 6 |
+| 37 | Instalments: one BNPL provider, server-side confirmation, refunds (ADR 0016) | P1 | Not started | 15, 22 | 6 |
+| 38 | National Address API: short address lookup with manual fallback | P1 | Not started | 8 | 6 |
+| 39 | ZATCA e-invoicing for commission invoices, retry queue | P1 | Not started | 10, 13 | 6 |
+| 40 | Stock alerts, pre-orders, quantity tiers, repeat reminders (ADR 0016) | P1 | Not started | 7, 20 | 6 |
+| 41 | Family coupons, Excel product import, pickup point, size-based shipping, voice notes, dispute video (ADR 0016) | P2 | Not started | 7, 8, 10, 21 | 7 |
 
 **Task specs**
 

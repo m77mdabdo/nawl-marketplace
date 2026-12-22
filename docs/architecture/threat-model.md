@@ -96,6 +96,8 @@ Every arrow that crosses a boundary is validated on the receiving side. Nothing 
 | C3 | Spoofing | Fake "payment succeeded" redirect (buyer edits callback URL) | H | The redirect never marks an order paid; only a verified webhook or a server-side fetch does | E2E: hit callback with fake id → order stays pending |
 | C4 | Info disclosure | Card data on our server | H | Card entry only in the gateway's hosted form or SDK; we store the gateway payment id only (keeps PCI scope minimal) | Code review rule; no card fields in DB schema |
 | C5 | Denial | Card testing (bots try stolen cards) | M | Rate limit checkout per IP and per account, gateway's 3-D Secure, CAPTCHA after failures | Load test with failures |
+| C6 | Tampering / abuse | Coupon guessing, stacking or reuse beyond its limit | M | One code per cart, server-side limits and expiry, rate limit on `/cart/coupon`, codes at least 3 characters with per-account use count | Tests: stacked, expired, over-limit codes refused |
+| C7 | Info disclosure | Pickup point reveals a family's home address | M | Buyers see the district before payment; exact place sent in chat after payment; families told to choose a public spot; address never in search results | Test: unpaid buyer cannot read the pickup location |
 
 ### 5. Inbound payment webhooks
 
@@ -130,6 +132,7 @@ The gateways do not sign webhooks the same way. Moyasar puts a **shared secret t
 | H6 | Info disclosure | Messages kept forever | L | Retention 24 months, then deleted; export with account data | Scheduled job test |
 | H7 | Tampering | Buyer changes the price or reuses an expired offer when accepting a custom order | H | Accept takes only the offer id; server re-reads price, buyer, status and expiry under a row lock; idempotency key; the private product is stock 1 and purchasable only by that buyer (ADR 0014) | Integration tests: tampered body, expired offer, second accept, other buyer → refused |
 | H8 | Spoofing | Family sends a fake "offer" as plain text with a payment link | M | Only `offer` messages render as an offer card with the Pay button; links stay masked; "offers are paid only from the card" note in chat | Masking fixtures; UI test that text never renders as a card |
+| H9 | Info disclosure | Voice notes bypass the number and link masking | M | Automatic transcript scanned by the same masking rules; repeated hits flag the conversation for review; 60-second limit; audio re-encoded | Fixture: spoken phone number → flagged |
 
 ### 8. Notifications (in-app, email, WhatsApp)
 

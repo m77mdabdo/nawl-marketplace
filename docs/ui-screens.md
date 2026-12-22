@@ -25,7 +25,7 @@ Screens use real photography from Unsplash (free licence), colour-graded to the 
 | 2 | Category | "Delivers to your city" filter on by default; preparation time on each card | [buyer-02-category](../design/screens/buyer-02-category.jpg) |
 | 3 | Product | Verified-family badge, delivery estimate and this family's shipping fee, "Ask the family before buying" | [buyer-03-product](../design/screens/buyer-03-product.jpg) |
 | 4 | Cart | Items grouped by family, shipping per family, note that orders arrive as separate shipments | [buyer-04-cart](../design/screens/buyer-04-cart.jpg) |
-| 5 | Checkout | One page: address, delivery date per family, gift card message and "hide prices", Apple Pay pre-selected, Nawl Guarantee line, one black Apple Pay button; "Invoice for a company" with per-family tax invoice or receipt (ADR 0015) | [buyer-05-checkout](../design/screens/buyer-05-checkout.jpg) |
+| 5 | Checkout | One page: delivery or pickup point, delivery date per family, gift card message and "hide prices", Apple Pay pre-selected, Nawl Guarantee line, one black Apple Pay button; "Invoice for a company" with per-family tax invoice or receipt (ADR 0015) | [buyer-05-checkout](../design/screens/buyer-05-checkout.jpg) |
 | 6 | Payment failed | Says nothing was charged and the cart is kept | [buyer-06-payment-failed](../design/screens/buyer-06-payment-failed.jpg) |
 | 7 | Order tracking | Per-family timeline; "I received it" (auto after 5 days from shipping), "Report a problem", cancel before shipping | [buyer-07-order-tracking](../design/screens/buyer-07-order-tracking.jpg) |
 | 8 | Messages | Conversations with families, unread counts, reminder to keep payment in Nawl | [buyer-08-messages](../design/screens/buyer-08-messages.jpg) |
@@ -63,6 +63,10 @@ Screens use real photography from Unsplash (free licence), colour-graded to the 
 | 40 | Server error | Nothing was charged, retry, support code | [buyer-40-server-error](../design/screens/buyer-40-server-error.jpg) |
 | 41 | Maintenance | Cart and chats are kept | [buyer-41-maintenance](../design/screens/buyer-41-maintenance.jpg) |
 | 42 | Help | Search, four topics, FAQ, talk to the Nawl team with reply hours | [buyer-42-help](../design/screens/buyer-42-help.jpg) |
+| 43 | Sold out | "Tell me when it's back" by WhatsApp or in-app, two-hour head start, other products from the family | [buyer-43-sold-out](../design/screens/buyer-43-sold-out.jpg) |
+| 44 | Pre-order | Order-by and ship-from dates, remaining quantity, price tiers, instalment message, full refund if shipping is late | [buyer-44-pre-order](../design/screens/buyer-44-pre-order.jpg) |
+| 45 | Repeat order | Reminder every week, two weeks or month; confirmed by one tap, never charged automatically | [buyer-45-repeat-order](../design/screens/buyer-45-repeat-order.jpg) |
+| 46 | Payment pending | Shown while the gateway confirms; tells the buyer not to pay twice | [buyer-46-payment-pending](../design/screens/buyer-46-payment-pending.jpg) |
 
 ## Buyer on desktop
 
@@ -100,6 +104,8 @@ Screens use real photography from Unsplash (free licence), colour-graded to the 
 | 19 | Cancellation and return requests | Reply deadlines, approve or decline with reason, open the dispute | [vendor-19-cancellations-and-returns](../design/screens/vendor-19-cancellations-and-returns.jpg) |
 | 20 | Chat with offers | Progress photo, sent offer with status, safety note, quick replies, "Custom offer" button | [vendor-20-chat-with-offers](../design/screens/vendor-20-chat-with-offers.jpg) |
 | 21 | Send a custom offer | Title, details, price, delivery date, validity; net after commission (rate is a placeholder) | [vendor-21-send-offer](../design/screens/vendor-21-send-offer.jpg) |
+| 22 | Discount codes | Percent or fixed, minimum order, use limit, expiry; paid from the family's share | [vendor-22-discount-codes](../design/screens/vendor-22-discount-codes.jpg) |
+| 23 | Products from a file | Excel template, row-by-row errors, send valid rows for review | [vendor-23-products-from-file](../design/screens/vendor-23-products-from-file.jpg) |
 
 ## Nawl admin (desktop)
 
@@ -132,6 +138,10 @@ Buttons (one primary per screen, 48 px high), status badges (always a word, colo
 
 [states-and-interaction](../design/screens/states-and-interaction.jpg): skeleton loading (no spinners, stops with reduced motion), chat loading and typing, toasts with undo, buttons (default, keyboard focus, busy, disabled), fields (default, focus, error with icon and text, valid), confirm dialog, bottom sheet, offline banner, empty states and a contrast table. Contrast is checked with `python3 scripts/contrast.py`; every text pair passes WCAG AA.
 
+## When an external service fails
+
+[integration-states](../design/screens/integration-states.jpg): OTP not received (WhatsApp or voice call), instalments declined, gateway partly down, National Address check down, WhatsApp not delivered (SMS fallback), tracking stale, courier refuses a parcel, e-invoice not cleared, refund of an instalment order. Details in [architecture/integrations.md](architecture/integrations.md).
+
 ## Microcopy
 
 Plain Modern Standard Arabic, short, says what happened and what to do next. Families are addressed in the feminine; buyers in a neutral form.
@@ -155,4 +165,4 @@ Plain Modern Standard Arabic, short, says what happened and what to do next. Fam
 
 ## Open decisions that affect the screens
 
-See [sitemap.md](sitemap.md#open-questions-need-a-decision): English version, guest checkout, launch cities, coupons, and food-safety documents for families selling food. The commission rate in the calculator and order screens is a placeholder.
+See [sitemap.md](sitemap.md#open-questions-need-a-decision): only the food-safety document for families selling food is still open (the other four were decided in ADR 0016). The commission rate in the calculator and order screens is a placeholder.

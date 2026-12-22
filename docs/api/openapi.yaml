@@ -16,6 +16,7 @@ tags:
 - name: Auth
 - name: Account
 - name: Catalogue
+- name: Cart
 - name: Vendor onboarding
 - name: Vendor
 - name: Vendor money
@@ -1304,6 +1305,255 @@ paths:
         schema:
           type: integer
       - $ref: '#/components/parameters/idempotencyKey'
+  /products/{id}/stock-alerts:
+    post:
+      tags:
+      - Catalogue
+      summary: Ask to be told when a sold-out product is back
+      description: 'Access: signed-in buyer.'
+      responses:
+        '204':
+          description: Saved
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+        '429': *id001
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                channels:
+                  type: array
+                  items:
+                    type: string
+                    enum:
+                    - in_app
+                    - whatsapp
+    delete:
+      tags:
+      - Catalogue
+      summary: Cancel a stock alert
+      description: 'Access: signed-in buyer.'
+      responses:
+        '204':
+          description: Removed
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+  /cart/coupon:
+    post:
+      tags:
+      - Cart
+      summary: Apply a discount code to the cart
+      description: 'Access: anyone with a cart.'
+      responses:
+        '200':
+          description: Cart totals recalculated on the server
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  discount:
+                    $ref: '#/components/schemas/Money'
+                  vendor_id:
+                    type:
+                    - integer
+                    - 'null'
+        '422':
+          $ref: '#/components/responses/BadRequest'
+        '429': *id001
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - code
+              properties:
+                code:
+                  type: string
+                  maxLength: 32
+    delete:
+      tags:
+      - Cart
+      summary: Remove the discount code
+      description: 'Access: anyone with a cart.'
+      responses:
+        '204':
+          description: Removed
+  /vendor/coupons:
+    get:
+      tags:
+      - Vendor
+      summary: List the family's discount codes
+      description: 'Access: nawl_vendor + owner.'
+      responses:
+        '200':
+          description: Codes
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Coupon'
+    post:
+      tags:
+      - Vendor
+      summary: Create a discount code paid from the family's share
+      description: 'Access: nawl_vendor + owner.'
+      responses:
+        '201':
+          description: Created
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Coupon'
+        '409':
+          $ref: '#/components/responses/Conflict'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Coupon'
+  /vendor/coupons/{id}:
+    delete:
+      tags:
+      - Vendor
+      summary: Stop a discount code
+      description: 'Access: nawl_vendor + owner.'
+      responses:
+        '204':
+          description: Stopped
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+  /vendor/products/import:
+    post:
+      tags:
+      - Vendor
+      summary: Upload an Excel file of products; returns row-by-row errors, saves valid rows as drafts
+      description: 'Access: nawl_vendor + owner.'
+      responses:
+        '202':
+          description: Import result
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ready:
+                    type: integer
+                  errors:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        row:
+                          type: integer
+                        field:
+                          type: string
+                        message:
+                          type: string
+        '429': *id001
+  /orders/{id}/repeat-reminder:
+    put:
+      tags:
+      - Account
+      summary: Set a repeat reminder (no automatic charge)
+      description: 'Access: buyer + owner.'
+      responses:
+        '200':
+          description: Saved
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  every:
+                    type: string
+                    enum:
+                    - week
+                    - two_weeks
+                    - month
+                  weekday:
+                    type: integer
+                    minimum: 0
+                    maximum: 6
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - every
+              - weekday
+              properties:
+                every:
+                  type: string
+                  enum:
+                  - week
+                  - two_weeks
+                  - month
+                weekday:
+                  type: integer
+                  minimum: 0
+                  maximum: 6
+    delete:
+      tags:
+      - Account
+      summary: Stop the repeat reminder
+      description: 'Access: buyer + owner.'
+      responses:
+        '204':
+          description: Stopped
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
   /notifications:
     get:
       tags:
@@ -1743,6 +1993,33 @@ components:
         masked:
           type: boolean
         created_at:
+          type: string
+          format: date-time
+    Coupon:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        code:
+          type: string
+          pattern: ^[A-Z0-9]{3,20}$
+        kind:
+          type: string
+          enum:
+          - percent
+          - fixed
+        value:
+          type: integer
+          description: Percent, or minor units for fixed
+        min_order:
+          $ref: '#/components/schemas/Money'
+        max_uses:
+          type: integer
+        used:
+          type: integer
+          readOnly: true
+        ends_at:
           type: string
           format: date-time
     Offer:

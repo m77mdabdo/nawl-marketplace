@@ -18,7 +18,7 @@ It is built on **WordPress + WooCommerce** with a custom plugin (`nawl-core`) an
 | 1 | Brand strategy | ✅ Done | [docs/brand-strategy.md](docs/brand-strategy.md) |
 | 2 | Visual identity and logo | ✅ Done | [brand/](brand/) |
 | 3 | User journeys | ✅ Done (launch decisions set) | [docs/user-journeys.md](docs/user-journeys.md) |
-| 4 | Sitemap, wireframes, UI screens | ✅ Done (5 open decisions) | [docs/sitemap.md](docs/sitemap.md), [docs/ui-screens.md](docs/ui-screens.md), [docs/review.md](docs/review.md) |
+| 4 | Sitemap, wireframes, UI screens | ✅ Done (1 open decision) | [docs/sitemap.md](docs/sitemap.md), [docs/ui-screens.md](docs/ui-screens.md), [docs/review.md](docs/review.md) |
 | 5 | Threat model, performance budget, ADRs, multi-country architecture | ✅ Done (2 ADRs proposed) | [docs/architecture/](docs/architecture/) |
 | 6 | Final review checklist | 🔄 Next | docs/checklist.md |
 | 7 | Build: plugin + theme, tests, CI | ⏳ | src/ |
@@ -29,6 +29,7 @@ It is built on **WordPress + WooCommerce** with a custom plugin (`nawl-core`) an
 - **Marketplace core:** vendor stores, parent/child order split per vendor (Action Scheduler), commissions and VAT, an append-only ledger in integer minor units with a currency (ADR 0003), payouts with row locking.
 - **App:** installable Progressive Web App (ADR 0013), no native app at launch.
 - **Custom orders:** buyers request made-to-order work in the chat; families answer with a priced offer that is paid through the normal checkout (ADR 0014).
+- **Integrations:** payment gateway, one instalment provider, SMS and WhatsApp, National Address, ZATCA e-invoicing; each with a drawn failure state ([docs/architecture/integrations.md](docs/architecture/integrations.md)).
 - **Buyer protection:** the "Nawl Guarantee": money is held until the buyer confirms receipt plus a 48-hour report window.
 - **Platform services:** in-app buyer–vendor chat, one notification service (in-app, email, WhatsApp), and idempotent payment webhooks verified per provider, with the payment always re-fetched from the gateway (ADR 0005).
 - **Launch decisions:** mada, Apple Pay and cards through one Saudi gateway; families ship themselves; vendor applications decided within 48 hours.
@@ -63,7 +64,8 @@ docs/
   review.md            design review of phases 1 to 5: findings and fixes
   simulated-test.md    walkthrough of the prototype as 10 fictional home businesses
   simulated-test-100.md  rule-based run with 100 fictional businesses (script: scripts/sim100.py)
-  architecture/        threat model, performance budget, multi-country plan, ADRs
+  simulated-test-1000.md rule-based run with 1,000 businesses and integration failures (script: scripts/sim1000.py)
+  architecture/        threat model, performance budget, multi-country plan, integrations, ADRs
   api/                 OpenAPI 3.1 spec for nawl/v1
   brand-strategy.md    audience, positioning, personality, voice, messaging
 design/
@@ -71,6 +73,7 @@ design/
 scripts/
   contrast.py          WCAG contrast check for the colour pairs used in the screens
   sim100.py            generates and checks the 100 fictional businesses
+  sim1000.py           1,000 businesses with integration failure events
 brand/
   brand-book.md        visual identity rules
   tokens.json          colour, type, spacing tokens (light and dark)
