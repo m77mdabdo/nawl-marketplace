@@ -1,0 +1,1658 @@
+openapi: 3.1.0
+info:
+  title: Nawl REST API
+  version: 0.1.0
+  description: Marketplace endpoints of the nawl-core plugin under /wp-json/nawl/v1. Products, cart and checkout use WooCommerce's
+    own REST and Store APIs. Every route checks capability and ownership (threat model P1, H1, R1). Money is always an object
+    with amount_minor and currency (ADR 0003). Errors use the WordPress REST error shape.
+servers:
+- url: https://{host}/wp-json/nawl/v1
+  variables:
+    host:
+      default: localhost:8888
+security:
+- cookieNonce: []
+tags:
+- name: Auth
+- name: Account
+- name: Catalogue
+- name: Vendor onboarding
+- name: Vendor
+- name: Vendor money
+- name: Disputes
+- name: Chat
+- name: Notifications
+- name: Admin
+- name: Webhooks
+paths:
+  /auth/otp:
+    post:
+      tags:
+      - Auth
+      summary: Send a one-time sign-in code
+      description: 'Access: anyone.'
+      responses:
+        '202':
+          description: Code sent if the number is allowed (same answer either way)
+        '429': &id001
+          $ref: '#/components/responses/TooManyRequests'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - phone
+              properties:
+                phone:
+                  type: string
+                  example: '+966500000044'
+      security: []
+  /auth/otp/verify:
+    post:
+      tags:
+      - Auth
+      summary: Verify the code and start a session
+      description: 'Access: anyone.'
+      responses:
+        '200':
+          description: Signed in
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  user:
+                    $ref: '#/components/schemas/User'
+                  nonce:
+                    type: string
+                    description: wp_rest nonce for later calls
+        '429': *id001
+        '400':
+          $ref: '#/components/responses/BadRequest'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - phone
+              - code
+              properties:
+                phone:
+                  type: string
+                code:
+                  type: string
+                  pattern: ^[0-9]{4}$
+      security: []
+  /me:
+    get:
+      tags:
+      - Account
+      summary: My profile
+      description: 'Access: signed-in user.'
+      responses:
+        '200':
+          description: Profile
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/User'
+        '400': &id002
+          $ref: '#/components/responses/BadRequest'
+        '401': &id003
+          $ref: '#/components/responses/Unauthorized'
+        '403': &id004
+          $ref: '#/components/responses/Forbidden'
+    delete:
+      tags:
+      - Account
+      summary: Delete my account (PDPL)
+      description: 'Access: signed-in user.'
+      responses:
+        '202':
+          description: Deletion scheduled; open orders and legal records are kept as the privacy policy says
+        '400': *id002
+        '401': *id003
+        '403': *id004
+  /me/export:
+    post:
+      tags:
+      - Account
+      summary: Request a copy of my data (PDPL)
+      description: 'Access: signed-in user.'
+      responses:
+        '202':
+          description: Export queued; a download link is sent by email
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '429': *id001
+  /vendors:
+    get:
+      tags:
+      - Catalogue
+      summary: Approved families
+      description: 'Access: public.'
+      responses:
+        '200':
+          description: Families
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Vendor'
+                  total:
+                    type: integer
+                  pages:
+                    type: integer
+        '400':
+          $ref: '#/components/responses/BadRequest'
+      parameters:
+      - name: city
+        in: query
+        required: false
+        schema:
+          type: string
+        description: Families that deliver to this city code
+      - name: category
+        in: query
+        required: false
+        schema:
+          type: string
+      - &id006
+        $ref: '#/components/parameters/page'
+      - &id007
+        $ref: '#/components/parameters/perPage'
+      security: []
+  /vendors/{slug}:
+    get:
+      tags:
+      - Catalogue
+      summary: Family store profile
+      description: 'Access: public.'
+      responses:
+        '200':
+          description: Family
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Vendor'
+        '404':
+          $ref: '#/components/responses/NotFound'
+      parameters:
+      - name: slug
+        in: path
+        required: true
+        schema:
+          type: string
+      security: []
+  /vendors/{slug}/follow:
+    put:
+      tags:
+      - Catalogue
+      summary: Follow a family
+      description: 'Access: signed-in buyer.'
+      responses:
+        '204':
+          description: Following
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': &id005
+          $ref: '#/components/responses/NotFound'
+      parameters:
+      - name: slug
+        in: path
+        required: true
+        schema:
+          type: string
+    delete:
+      tags:
+      - Catalogue
+      summary: Unfollow a family
+      description: 'Access: signed-in buyer.'
+      responses:
+        '204':
+          description: Not following
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+      parameters:
+      - name: slug
+        in: path
+        required: true
+        schema:
+          type: string
+  /vendor/apply:
+    post:
+      tags:
+      - Vendor onboarding
+      summary: Submit or resubmit a family application
+      description: 'Access: signed-in user.'
+      responses:
+        '201':
+          description: Application received; decision within 48 hours
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Application'
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '429': *id001
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              required:
+              - store_name
+              - city
+              properties:
+                store_name:
+                  type: string
+                  maxLength: 60
+                city:
+                  type: string
+                categories:
+                  type: array
+                  items:
+                    type: string
+                id_document:
+                  type: string
+                  format: binary
+                  description: jpg, png, webp or pdf, max 10 MB
+                freelance_document:
+                  type: string
+                  format: binary
+  /vendor/application:
+    get:
+      tags:
+      - Vendor onboarding
+      summary: My application status
+      description: 'Access: signed-in user.'
+      responses:
+        '200':
+          description: Status, deadline and rejection reason if any
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Application'
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+  /vendor/me:
+    get:
+      tags:
+      - Vendor
+      summary: My store
+      description: 'Access: nawl_vendor.'
+      responses:
+        '200':
+          description: Store
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Vendor'
+        '400': *id002
+        '401': *id003
+        '403': *id004
+    patch:
+      tags:
+      - Vendor
+      summary: Update my store, including vacation mode
+      description: 'Access: nawl_vendor.'
+      responses:
+        '200':
+          description: Store
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Vendor'
+        '400': *id002
+        '401': *id003
+        '403': *id004
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                bio:
+                  type: string
+                vacation_until:
+                  type:
+                  - string
+                  - 'null'
+                  format: date
+                logo_id:
+                  type: integer
+  /vendor/bank-account:
+    put:
+      tags:
+      - Vendor
+      summary: Change payout bank account
+      description: 'Access: nawl_vendor + OTP.'
+      responses:
+        '200':
+          description: Saved; payouts held 72 hours
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  iban_last4:
+                    type: string
+                  payouts_held_until:
+                    type: string
+                    format: date-time
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '429': *id001
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - iban
+              - otp
+              properties:
+                iban:
+                  type: string
+                  pattern: ^SA[0-9]{22}$
+                otp:
+                  type: string
+  /vendor/shipping:
+    get:
+      tags:
+      - Vendor
+      summary: My shipping fees by city
+      description: 'Access: nawl_vendor.'
+      responses:
+        '200':
+          description: Rates
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/ShippingRate'
+        '400': *id002
+        '401': *id003
+        '403': *id004
+    put:
+      tags:
+      - Vendor
+      summary: Replace my shipping fees
+      description: 'Access: nawl_vendor.'
+      responses:
+        '200':
+          description: Rates
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/ShippingRate'
+        '400': *id002
+        '401': *id003
+        '403': *id004
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: array
+              items:
+                $ref: '#/components/schemas/ShippingRate'
+  /vendor/orders:
+    get:
+      tags:
+      - Vendor
+      summary: My child orders
+      description: 'Access: nawl_vendor.'
+      responses:
+        '200':
+          description: Orders
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/ChildOrder'
+                  total:
+                    type: integer
+                  pages:
+                    type: integer
+        '400': *id002
+        '401': *id003
+        '403': *id004
+      parameters:
+      - name: status
+        in: query
+        required: false
+        schema:
+          type: string
+      - *id006
+      - *id007
+  /vendor/orders/{id}:
+    patch:
+      tags:
+      - Vendor
+      summary: Mark shipped or completed
+      description: 'Access: nawl_vendor + owner.'
+      responses:
+        '200':
+          description: Order
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ChildOrder'
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+        '409':
+          $ref: '#/components/responses/Conflict'
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - status
+              properties:
+                status:
+                  type: string
+                  enum:
+                  - shipped
+                  - completed
+                tracking_number:
+                  type: string
+  /vendor/ledger:
+    get:
+      tags:
+      - Vendor money
+      summary: My ledger rows
+      description: 'Access: nawl_vendor.'
+      responses:
+        '200':
+          description: Rows
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/LedgerEntry'
+                  total:
+                    type: integer
+                  pages:
+                    type: integer
+        '400': *id002
+        '401': *id003
+        '403': *id004
+      parameters: &id008
+      - *id006
+      - *id007
+  /vendor/balance:
+    get:
+      tags:
+      - Vendor money
+      summary: My balance
+      description: 'Access: nawl_vendor.'
+      responses:
+        '200':
+          description: Balance
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Balance'
+        '400': *id002
+        '401': *id003
+        '403': *id004
+  /vendor/payouts:
+    post:
+      tags:
+      - Vendor money
+      summary: Request a payout
+      description: 'Access: nawl_vendor.'
+      responses:
+        '201':
+          description: Requested
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Payout'
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '409':
+          $ref: '#/components/responses/Conflict'
+        '429': *id001
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - amount
+              properties:
+                amount:
+                  $ref: '#/components/schemas/Money'
+      parameters:
+      - $ref: '#/components/parameters/idempotencyKey'
+  /vendor/reviews/{id}/reply:
+    put:
+      tags:
+      - Vendor
+      summary: Reply to a review
+      description: 'Access: nawl_vendor + owner.'
+      responses:
+        '200':
+          description: Saved
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - text
+              properties:
+                text:
+                  type: string
+                  maxLength: 500
+  /orders/{id}/problems:
+    post:
+      tags:
+      - Disputes
+      summary: Report a problem with a child order
+      description: 'Access: buyer + owner, within 48 h of delivery.'
+      responses:
+        '201':
+          description: Case opened
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/DisputeCase'
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+        '409':
+          $ref: '#/components/responses/Conflict'
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              required:
+              - reason
+              properties:
+                reason:
+                  type: string
+                  enum:
+                  - damaged
+                  - wrong_item
+                  - missing_item
+                  - quality
+                  - late
+                  - other
+                details:
+                  type: string
+                  maxLength: 1000
+                photo:
+                  type: string
+                  format: binary
+  /disputes/{id}:
+    get:
+      tags:
+      - Disputes
+      summary: Read a case
+      description: 'Access: buyer, family of the order, or moderator.'
+      responses:
+        '200':
+          description: Case
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/DisputeCase'
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+  /disputes/{id}/response:
+    post:
+      tags:
+      - Disputes
+      summary: Family answer
+      description: 'Access: nawl_vendor + owner.'
+      responses:
+        '200':
+          description: Case
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/DisputeCase'
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+        '409':
+          $ref: '#/components/responses/Conflict'
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - action
+              properties:
+                action:
+                  type: string
+                  enum:
+                  - full_refund
+                  - partial_refund
+                  - replacement
+                  - decline
+                amount:
+                  $ref: '#/components/schemas/Money'
+                reason:
+                  type: string
+  /disputes/{id}/escalate:
+    post:
+      tags:
+      - Disputes
+      summary: Ask Nawl to decide
+      description: 'Access: buyer + owner.'
+      responses:
+        '200':
+          description: Case
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/DisputeCase'
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+        '409':
+          $ref: '#/components/responses/Conflict'
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+  /admin/disputes/{id}/decision:
+    post:
+      tags:
+      - Admin
+      summary: Decide a case
+      description: 'Access: nawl_moderate_disputes.'
+      responses:
+        '200':
+          description: Case
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/DisputeCase'
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - outcome
+              - reason
+              properties:
+                outcome:
+                  type: string
+                  enum:
+                  - full_refund
+                  - partial_refund
+                  - no_refund
+                amount:
+                  $ref: '#/components/schemas/Money'
+                reason:
+                  type: string
+  /admin/vendors/{id}:
+    patch:
+      tags:
+      - Admin
+      summary: Approve, reject or suspend a family
+      description: 'Access: nawl_moderate_vendors.'
+      responses:
+        '200':
+          description: Family
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Vendor'
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - status
+              properties:
+                status:
+                  type: string
+                  enum:
+                  - approved
+                  - rejected
+                  - suspended
+                reason:
+                  type: string
+  /admin/payouts:
+    get:
+      tags:
+      - Admin
+      summary: Payout queue
+      description: 'Access: nawl_manage_payouts.'
+      responses:
+        '200':
+          description: Payouts
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Payout'
+                  total:
+                    type: integer
+                  pages:
+                    type: integer
+        '400': *id002
+        '401': *id003
+        '403': *id004
+      parameters:
+      - name: status
+        in: query
+        required: false
+        schema:
+          type: string
+      - *id006
+      - *id007
+  /admin/payouts/{id}:
+    patch:
+      tags:
+      - Admin
+      summary: Approve, reject or mark paid
+      description: 'Access: nawl_manage_payouts.'
+      responses:
+        '200':
+          description: Payout
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Payout'
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+        '409':
+          $ref: '#/components/responses/Conflict'
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - status
+              properties:
+                status:
+                  type: string
+                  enum:
+                  - approved
+                  - rejected
+                  - paid
+                transfer_ref:
+                  type: string
+                note:
+                  type: string
+  /conversations:
+    get:
+      tags:
+      - Chat
+      summary: My conversations with unread counts
+      description: 'Access: buyer or vendor.'
+      responses:
+        '200':
+          description: Conversations
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Conversation'
+                  total:
+                    type: integer
+                  pages:
+                    type: integer
+        '400': *id002
+        '401': *id003
+        '403': *id004
+      parameters: *id008
+    post:
+      tags:
+      - Chat
+      summary: Open or reuse a conversation about a product or order
+      description: 'Access: signed-in buyer.'
+      responses:
+        '200':
+          description: Existing conversation
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Conversation'
+        '201':
+          description: New conversation
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Conversation'
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '429': *id001
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - vendor_id
+              - context_type
+              - context_id
+              properties:
+                vendor_id:
+                  type: integer
+                context_type:
+                  type: string
+                  enum:
+                  - product
+                  - order
+                context_id:
+                  type: integer
+  /conversations/{id}/messages:
+    get:
+      tags:
+      - Chat
+      summary: Messages after a message id (polling)
+      description: 'Access: conversation member.'
+      responses:
+        '200':
+          description: New messages
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Message'
+        '204':
+          description: Nothing new
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+      - name: after
+        in: query
+        required: false
+        schema:
+          type: integer
+        description: Last message id the client has
+    post:
+      tags:
+      - Chat
+      summary: Send a message
+      description: 'Access: conversation member.'
+      responses:
+        '201':
+          description: Sent; contact details may be masked
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Message'
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+        '429': *id001
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                text:
+                  type: string
+                  maxLength: 2000
+          multipart/form-data:
+            schema:
+              type: object
+              properties:
+                text:
+                  type: string
+                image:
+                  type: string
+                  format: binary
+  /conversations/{id}/read:
+    post:
+      tags:
+      - Chat
+      summary: Mark read up to a message
+      description: 'Access: conversation member.'
+      responses:
+        '204':
+          description: Marked
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - up_to
+              properties:
+                up_to:
+                  type: integer
+  /conversations/{id}/report:
+    post:
+      tags:
+      - Chat
+      summary: Report a conversation
+      description: 'Access: conversation member.'
+      responses:
+        '201':
+          description: Reported
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+        '429': *id001
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - reason
+              properties:
+                reason:
+                  type: string
+                  enum:
+                  - off_platform_payment
+                  - abuse
+                  - spam
+                  - other
+                details:
+                  type: string
+  /notifications:
+    get:
+      tags:
+      - Notifications
+      summary: My notifications and unread count
+      description: 'Access: signed-in user.'
+      responses:
+        '200':
+          description: Notifications
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  unread:
+                    type: integer
+                  items:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Notification'
+        '400': *id002
+        '401': *id003
+        '403': *id004
+      parameters: *id008
+  /notifications/read:
+    post:
+      tags:
+      - Notifications
+      summary: Mark notifications as read
+      description: 'Access: signed-in user.'
+      responses:
+        '204':
+          description: Marked
+        '400': *id002
+        '401': *id003
+        '403': *id004
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                ids:
+                  type: array
+                  items:
+                    type: integer
+                all:
+                  type: boolean
+  /notification-prefs:
+    get:
+      tags:
+      - Notifications
+      summary: My channel preferences
+      description: 'Access: signed-in user.'
+      responses:
+        '200':
+          description: Preferences
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/NotificationPref'
+        '400': *id002
+        '401': *id003
+        '403': *id004
+    put:
+      tags:
+      - Notifications
+      summary: Change channel preferences
+      description: 'Access: signed-in user.'
+      responses:
+        '200':
+          description: Preferences
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/NotificationPref'
+        '400': *id002
+        '401': *id003
+        '403': *id004
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: array
+              items:
+                $ref: '#/components/schemas/NotificationPref'
+  /push-subscriptions:
+    post:
+      tags:
+      - Notifications
+      summary: Register a web push subscription (P2)
+      description: 'Access: signed-in user.'
+      responses:
+        '201':
+          description: Registered
+        '400': *id002
+        '401': *id003
+        '403': *id004
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - endpoint
+              - keys
+              properties:
+                endpoint:
+                  type: string
+                  format: uri
+                keys:
+                  type: object
+                  properties:
+                    p256dh:
+                      type: string
+                    auth:
+                      type: string
+  /webhooks/{provider}:
+    post:
+      tags:
+      - Webhooks
+      summary: Inbound payment gateway event
+      description: 'Access: payment gateway; verified per provider.'
+      responses:
+        '200':
+          description: Stored (or already stored); processed in the background
+        '401':
+          description: Verification failed
+        '413':
+          description: Body larger than 64 KB
+      parameters:
+      - name: provider
+        in: path
+        required: true
+        schema:
+          type: string
+        description: moyasar or tap
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: true
+              description: Provider payload, kept raw. The payment is always fetched from the provider API before an order
+                is marked paid (ADR 0005).
+      security: []
+components:
+  schemas:
+    Money: &id009
+      type: object
+      required:
+      - amount_minor
+      - currency
+      properties:
+        amount_minor:
+          type: integer
+          description: Amount in the currency's minor unit (ADR 0003)
+          example: 9500
+        currency:
+          type: string
+          pattern: ^[A-Z]{3}$
+          example: SAR
+    Error:
+      type: object
+      required:
+      - code
+      - message
+      properties:
+        code:
+          type: string
+          example: nawl_forbidden
+        message:
+          type: string
+          description: Arabic, safe to show
+        data:
+          type: object
+          properties:
+            status:
+              type: integer
+    User:
+      type: object
+      properties:
+        id:
+          type: integer
+        name:
+          type: string
+        phone_masked:
+          type: string
+          example: 050 ••• ••44
+        roles:
+          type: array
+          items:
+            type: string
+    Vendor:
+      type: object
+      properties:
+        id:
+          type: integer
+        slug:
+          type: string
+        store_name:
+          type: string
+        city:
+          type: string
+        bio:
+          type: string
+        verified:
+          type: boolean
+        rating_avg:
+          type: number
+        rating_count:
+          type: integer
+        on_vacation_until:
+          type:
+          - string
+          - 'null'
+          format: date
+    Application:
+      type: object
+      properties:
+        id:
+          type: integer
+        status:
+          type: string
+          enum:
+          - draft
+          - pending
+          - approved
+          - rejected
+        submitted_at:
+          type: string
+          format: date-time
+        decision_due_at:
+          type: string
+          format: date-time
+        rejection_reason:
+          type:
+          - string
+          - 'null'
+    ShippingRate:
+      type: object
+      required:
+      - city
+      - fee
+      properties:
+        city:
+          type: string
+        fee: *id009
+        free_over:
+          oneOf:
+          - *id009
+          - type: 'null'
+        delivery_days:
+          type: integer
+    ChildOrder:
+      type: object
+      properties:
+        id:
+          type: integer
+        parent_id:
+          type: integer
+        status:
+          type: string
+          enum:
+          - processing
+          - shipped
+          - completed
+          - cancelled
+          - refunded
+        items:
+          type: array
+          items:
+            type: object
+            properties:
+              product_id:
+                type: integer
+              name:
+                type: string
+              qty:
+                type: integer
+              total: *id009
+        shipping: *id009
+        commission: *id009
+        vendor_net: *id009
+        tracking_number:
+          type:
+          - string
+          - 'null'
+        created_at:
+          type: string
+          format: date-time
+    LedgerEntry:
+      type: object
+      properties:
+        id:
+          type: integer
+        entry_type:
+          type: string
+          enum:
+          - sale_credit
+          - commission_debit
+          - refund_debit
+          - payout_debit
+          - adjustment
+        amount: *id009
+        balance_after: *id009
+        ref_type:
+          type: string
+        ref_id:
+          type: integer
+        available_at:
+          type: string
+          format: date-time
+        created_at:
+          type: string
+          format: date-time
+    Balance:
+      type: object
+      properties:
+        available: *id009
+        held: *id009
+        in_transit: *id009
+        payouts_held_until:
+          type:
+          - string
+          - 'null'
+          format: date-time
+    Payout:
+      type: object
+      properties:
+        id:
+          type: integer
+        vendor_id:
+          type: integer
+        amount: *id009
+        status:
+          type: string
+          enum:
+          - requested
+          - approved
+          - paid
+          - rejected
+        iban_last4:
+          type: string
+        requested_at:
+          type: string
+          format: date-time
+    DisputeCase:
+      type: object
+      properties:
+        id:
+          type: integer
+        order_id:
+          type: integer
+        status:
+          type: string
+          enum:
+          - open
+          - awaiting_family
+          - escalated
+          - decided
+          - closed
+        reason:
+          type: string
+        family_response:
+          type:
+          - string
+          - 'null'
+        outcome:
+          type:
+          - string
+          - 'null'
+        refund:
+          oneOf:
+          - *id009
+          - type: 'null'
+        due_at:
+          type: string
+          format: date-time
+    Conversation:
+      type: object
+      properties:
+        id:
+          type: integer
+        vendor_id:
+          type: integer
+        buyer_id:
+          type: integer
+        context_type:
+          type: string
+          enum:
+          - product
+          - order
+        context_id:
+          type: integer
+        unread:
+          type: integer
+        last_message_at:
+          type: string
+          format: date-time
+    Message:
+      type: object
+      properties:
+        id:
+          type: integer
+        sender_id:
+          type: integer
+        text:
+          type: string
+          description: Plain text; phone numbers, emails, IBANs and links masked until an order exists
+        image_url:
+          type:
+          - string
+          - 'null'
+          format: uri
+          description: Signed, short-lived URL
+        masked:
+          type: boolean
+        created_at:
+          type: string
+          format: date-time
+    Notification:
+      type: object
+      properties:
+        id:
+          type: integer
+        event:
+          type: string
+          example: order_shipped
+        title:
+          type: string
+        body:
+          type: string
+        url:
+          type: string
+        read_at:
+          type:
+          - string
+          - 'null'
+          format: date-time
+        created_at:
+          type: string
+          format: date-time
+    NotificationPref:
+      type: object
+      required:
+      - event
+      - channel
+      - enabled
+      properties:
+        event:
+          type: string
+        channel:
+          type: string
+          enum:
+          - in_app
+          - email
+          - whatsapp
+          - push
+        enabled:
+          type: boolean
+  parameters:
+    page:
+      name: page
+      in: query
+      schema:
+        type: integer
+        minimum: 1
+        default: 1
+    perPage:
+      name: per_page
+      in: query
+      schema:
+        type: integer
+        minimum: 1
+        maximum: 50
+        default: 20
+    idempotencyKey:
+      name: Idempotency-Key
+      in: header
+      required: true
+      schema:
+        type: string
+        minLength: 16
+        maxLength: 64
+      description: Same key within 24 hours returns the first result
+  responses:
+    BadRequest:
+      description: Invalid input
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+    Unauthorized:
+      description: Not signed in
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+    Forbidden:
+      description: Signed in but not allowed for this object
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+    NotFound:
+      description: Not found, or not yours (no difference shown)
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+    Conflict:
+      description: State does not allow this change (for example, already shipped or balance too low)
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+    TooManyRequests:
+      description: Rate limited
+      headers:
+        Retry-After:
+          schema:
+            type: integer
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+  securitySchemes:
+    cookieNonce:
+      type: apiKey
+      in: header
+      name: X-WP-Nonce
+      description: WordPress logged-in cookie plus the wp_rest nonce

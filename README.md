@@ -26,8 +26,9 @@ It is built on **WordPress + WooCommerce** with a custom plugin (`nawl-core`) an
 ## Architecture at a glance
 
 - **Stack:** WordPress, WooCommerce (HPOS), custom plugin `nawl-core` (namespace `Nawl\Core`, REST `nawl/v1`), block theme `nawl-theme`.
-- **Marketplace core:** vendor stores, parent/child order split per vendor (Action Scheduler), commissions and VAT, an append-only ledger in integer halalas, payouts with row locking.
-- **Platform services:** in-app buyer–vendor chat, one notification service (in-app, email, WhatsApp), and signed, idempotent payment webhooks.
+- **Marketplace core:** vendor stores, parent/child order split per vendor (Action Scheduler), commissions and VAT, an append-only ledger in integer minor units with a currency (ADR 0003), payouts with row locking.
+- **App:** installable Progressive Web App (ADR 0013), no native app at launch.
+- **Platform services:** in-app buyer–vendor chat, one notification service (in-app, email, WhatsApp), and idempotent payment webhooks verified per provider, with the payment always re-fetched from the gateway (ADR 0005).
 - **Launch decisions:** mada, Apple Pay and cards through one Saudi gateway; families ship themselves; vendor applications decided within 48 hours.
 - **Security:** roles and capabilities with ownership checks on every action, nonces, sanitised input and escaped output, prepared SQL, rate limiting.
 - **Quality:** PHPCS (WordPress standards), PHPStan, PHPUnit, Playwright end-to-end tests, GitHub Actions.
@@ -58,6 +59,7 @@ docs/
   sitemap.md           pages and routes for buyer, family dashboard and admin
   ui-screens.md        wireframes, screens, components and microcopy
   architecture/        threat model, performance budget, multi-country plan, ADRs
+  api/                 OpenAPI 3.1 spec for nawl/v1
   brand-strategy.md    audience, positioning, personality, voice, messaging
 design/
   screens/             rendered wireframes and UI screens

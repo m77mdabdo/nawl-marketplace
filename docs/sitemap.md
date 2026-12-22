@@ -27,6 +27,8 @@ Legend: **(new)** chat, notification and webhook screens added with the launch d
 | Sign in / register | `/login` | Phone verification by OTP; forgot password |
 | Information pages | `/about`, `/terms`, `/privacy`, `/returns`, `/shipping`, `/help`, `/contact` | About, terms, privacy, returns and exchanges, shipping policy, FAQ, contact |
 | Screen states | | 404, server error, maintenance; empty cart, no search results; cookie consent banner |
+| App (PWA) | `/manifest.webmanifest`, `/sw.js`, `/offline` | Install sheet, offline page (ADR 0013) |
+| Dispute case | `/account/orders/{id}/problem` | Report a problem, follow the case, accept or escalate |
 
 ## Family dashboard — `/vendor`
 

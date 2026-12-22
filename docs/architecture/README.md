@@ -5,7 +5,7 @@
 | [threat-model.md](threat-model.md) | What can be attacked, how badly, and what stops it: STRIDE per component, including chat and payment webhooks |
 | [performance-budget.md](performance-budget.md) | How fast pages, APIs and jobs must be, page weight, query limits, indexes, and how CI enforces them |
 | [multi-country.md](multi-country.md) | How Nawl grows past Saudi Arabia: what differs per country and the `Country` configuration |
-| [adr/](adr/README.md) | 12 architecture decision records; 2 still proposed (payouts through a licensed gateway, Saudi hosting provider) |
+| [adr/](adr/README.md) | 13 architecture decision records; 2 still proposed (payouts through a licensed gateway, Saudi hosting provider) |
 
 What Phase 5 changed in the earlier design:
 

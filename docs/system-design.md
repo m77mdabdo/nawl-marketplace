@@ -131,6 +131,8 @@ WooCommerce keeps owning products, orders and customers; six core custom tables 
 - Vendor balance = the last `balance_after` for that vendor; available balance = sum of rows with `available_at <= NOW()`.
 - `payout_details_enc` (bank name, IBAN) is encrypted with `sodium_crypto_secretbox()` using a key defined in `wp-config.php` (`NAWL_ENC_KEY`), never stored in plain text and never sent in REST responses except masked (last 4).
 
+* **Phase 5 change (ADR 0003):** every money column above (`gross`, `shipping`, `commission`, `vat_on_commission`, `vendor_net`, `amount`, `balance_after`, `fee`, `free_over`) becomes `BIGINT …_minor` plus `currency CHAR(3)`; `nawl_to_halalas()` becomes `Money::toMinor( amount, currency )`. Extra indexes are listed in docs/architecture/performance-budget.md.
+
 ## Core flows
 
 The money path is the heart of the system: one payment in, split per vendor, commission booked when a sub-order completes, cash out through payout requests.
@@ -280,6 +282,17 @@ Three platform services sit beside the money path: a buyer–vendor chat inside 
 | `PUT /nawl/v1/notification-prefs` | Signed-in user | Change channel preferences |
 | `POST /nawl/v1/webhooks/{provider}` | Payment gateway, WhatsApp | Signed inbound events |
 
+## Mobile app: Progressive Web App
+
+Decision (ADR 0013): at launch Nawl is installable as a Progressive Web App, not a native app. The same site serves the browser and the installed app, so there is one codebase, one review process and no app-store fees or approval delays.
+
+- **Manifest:** `manifest.webmanifest` with name نَوْل, short name Nawl, `dir: rtl`, `lang: ar`, theme colour `#9E4F36`, background `#F6F1E7`, icons 192, 512 and maskable from the logo pack, `display: standalone`, start URL `/?source=pwa`.
+- **Service worker** (`/sw.js`, scope `/`): caches the app shell, fonts and the offline page; network-first for HTML; never caches cart, checkout, account, dashboard, REST or webhook routes; versioned so a release replaces it cleanly.
+- **Install prompt:** a quiet banner after the second visit or the first order, never on first load; iOS gets a short “Add to Home Screen” hint because Safari has no prompt.
+- **Offline page:** brand page that says the connection dropped and keeps the cart.
+- **Push:** web push through the notification service as one more channel (task 26, P2); iOS supports it only for apps added to the Home Screen.
+- **Native app later:** if store presence becomes necessary, wrap the PWA (Trusted Web Activity on Android) before considering a native rewrite.
+
 ## Security, privacy and compliance
 
 Every request path is checked for capability, ownership, nonce and input/output safety; this is the checklist each task’s review must pass.
@@ -395,7 +408,7 @@ Nothing is called done until its tests run green in CI and the output is shown; 
 
 ## Task backlog
 
-24 tasks over 6 weeks; the money path (tasks 9 to 13) is the critical part, so tasks 1 to 11 and the notification service (task 20) are P0 and must finish by the end of week 4. Payment webhooks (task 22) are P0 in week 5.
+34 tasks over 7 weeks (tasks 25 to 34 came from the PWA decision and Phase 5); the money path (tasks 9 to 13) is the critical part, so tasks 1 to 11 and the notification service (task 20) are P0 and must finish by the end of week 4. Payment webhooks (task 22) are P0 in week 5.
 
 | # | Task | Priority | Status | Depends on | Week |
 | --- | --- | --- | --- | --- | --- |
@@ -416,13 +429,23 @@ Nothing is called done until its tests run green in CI and the output is shown; 
 | 15 | Payment gateway in sandbox mode | P1 | Not started | 9 | 5 |
 | 16 | Email templates (sent through task 20) | P1 | Not started | 20 | 5 |
 | 17 | SEO and JSON-LD | P1 | Not started | 6 | 6 |
-| 18 | E2E, security and performance pass | P0 | Not started | 1–24 | 6 |
+| 18 | E2E, security and performance pass | P0 | Not started | 1–25, 27–31, 34 | 6 |
 | 19 | Demo seeder and staging deploy | P1 | Not started | 18 | 6 |
 | 20 | Notification service: in-app, email, WhatsApp | P0 | Not started | 2, 3 | 4 |
 | 21 | Buyer–vendor chat | P1 | Not started | 9, 20 | 5 |
 | 22 | Payment webhooks and reconciliation | P0 | Not started | 15 | 5 |
 | 23 | Outbound webhooks | P2 | Not started | 22 | 6 |
 | 24 | Journey features: delivers-to-city filter, report a problem, follow and reorder, earnings calculator | P1 | Not started | 6, 9, 20 | 5 |
+| 25 | PWA: web app manifest, service worker, install prompt, offline page | P1 | Not started | 4 | 5 |
+| 26 | Web push notifications for the installed app | P2 | Not started | 20, 25 | 7 |
+| 27 | Money in integer minor units with currency (ADR 0003) | P0 | Not started | 2 | 1 |
+| 28 | Country configuration module (ADR 0011) | P1 | Not started | 2 | 2 |
+| 29 | Security hardening: staff 2FA, OTP limits, IBAN-change payout hold | P0 | Not started | 3, 13 | 5 |
+| 30 | Audit log for money, roles and moderation | P0 | Not started | 2 | 2 |
+| 31 | Lighthouse CI and performance budget checks | P1 | Not started | 1, 4 | 3 |
+| 32 | Returns and disputes flow | P1 | Not started | 12, 21 | 7 |
+| 33 | Privacy: data export and erase, retention jobs, cookie consent | P1 | Not started | 2 | 7 |
+| 34 | Vacation mode, preparation time and weekly stock | P1 | Not started | 7 | 4 |
 
 **Task specs**
 

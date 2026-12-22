@@ -1,6 +1,6 @@
 # UI screens
 
-Phase 4, steps 2 to 4: wireframes, final screens and components. Arabic first, RTL, mobile first (390 × 844). Built on the Nawl design system ([brand/tokens.json](../brand/tokens.json)): wool ground, one accent (fuwwa `#9E4F36`), IBM Plex Sans Arabic for the interface and Reem Kufi for display headings.
+Phase 4, steps 2 to 4: wireframes, final screens and components. 61 screens: 6 wireframes, 27 buyer mobile, 2 buyer desktop, 14 family dashboard, 11 admin, and the components board. Arabic first, RTL, mobile first (390 × 844). Built on the Nawl design system ([brand/tokens.json](../brand/tokens.json)): wool ground, one accent (fuwwa `#9E4F36`), IBM Plex Sans Arabic for the interface and Reem Kufi for display headings.
 
 Interactive canvas: https://claude.ai/artifact/DudLUHcaPfdPPBUBTAGFxw · Sitemap: [sitemap.md](sitemap.md)
 
@@ -36,6 +36,25 @@ Screens with product photos use labelled picture slots; real photos come from th
 | 13 | Account | Orders, favourites, addresses, notifications, privacy, delete account | [buyer-13-account](../design/screens/buyer-13-account.jpg) |
 | 14 | Empty cart | Points to families that ship to the buyer's city | [buyer-14-empty-cart](../design/screens/buyer-14-empty-cart.jpg) |
 | 15 | 404 | Same layout for server error and maintenance | [buyer-15-not-found](../design/screens/buyer-15-not-found.jpg) |
+| 16 | Family store | Cover, verified badge, story, follow and message, products by category | [buyer-16-family-store](../design/screens/buyer-16-family-store.jpg) |
+| 17 | Search results | Matching family first, then products, "delivers to Riyadh" on by default | [buyer-17-search-results](../design/screens/buyer-17-search-results.jpg) |
+| 18 | Filters sheet | Delivery, occasion, price range, preparation time | [buyer-18-filters](../design/screens/buyer-18-filters.jpg) |
+| 19 | Favourites | Products and families; flags items that no longer ship to the buyer's city | [buyer-19-favorites](../design/screens/buyer-19-favorites.jpg) |
+| 20 | Addresses | Default address; addresses hidden from families 30 days after the order | [buyer-20-addresses](../design/screens/buyer-20-addresses.jpg) |
+| 21 | Write a review | Stars, quick tags, text, photo; shown with first name and city | [buyer-21-write-review](../design/screens/buyer-21-write-review.jpg) |
+| 22 | Report a problem | Reason, details, photo (required for food); money held meanwhile | [buyer-22-report-a-problem](../design/screens/buyer-22-report-a-problem.jpg) |
+| 23 | Dispute case | Timeline: report, family reply, Nawl decision, refund; accept an offer or escalate | [buyer-23-dispute-case](../design/screens/buyer-23-dispute-case.jpg) |
+| 24 | Policy page | Template for returns, terms, privacy, shipping; final text with a legal advisor | [buyer-24-policy-page](../design/screens/buyer-24-policy-page.jpg) |
+| 25 | Cookie consent | Necessary only or accept all; analytics off by default | [buyer-25-cookie-consent](../design/screens/buyer-25-cookie-consent.jpg) |
+| 26 | Install the app (PWA) | Install sheet after the second visit; iPhone "Add to Home Screen" hint | [buyer-26-install-app-pwa](../design/screens/buyer-26-install-app-pwa.jpg) |
+| 27 | Offline | Cart kept, reloads when the connection returns | [buyer-27-offline](../design/screens/buyer-27-offline.jpg) |
+
+## Buyer on desktop
+
+| # | Screen | Image |
+|---|---|---|
+| 1 | Home: header with search and "Delivers to", hero, products for your city, trust points, footer | [desktop-01-home](../design/screens/desktop-01-home.jpg) |
+| 2 | Product: gallery, delivery box, add to cart, ask the family, family card | [desktop-02-product](../design/screens/desktop-02-product.jpg) |
 
 ## Family dashboard
 
@@ -49,6 +68,12 @@ Screens with product photos use labelled picture slots; real photos come from th
 | 6 | Order detail | Buyer notes from chat, earnings after commission, one "Shipped" button | [vendor-06-order-detail](../design/screens/vendor-06-order-detail.jpg) |
 | 7 | Wallet | Available, held until delivery, on the way; statement | [vendor-07-wallet](../design/screens/vendor-07-wallet.jpg) |
 | 8 | Settings | Vacation mode, shipping fees per city, notifications, bank account | [vendor-08-settings-vacation](../design/screens/vendor-08-settings-vacation.jpg) |
+| 9 | Orders list | To prepare, shipped, completed, problems; grouped by ship day | [vendor-09-orders](../design/screens/vendor-09-orders.jpg) |
+| 10 | Products list | Published, in review, needs changes (with the team's note), drafts, weekly stock | [vendor-10-products](../design/screens/vendor-10-products.jpg) |
+| 11 | Reviews | Rating summary and reply to each review | [vendor-11-reviews](../design/screens/vendor-11-reviews.jpg) |
+| 12 | Reports | Sales, net earnings, orders per week, best sellers | [vendor-12-reports](../design/screens/vendor-12-reports.jpg) |
+| 13 | Messages | Inbox from the family side, with a reminder not to share numbers | [vendor-13-messages](../design/screens/vendor-13-messages.jpg) |
+| 14 | Answer a dispute | Buyer's report and photo, held amount, four answers, evidence | [vendor-14-answer-a-dispute](../design/screens/vendor-14-answer-a-dispute.jpg) |
 
 ## Nawl admin (desktop)
 
@@ -57,6 +82,14 @@ Screens with product photos use labelled picture slots; real photos come from th
 | 1 | Family applications with 48-hour timer, approve or reject with a reason | [admin-01-family-applications](../design/screens/admin-01-family-applications.jpg) |
 | 2 | Chat reports: opening a conversation is logged | [admin-02-chat-reports](../design/screens/admin-02-chat-reports.jpg) |
 | 3 | Payment webhook log: duplicates ignored, bad signatures rejected, reconciliation | [admin-03-payment-webhook-log](../design/screens/admin-03-payment-webhook-log.jpg) |
+| 4 | Dashboard: sales, orders, checkout completion, active families, review deadlines met, what needs attention | [admin-04-dashboard](../design/screens/admin-04-dashboard.jpg) |
+| 5 | Product review: flags such as medical claims, publish, return with a note, reject | [admin-05-product-review](../design/screens/admin-05-product-review.jpg) |
+| 6 | Disputes: both sides' evidence, logged chat access, decision with a reason | [admin-06-disputes](../design/screens/admin-06-disputes.jpg) |
+| 7 | Payouts: matched balance, 72-hour hold after a bank account change | [admin-07-payouts](../design/screens/admin-07-payouts.jpg) |
+| 8 | Commission and VAT: default rate, hold days, VAT from the country configuration | [admin-08-commission-and-vat](../design/screens/admin-08-commission-and-vat.jpg) |
+| 9 | Notification templates: per event and channel, WhatsApp approval status, preview | [admin-09-notification-templates](../design/screens/admin-09-notification-templates.jpg) |
+| 10 | Users and roles: 2FA required, least privilege | [admin-10-users-and-roles](../design/screens/admin-10-users-and-roles.jpg) |
+| 11 | Audit log: money, permissions and data access, append-only | [admin-11-audit-log](../design/screens/admin-11-audit-log.jpg) |
 
 Figures in the admin screens are design examples, not real data.
 

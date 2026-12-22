@@ -47,6 +47,22 @@ Interactive board: [Nawl user journeys](https://claude.ai/artifact/BXFEhCbdYEbQS
 | 5 | Approve payouts | Transfer and record the reference | Payouts | The same money withdrawn twice → ledger entry the moment it is requested |
 | 6 | Review the numbers | Sales, commission, tax | Reports | |
 
+## Returns and disputes journey
+
+When an order arrives with a problem. Food cannot be sent back, so food refunds are decided from photos. Handmade items go back to the family, and the side at fault pays the return shipping. The money for that order stays held until the case is closed.
+
+| | 1. Report | 2. Family reply | 3. Nawl steps in | 4. Decision | 5. Money back | 6. Close |
+|---|---|---|---|---|---|---|
+| Buyer | Taps "Report a problem" on the order, picks a reason, adds a photo | Sees the family's reply in chat, accepts or declines | Asks Nawl to step in if there is no agreement | Gets the decision and the reason | Refund goes to the original payment method | Rates how the problem was handled |
+| Family | Gets an instant notification with the report and photo | Chooses full refund, partial refund, replacement, or decline with a reason | Uploads evidence (preparation photos, tracking number) | Gets the decision and the reason | Amount is deducted from her held balance | Can reply to the review |
+| Nawl team | Report is attached to the child order | Watches the timer | A moderator reviews photos and opens the chat (every access is logged) | Written decision to both sides | Refunds through the gateway, reversing entry in the ledger | Repeated reports on a family open a review of that family |
+| Money | The family's balance for this order is frozen | Still frozen | Still frozen | Amount decided | Commission is refunded in proportion | The rest is released to the family |
+| Time limit | Within 48 hours of delivery | 48 hours to reply | Decision within 3 working days | Immediate after the decision | Depends on the bank; the buyer is told so | Immediate |
+| Pain point | "I don't know who to talk to" | The family fears losing money | Each side thinks it is right | A decision without a reason upsets people | "Where is my money?" | The buyer may not come back |
+| What we build | Button on tracking and a form with a photo | Three clear options and a suggested amount | A dispute screen for the moderator with the evidence | Ready-made reasons and clear copy | "Refund on its way" status with an expected date | A rating question after closing |
+
+Built in task 32 (Returns and disputes flow), on top of task 12 (Refunds and cancellations) and task 21 (chat).
+
 ## Launch decisions (working assumptions)
 
 | Decision | Assumption |

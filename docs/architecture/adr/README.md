@@ -16,3 +16,4 @@ Each record: context, decision, consequences, alternatives. Status is Accepted, 
 | 0010 | [Host production in Saudi Arabia](0010-host-production-in-saudi-arabia.md) | Proposed |
 | 0011 | [One install per country from one codebase](0011-one-install-per-country-from-one.md) | Accepted |
 | 0012 | [Arabic first, right to left, with country settings for numbers](0012-arabic-first-right-to-left-with.md) | Accepted |
+| 0013 | [Progressive Web App instead of a native app at launch](0013-progressive-web-app-instead-of-a-native-app.md) | Accepted |
