@@ -64,6 +64,7 @@ docs/
   review.md            design review of phases 1 to 5: findings and fixes
   simulated-test.md    walkthrough of the prototype as 10 fictional home businesses
   simulated-test-100.md  rule-based run with 100 fictional businesses (script: scripts/sim100.py)
+  dashboard-audit.md   task-based audit of the family and admin dashboards
   simulated-test-1000.md rule-based run with 1,000 businesses and integration failures (script: scripts/sim1000.py)
   architecture/        threat model, performance budget, multi-country plan, integrations, ADRs
   api/                 OpenAPI 3.1 spec for nawl/v1

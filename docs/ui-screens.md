@@ -106,6 +106,9 @@ Screens use real photography from Unsplash (free licence), colour-graded to the 
 | 21 | Send a custom offer | Title, details, price, delivery date, validity; net after 15% commission and its VAT | [vendor-21-send-offer](../design/screens/vendor-21-send-offer.jpg) |
 | 22 | Discount codes | Percent or fixed, minimum order, use limit, expiry; paid from the family's share | [vendor-22-discount-codes](../design/screens/vendor-22-discount-codes.jpg) |
 | 23 | Products from a file | Excel template, row-by-row errors, send valid rows for review | [vendor-23-products-from-file](../design/screens/vendor-23-products-from-file.jpg) |
+| 24 | Print order | Packing slip, food label (ingredients, allergens, dates, licence number), gift card | [vendor-24-print-order](../design/screens/vendor-24-print-order.jpg) |
+| 25 | Invoices and documents | Commission tax invoices, statement export, documents with expiry | [vendor-25-invoices-and-documents](../design/screens/vendor-25-invoices-and-documents.jpg) |
+| 26 | Store profile | Cover, photo, name, tagline, story, kitchen photos | [vendor-26-store-profile](../design/screens/vendor-26-store-profile.jpg) |
 
 ## Nawl admin (desktop)
 
@@ -127,6 +130,10 @@ Screens use real photography from Unsplash (free licence), colour-graded to the 
 | 14 | Categories and launch cities: show or hide, waves, average shipping | [admin-14-categories-and-cities](../design/screens/admin-14-categories-and-cities.jpg) |
 | 15 | Home banners: schedule, mobile and desktop images, alt text, internal links only | [admin-15-home-banners](../design/screens/admin-15-home-banners.jpg) |
 | 16 | Payment gateway: test mode, provider, keys never shown, webhook secret rotation, methods | [admin-16-payment-gateway](../design/screens/admin-16-payment-gateway.jpg) |
+| 17 | Finance: reconciliation with the gateway, Tabby and Tamara; VAT on commission; export | [admin-17-finance](../design/screens/admin-17-finance.jpg) |
+| 18 | Buyers and PDPL data requests | [admin-18-buyers](../design/screens/admin-18-buyers.jpg) |
+| 19 | Nawl campaigns and coupons | [admin-19-campaigns](../design/screens/admin-19-campaigns.jpg) |
+| 20 | Support inbox with saved replies | [admin-20-support](../design/screens/admin-20-support.jpg) |
 
 Figures in the admin screens are design examples, not real data.
 
