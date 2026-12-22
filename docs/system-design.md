@@ -424,7 +424,7 @@ Nothing is called done until its tests run green in CI and the output is shown; 
 
 ## Task backlog
 
-41 tasks over 7 weeks (tasks 25 to 34 came from the PWA decision and Phase 5; 35 to 41 from the design review and the simulated walkthroughs, ADRs 0014 to 0016); the money path (tasks 9 to 13) is the critical part, so tasks 1 to 11 and the notification service (task 20) are P0 and must finish by the end of week 4. Payment webhooks (task 22) are P0 in week 5.
+46 tasks (25 to 34 from the PWA decision and Phase 5; 35 to 46 from the design review, the simulated walkthroughs and ADRs 0014 to 0020). The Week column is the order of work, not a calendar: the estimate is about 1,640 hours, and the launch version about 1,100 hours, roughly 18 weeks with two developers (docs/estimate.md); the money path (tasks 9 to 13) is the critical part, so tasks 1 to 11 and the notification service (task 20) are P0 and must finish by the end of week 4. Payment webhooks (task 22) are P0 in week 5.
 
 | # | Task | Priority | Status | Depends on | Week |
 | --- | --- | --- | --- | --- | --- |
@@ -464,11 +464,16 @@ Nothing is called done until its tests run green in CI and the output is shown; 
 | 34 | Vacation mode, preparation time and weekly stock | P1 | Not started | 7 | 4 |
 | 35 | Custom orders: requests and offers in the chat (ADR 0014) | P1 | Not started | 9, 15, 21 | 5 |
 | 36 | Launch rules (ADR 0015): parcel types and same-city chilled food, company invoices and vendor VAT number, relative payout accounts, helper accounts | P1 | Not started | 3, 5, 7, 8, 13 | 6 |
-| 37 | Instalments: one BNPL provider, server-side confirmation, refunds (ADR 0016) | P1 | Not started | 15, 22 | 6 |
+| 37 | Instalments: Tabby and Tamara, server-side confirmation, refunds (ADR 0019) | P1 | Not started | 15, 22 | 6 |
 | 38 | National Address API: short address lookup with manual fallback | P1 | Not started | 8 | 6 |
 | 39 | ZATCA e-invoicing for commission invoices, retry queue | P1 | Not started | 10, 13 | 6 |
 | 40 | Stock alerts, pre-orders, quantity tiers, repeat reminders (ADR 0016) | P1 | Not started | 7, 20 | 6 |
 | 41 | Family coupons, Excel product import, pickup point, size-based shipping, voice notes, dispute video (ADR 0016) | P2 | Not started | 7, 8, 10, 21 | 7 |
+| 42 | Food documents, expiry job and product labels (ADR 0018) | P1 | Not started | 5, 7 | 3 |
+| 43 | Admin finance reconciliation, buyers and PDPL requests, campaigns, support inbox | P1 | Not started | 10, 22, 33 | 7 |
+| 44 | Ads: consent manager, tags, server-side events, UTM builder (docs/ads.md) | P2 | Not started | 22, 33 | 7 |
+| 45 | Family print screen, invoices and documents page, store profile | P1 | Not started | 11, 39 | 6 |
+| 46 | Trusted-family publishing and Hijri date helper (ADR 0020) | P1 | Not started | 7, 28 | 6 |
 
 **Task specs**
 

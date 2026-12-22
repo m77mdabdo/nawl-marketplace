@@ -65,6 +65,7 @@ docs/
   simulated-test.md    walkthrough of the prototype as 10 fictional home businesses
   simulated-test-100.md  rule-based run with 100 fictional businesses (script: scripts/sim100.py)
   ads.md               ads readiness: events, server-side conversions, consent, UTM, creative rules
+  estimate.md          hours, phases and cost of the build at Saudi market rates
   seo.md               SEO rules, templates, structured data, build checklist
   dashboard-audit.md   task-based audit of the family and admin dashboards
   simulated-test-10000.md rule-based run with 10,000 businesses (script: scripts/sim10000.py)
