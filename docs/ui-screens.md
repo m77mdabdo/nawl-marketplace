@@ -78,6 +78,7 @@ Screens use real photography from Unsplash (free licence), colour-graded to the 
 | 4 | Cart: grouped by family with shipping each, sticky summary, payment marks, guarantee | [desktop-04-cart](../design/screens/desktop-04-cart.jpg) |
 | 5 | Checkout: numbered sections (delivery, gift, payment), sticky order summary with Apple Pay | [desktop-05-checkout](../design/screens/desktop-05-checkout.jpg) |
 | 6 | My orders: account sidebar, orders table with actions, report window note | [desktop-06-my-orders](../design/screens/desktop-06-my-orders.jpg) |
+| 7 | City page for search and ads: «معمول بيتي في الرياض», trust points, products, local text, questions | [desktop-07-city-page](../design/screens/desktop-07-city-page.jpg) |
 
 ## Family dashboard
 
@@ -134,6 +135,7 @@ Screens use real photography from Unsplash (free licence), colour-graded to the 
 | 18 | Buyers and PDPL data requests | [admin-18-buyers](../design/screens/admin-18-buyers.jpg) |
 | 19 | Nawl campaigns and coupons | [admin-19-campaigns](../design/screens/admin-19-campaigns.jpg) |
 | 20 | Support inbox with saved replies | [admin-20-support](../design/screens/admin-20-support.jpg) |
+| 21 | SEO: indexed pages, issues to fix, title templates, what is never indexed | [admin-21-seo](../design/screens/admin-21-seo.jpg) |
 
 Figures in the admin screens are design examples, not real data.
 
