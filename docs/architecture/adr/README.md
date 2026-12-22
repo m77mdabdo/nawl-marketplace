@@ -21,3 +21,4 @@ Each record: context, decision, consequences, alternatives. Status is Accepted, 
 | 0015 | [Launch rules for special products, invoices and accounts](0015-launch-rules-for-special-products-and-accounts.md) | Accepted |
 | 0016 | [Second round of launch scope decisions](0016-second-round-of-launch-scope-decisions.md) | Accepted |
 | 0017 | [Commission is 15% of the product price](0017-commission-fifteen-percent.md) | Accepted |
+| 0018 | [Food documents per country](0018-food-documents-per-country.md) | Accepted |

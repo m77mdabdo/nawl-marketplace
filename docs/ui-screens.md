@@ -165,4 +165,4 @@ Plain Modern Standard Arabic, short, says what happened and what to do next. Fam
 
 ## Open decisions that affect the screens
 
-See [sitemap.md](sitemap.md#open-questions-need-a-decision): only the food-safety document for families selling food is still open (the other four were decided in ADR 0016). The commission is 15% (ADR 0017).
+See [sitemap.md](sitemap.md#open-questions-need-a-decision): all five are decided (ADR 0016 and ADR 0018). The commission is 15% (ADR 0017).

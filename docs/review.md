@@ -67,7 +67,7 @@ A senior review of everything designed before code: brand, journeys, sitemap, sc
 These cannot be settled by design. They block launch, not the start of code.
 
 1. ~~**Commission rate.**~~ Decided: 15% of products plus VAT on the commission (ADR 0017).
-2. **The five sitemap questions:** English at launch, guest checkout, launch cities, coupons, food-safety documents for families selling food.
+2. ~~**The five sitemap questions:**~~ All decided (ADR 0016, ADR 0018). English at launch, guest checkout, launch cities, coupons, food-safety documents for families selling food.
 3. **ADR 0004** (payouts through the gateway) and **ADR 0010** (hosting in Saudi Arabia) are still proposed.
 4. **Testing with people:** a simulated walkthrough with 10 fictional businesses is in [simulated-test.md](simulated-test.md); it does not replace real tests. Run the clickable prototype with 3–4 families and 3–4 buyers before task 7; the custom-offer flow and the one-page checkout are the first to test.
 5. **Real photos:** the Unsplash photos are samples; launch needs the families' own product photos.

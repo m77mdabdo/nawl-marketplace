@@ -47,6 +47,10 @@ return [
     'hosting_region'  => 'sa',
     'legal_pages'     => [ 'terms', 'privacy', 'returns', 'shipping' ],
     'whatsapp_templates' => 'ar_SA',
+    'food_documents'  => [
+        [ 'type' => 'home_registration', 'issuer' => 'HRSD / Balady', 'has_expiry' => true,  'per_person' => false ],
+        [ 'type' => 'health_certificate', 'issuer' => 'Balady',        'has_expiry' => true,  'per_person' => true  ],
+    ],
 ];
 ```
 
@@ -55,7 +59,7 @@ return [
 | Money helper | currency, minor digits, formatting, digit style |
 | Commission and VAT calculator | VAT rate, vendor registration threshold |
 | Checkout | payment provider and methods |
-| Registration | phone prefixes, required documents |
+| Registration | phone prefixes, required documents, food documents ([compliance/food-safety-by-country.md](../compliance/food-safety-by-country.md)) |
 | Shipping | city list for per-city fees |
 | Invoices | e-invoicing adapter or none |
 | Notifications | WhatsApp template language and names |

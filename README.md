@@ -18,7 +18,7 @@ It is built on **WordPress + WooCommerce** with a custom plugin (`nawl-core`) an
 | 1 | Brand strategy | ✅ Done | [docs/brand-strategy.md](docs/brand-strategy.md) |
 | 2 | Visual identity and logo | ✅ Done | [brand/](brand/) |
 | 3 | User journeys | ✅ Done (launch decisions set) | [docs/user-journeys.md](docs/user-journeys.md) |
-| 4 | Sitemap, wireframes, UI screens | ✅ Done (1 open decision) | [docs/sitemap.md](docs/sitemap.md), [docs/ui-screens.md](docs/ui-screens.md), [docs/review.md](docs/review.md) |
+| 4 | Sitemap, wireframes, UI screens | ✅ Done | [docs/sitemap.md](docs/sitemap.md), [docs/ui-screens.md](docs/ui-screens.md), [docs/review.md](docs/review.md) |
 | 5 | Threat model, performance budget, ADRs, multi-country architecture | ✅ Done (2 ADRs proposed) | [docs/architecture/](docs/architecture/) |
 | 6 | Final review checklist | 🔄 Next | docs/checklist.md |
 | 7 | Build: plugin + theme, tests, CI | ⏳ | src/ |

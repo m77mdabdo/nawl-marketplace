@@ -83,6 +83,6 @@ Decided on 2026-12-22 in [ADR 0016](architecture/adr/0016-second-round-of-launch
 3. ~~Launch cities?~~ Riyadh, Jeddah, Dammam and Khobar, Buraidah; other cities join a waiting list.
 4. ~~Coupons?~~ Families create their own codes; Nawl-wide campaigns are paid by Nawl.
 
-Still open:
+5. ~~Food documents?~~ Decided in [ADR 0018](architecture/adr/0018-food-documents-per-country.md): registration with a food activity plus a health certificate for everyone who prepares food; per-country list in [compliance/food-safety-by-country.md](compliance/food-safety-by-country.md).
 
-5. Must a family selling food upload a health certificate or municipal licence? To be confirmed with the official authority before it becomes a registration requirement.
+No open questions remain.
