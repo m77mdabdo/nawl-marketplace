@@ -85,6 +85,8 @@ Built in task 35, on top of task 9 (order split), task 15 (gateway) and task 21 
 
 ## Launch decisions (working assumptions)
 
+Decided on 2026-12-22 (ADR 0015): chilled food inside the family's city only; liquids allowed with sealed packing; company invoices from VAT-registered families, receipts from the rest, shown before payment; helper accounts without wallet access (P2); payout account in a first-degree relative's name with proof and a manual check.
+
 | Decision | Assumption |
 |---|---|
 | Payment at launch | mada, Apple Pay and Visa/Mastercard through one Saudi gateway (Moyasar or Tap) |

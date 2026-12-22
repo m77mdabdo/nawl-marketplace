@@ -25,7 +25,7 @@ Screens use real photography from Unsplash (free licence), colour-graded to the 
 | 2 | Category | "Delivers to your city" filter on by default; preparation time on each card | [buyer-02-category](../design/screens/buyer-02-category.jpg) |
 | 3 | Product | Verified-family badge, delivery estimate and this family's shipping fee, "Ask the family before buying" | [buyer-03-product](../design/screens/buyer-03-product.jpg) |
 | 4 | Cart | Items grouped by family, shipping per family, note that orders arrive as separate shipments | [buyer-04-cart](../design/screens/buyer-04-cart.jpg) |
-| 5 | Checkout | One page: address, delivery date per family, gift card message and "hide prices", Apple Pay pre-selected, Nawl Guarantee line, one black Apple Pay button | [buyer-05-checkout](../design/screens/buyer-05-checkout.jpg) |
+| 5 | Checkout | One page: address, delivery date per family, gift card message and "hide prices", Apple Pay pre-selected, Nawl Guarantee line, one black Apple Pay button; "Invoice for a company" with per-family tax invoice or receipt (ADR 0015) | [buyer-05-checkout](../design/screens/buyer-05-checkout.jpg) |
 | 6 | Payment failed | Says nothing was charged and the cart is kept | [buyer-06-payment-failed](../design/screens/buyer-06-payment-failed.jpg) |
 | 7 | Order tracking | Per-family timeline; "I received it" (auto after 5 days from shipping), "Report a problem", cancel before shipping | [buyer-07-order-tracking](../design/screens/buyer-07-order-tracking.jpg) |
 | 8 | Messages | Conversations with families, unread counts, reminder to keep payment in Nawl | [buyer-08-messages](../design/screens/buyer-08-messages.jpg) |
@@ -83,10 +83,10 @@ Screens use real photography from Unsplash (free licence), colour-graded to the 
 | 2 | Registration | 4 steps, document upload with "What is this?", finish later | [vendor-02-registration](../design/screens/vendor-02-registration.jpg) |
 | 3 | Review status | Decision deadline shown as a time, what to do meanwhile, rejection reason and resubmit | [vendor-03-review-status](../design/screens/vendor-03-review-status.jpg) |
 | 4 | Home | Getting-started checklist, today's KPIs, today's orders | [vendor-04-home-checklist](../design/screens/vendor-04-home-checklist.jpg) |
-| 5 | Add product | Photos, description template, price, preparation time, weekly quantity, shipping per city; options with their own price and stock; food information (ingredients, allergens, shelf life, storage); parcel type; accept custom orders | [vendor-05-add-product](../design/screens/vendor-05-add-product.jpg) |
+| 5 | Add product | Photos, description template, price, preparation time, weekly quantity, shipping per city; options with their own price and stock; food information (ingredients, allergens, shelf life, storage); parcel type (standard, fragile, liquids, chilled in own city only); accept custom orders | [vendor-05-add-product](../design/screens/vendor-05-add-product.jpg) |
 | 6 | Order detail | Buyer notes from chat, earnings after commission, one "Shipped" button | [vendor-06-order-detail](../design/screens/vendor-06-order-detail.jpg) |
 | 7 | Wallet | Available, held until delivery, on the way; statement | [vendor-07-wallet](../design/screens/vendor-07-wallet.jpg) |
-| 8 | Settings | Vacation mode, shipping fees per city, notifications, bank account | [vendor-08-settings-vacation](../design/screens/vendor-08-settings-vacation.jpg) |
+| 8 | Settings | Vacation mode, shipping fees per city, notifications, bank account; helpers without wallet access; optional VAT number (ADR 0015) | [vendor-08-settings-vacation](../design/screens/vendor-08-settings-vacation.jpg) |
 | 9 | Orders list | To prepare, shipped, completed, problems; grouped by ship day | [vendor-09-orders](../design/screens/vendor-09-orders.jpg) |
 | 10 | Products list | Published, in review, needs changes (with the team's note), drafts, weekly stock | [vendor-10-products](../design/screens/vendor-10-products.jpg) |
 | 11 | Reviews | Rating summary and reply to each review | [vendor-11-reviews](../design/screens/vendor-11-reviews.jpg) |
@@ -94,7 +94,7 @@ Screens use real photography from Unsplash (free licence), colour-graded to the 
 | 13 | Messages | Inbox from the family side, with a reminder not to share numbers | [vendor-13-messages](../design/screens/vendor-13-messages.jpg) |
 | 14 | Answer a dispute | Buyer's report and photo, held amount, four answers, evidence | [vendor-14-answer-a-dispute](../design/screens/vendor-14-answer-a-dispute.jpg) |
 | 15 | Registration step 1 | Name, phone with OTP, password, terms | [vendor-15-registration-step-1](../design/screens/vendor-15-registration-step-1.jpg) |
-| 16 | Registration step 3 | IBAN with name match and error example, encryption note, finish later | [vendor-16-registration-step-3-bank](../design/screens/vendor-16-registration-step-3-bank.jpg) |
+| 16 | Registration step 3 | IBAN with name match and error example, encryption note, finish later; first-degree relative account with proof | [vendor-16-registration-step-3-bank](../design/screens/vendor-16-registration-step-3-bank.jpg) |
 | 17 | Registration step 4 | Review every step and submit; decision within 48 hours | [vendor-17-registration-step-4-submit](../design/screens/vendor-17-registration-step-4-submit.jpg) |
 | 18 | Change bank account | New IBAN, OTP, payouts held 72 hours, alert to the old contact | [vendor-18-change-bank-account](../design/screens/vendor-18-change-bank-account.jpg) |
 | 19 | Cancellation and return requests | Reply deadlines, approve or decline with reason, open the dispute | [vendor-19-cancellations-and-returns](../design/screens/vendor-19-cancellations-and-returns.jpg) |

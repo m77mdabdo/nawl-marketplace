@@ -52,6 +52,9 @@ Food families (1, 2, 9) also showed that the product form had no ingredients, al
 
 ## Decisions this adds
 
+All five were decided on 2026-12-22 in [ADR 0015](architecture/adr/0015-launch-rules-for-special-products-and-accounts.md) and drawn in the screens.
+
+
 1. Frozen and chilled food at launch: allow, or keep hidden until a cold-shipping partner exists.
 2. Oils, perfumes and other liquids: which couriers accept them and what labelling is required.
 3. Company buyers who need a tax invoice: Nawl issues it, the family issues it, or company orders are not supported at launch.

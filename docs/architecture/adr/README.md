@@ -18,3 +18,4 @@ Each record: context, decision, consequences, alternatives. Status is Accepted, 
 | 0012 | [Arabic first, right to left, with country settings for numbers](0012-arabic-first-right-to-left-with.md) | Accepted |
 | 0013 | [Progressive Web App instead of a native app at launch](0013-progressive-web-app-instead-of-a-native-app.md) | Accepted |
 | 0014 | [Custom orders as priced offers in the chat](0014-custom-orders-as-priced-offers-in-the-chat.md) | Accepted |
+| 0015 | [Launch rules for special products, invoices and accounts](0015-launch-rules-for-special-products-and-accounts.md) | Accepted |

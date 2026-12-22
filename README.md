@@ -62,6 +62,7 @@ docs/
   ui-screens.md        wireframes, screens, states, components and microcopy
   review.md            design review of phases 1 to 5: findings and fixes
   simulated-test.md    walkthrough of the prototype as 10 fictional home businesses
+  simulated-test-100.md  rule-based run with 100 fictional businesses (script: scripts/sim100.py)
   architecture/        threat model, performance budget, multi-country plan, ADRs
   api/                 OpenAPI 3.1 spec for nawl/v1
   brand-strategy.md    audience, positioning, personality, voice, messaging
@@ -69,6 +70,7 @@ design/
   screens/             rendered wireframes and UI screens
 scripts/
   contrast.py          WCAG contrast check for the colour pairs used in the screens
+  sim100.py            generates and checks the 100 fictional businesses
 brand/
   brand-book.md        visual identity rules
   tokens.json          colour, type, spacing tokens (light and dark)

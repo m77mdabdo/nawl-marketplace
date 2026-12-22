@@ -78,4 +78,4 @@ These cannot be settled by design. They block launch, not the start of code.
 - Every page in [sitemap.md](sitemap.md) has a screen in [ui-screens.md](ui-screens.md), with states.
 - Every API the screens need is in [api/openapi.yaml](api/openapi.yaml) (39 paths, valid OpenAPI 3.1).
 - Every money rule shown to users matches [system-design.md](system-design.md) flows 4–7.
-- Backlog: 35 tasks over 7 weeks.
+- Backlog: 36 tasks over 7 weeks.

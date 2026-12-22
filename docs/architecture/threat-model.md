@@ -76,6 +76,8 @@ Every arrow that crosses a boundary is validated on the receiving side. Nothing 
 | V3 | Spoofing | Fake family with stolen ID | M | Human review within 48 h, name on ID = name on IBAN, one store per ID number (hashed), report button on store | Unit test: duplicate ID hash blocked |
 | V4 | Repudiation | Reviewer approves without trace | M | Every decision in the audit log with user, time, reason | Test: decision writes audit row |
 | V5 | Info disclosure | Documents kept forever | M | Delete documents 90 days after approval or rejection, keep only the decision and a hash (retention setting) | Scheduled job test |
+| V6 | Spoofing / fraud | Payout account in a "relative's" name used to launder money or take over a store | H | First-degree relatives only, family-record proof, manual check before the first payout, 72-hour hold on any change, alert to the owner's phone (ADR 0015) | Integration test: relative account without approved proof → payouts blocked |
+| V7 | Elevation | A helper account withdraws money or changes the bank account | H | Helper role has no wallet, payout or bank capabilities; owner-only capability checks on those routes; every helper action logged with the helper's id | Capability tests per route |
 
 ### 3. Products and content
 

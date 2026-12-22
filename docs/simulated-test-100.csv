@@ -1,0 +1,101 @@
+id,name,category,city,launch_city,needs,result,details
+1,خيرات هند,عبايات,الرياض,True,english;notify_me;custom,gap,english: limit | notify_me: gap | custom: pass
+2,دار ريم,أكل وحلويات,مكة المكرمة,False,city;gift;notify_me;variants,blocked,city: blocked | gift: pass | notify_me: gap | variants: pass
+3,روائح ريم,تطريز,الرياض,True,personalise,limit,personalise: limit
+4,دار عبير,عطور وبخور,الدمام والخبر,True,liquid,pass,liquid: pass
+5,أم سعد,عطور وبخور,الرياض,True,gcc_buyers;cod,gap,gcc_buyers: limit | cod: gap
+6,لمسات الهنوف,عبايات,حائل,False,city;gcc_buyers;bnpl,blocked,city: blocked | gcc_buyers: limit | bnpl: gap
+7,أم سلمى,أكل وحلويات,الرياض,True,capacity;tiered,gap,capacity: pass | tiered: gap
+8,روائح وعد,خدمات منزلية (حناء، تفصيل، ضيافة),جازان,False,city;services,blocked,city: blocked | services: gap
+9,خيرات فهد,أكل وحلويات,الرياض,True,custom;b2b_invoice;voice,gap,custom: pass | b2b_invoice: limit | voice: gap
+10,حرفة الهنوف,أكل وحلويات,جدة,True,gift,pass,gift: pass
+11,سفرة هند,تطريز,مكة المكرمة,False,city;voice;reviews,blocked,city: blocked | voice: gap | reviews: pass
+12,مطبخ منيرة,أكل وحلويات,الرياض,True,pickup;subscription;reviews,gap,pickup: gap | subscription: gap | reviews: pass
+13,حرفة وعد,ولائم مجمّدة,الرياض,True,pickup;subscription,gap,pickup: gap | subscription: gap
+14,بيت أسماء,أكل وحلويات,تبوك,False,city;cod;subscription;pickup,blocked,city: blocked | cod: gap | subscription: gap | pickup: gap
+15,بيت نورة,ولائم مجمّدة,الرياض,True,chilled;capacity,limit,chilled: limit | capacity: pass
+16,روائح الجوهرة,تمور وقهوة,الرياض,True,preorder;variants,gap,preorder: gap | variants: pass
+17,لمسات الجوهرة,أكل وحلويات,جدة,True,notify_me;voice,gap,notify_me: gap | voice: gap
+18,ركن نورة,عطور وبخور,الرياض,True,b2b_invoice;variants;vacation,limit,b2b_invoice: limit | variants: pass | vacation: pass
+19,مطبخ سلمى,فخار وحرف يدوية,أبها,False,city;heavy,blocked,city: blocked | heavy: gap
+20,روائح نورة,أكل وحلويات,الرياض,True,voice,gap,voice: gap
+21,ركن سعد,عبايات,حائل,False,city;custom;long_prep,blocked,city: blocked | custom: pass | long_prep: pass
+22,أم الهنوف,ملابس أطفال,بريدة,True,bnpl;variants,gap,bnpl: gap | variants: pass
+23,ركن غادة,تمور وقهوة,جدة,True,gcc_buyers;variants,limit,gcc_buyers: limit | variants: pass
+24,سفرة وعد,تمور وقهوة,الدمام والخبر,True,multi_city;gift;preorder,gap,multi_city: gap | gift: pass | preorder: gap
+25,مطبخ لطيفة,أكل وحلويات,المدينة المنورة,False,city;pickup;cod;subscription,blocked,city: blocked | pickup: gap | cod: gap | subscription: gap
+26,سفرة أسماء,تمور وقهوة,الرياض,True,multi_city;gcc_buyers;variants;voice,gap,multi_city: gap | gcc_buyers: limit | variants: pass | voice: gap
+27,خيرات عبير,تطريز,المدينة المنورة,False,city;helper;gift,blocked,city: blocked | helper: limit | gift: pass
+28,روائح عبير,عطور وبخور,الدمام والخبر,True,gift;b2b_invoice,limit,gift: pass | b2b_invoice: limit
+29,أم مها,عبايات,جدة,True,long_prep;variants;english,limit,long_prep: pass | variants: pass | english: limit
+30,سفرة مها,أكل وحلويات,المدينة المنورة,False,city;voice,blocked,city: blocked | voice: gap
+31,خيرات حصة,أكل وحلويات,جازان,False,city;tiered;gift,blocked,city: blocked | tiered: gap | gift: pass
+32,لمسات نورة,ملابس أطفال,جدة,True,bnpl;personalise,gap,bnpl: gap | personalise: limit
+33,روائح سعد,تطريز,المدينة المنورة,False,city;variants;english,blocked,city: blocked | variants: pass | english: limit
+34,ركن غادة,عبايات,الرياض,True,notify_me;gcc_buyers,gap,notify_me: gap | gcc_buyers: limit
+35,بيت غادة,عطور وبخور,الدمام والخبر,True,liquid;gift;reviews,pass,liquid: pass | gift: pass | reviews: pass
+36,مطبخ عبير,فخار وحرف يدوية,جدة,True,english;fragile;reviews,limit,english: limit | fragile: pass | reviews: pass
+37,ركن نورة,أكل وحلويات,المدينة المنورة,False,city;tiered;gift,blocked,city: blocked | tiered: gap | gift: pass
+38,لمسات غادة,عبايات,مكة المكرمة,False,city;long_prep;custom;gcc_buyers,blocked,city: blocked | long_prep: pass | custom: pass | gcc_buyers: limit
+39,لمسات مها,أكل وحلويات,الرياض,True,notify_me;voice;b2b_invoice,gap,notify_me: gap | voice: gap | b2b_invoice: limit
+40,لمسات هند,صابون ومستحضرات عناية,جدة,True,licence,blocked,licence: blocked
+41,حرفة منيرة,أكل وحلويات,الدمام والخبر,True,personalise;cod;reviews,gap,personalise: limit | cod: gap | reviews: pass
+42,حرفة عبير,أكل وحلويات,بريدة,True,preorder;notify_me;capacity,gap,preorder: gap | notify_me: gap | capacity: pass
+43,روائح غادة,ولائم مجمّدة,الدمام والخبر,True,subscription;capacity,gap,subscription: gap | capacity: pass
+44,لمسات الجوهرة,أكل وحلويات,جدة,True,pickup;custom,gap,pickup: gap | custom: pass
+45,بيت حصة,ولائم مجمّدة,الدمام والخبر,True,cod;chilled,gap,cod: gap | chilled: limit
+46,لمسات فهد,تطريز,جدة,True,helper;long_prep,limit,helper: limit | long_prep: pass
+47,أم الهنوف,فخار وحرف يدوية,جدة,True,fragile;long_prep;custom,pass,fragile: pass | long_prep: pass | custom: pass
+48,ركن نورة,عبايات,المدينة المنورة,False,city;bnpl,blocked,city: blocked | bnpl: gap
+49,ركن حصة,أكل وحلويات,تبوك,False,city;personalise;long_prep,blocked,city: blocked | personalise: limit | long_prep: pass
+50,أم فهد,تطريز,أبها,False,city;custom;gift;reviews,blocked,city: blocked | custom: pass | gift: pass | reviews: pass
+51,دار أسماء,عطور وبخور,الرياض,True,bnpl;variants;helper,gap,bnpl: gap | variants: pass | helper: limit
+52,سفرة الجوهرة,أكل وحلويات,جدة,True,voice,gap,voice: gap
+53,ركن وعد,فخار وحرف يدوية,أبها,False,city;custom;long_prep;fragile;voice,blocked,city: blocked | custom: pass | long_prep: pass | fragile: pass | voice: gap
+54,حرفة سلمى,ولائم مجمّدة,مكة المكرمة,False,city;subscription,blocked,city: blocked | subscription: gap
+55,بيت غادة,أكل وحلويات,الرياض,True,custom;capacity;relative_bank,pass,custom: pass | capacity: pass | relative_bank: pass
+56,مطبخ منيرة,ولائم مجمّدة,الرياض,True,chilled;capacity,limit,chilled: limit | capacity: pass
+57,مطبخ فهد,ملابس أطفال,جدة,True,variants;notify_me;gift,gap,variants: pass | notify_me: gap | gift: pass
+58,أم فهد,خدمات منزلية (حناء، تفصيل، ضيافة),الدمام والخبر,True,services,gap,services: gap
+59,روائح ريم,عبايات,الرياض,True,variants;cod,gap,variants: pass | cod: gap
+60,دار الهنوف,تمور وقهوة,جازان,False,city;multi_city;gcc_buyers;b2b_invoice,blocked,city: blocked | multi_city: gap | gcc_buyers: limit | b2b_invoice: limit
+61,لمسات غادة,فخار وحرف يدوية,جدة,True,heavy;english,gap,heavy: gap | english: limit
+62,خيرات وعد,أكل وحلويات,مكة المكرمة,False,city;pickup;preorder,blocked,city: blocked | pickup: gap | preorder: gap
+63,حرفة مها,أكل وحلويات,جدة,True,tiered;notify_me;variants;vacation,gap,tiered: gap | notify_me: gap | variants: pass | vacation: pass
+64,خيرات الهنوف,تمور وقهوة,الرياض,True,tiered;gcc_buyers;variants,gap,tiered: gap | gcc_buyers: limit | variants: pass
+65,مطبخ لطيفة,عطور وبخور,بريدة,True,liquid;bnpl,gap,liquid: pass | bnpl: gap
+66,دار سعد,عطور وبخور,أبها,False,city;bnpl;gift;variants,blocked,city: blocked | bnpl: gap | gift: pass | variants: pass
+67,حرفة سعد,عطور وبخور,الرياض,True,gcc_buyers;gift;vacation,limit,gcc_buyers: limit | gift: pass | vacation: pass
+68,خيرات لطيفة,أكل وحلويات,الرياض,True,personalise;custom;vacation,limit,personalise: limit | custom: pass | vacation: pass
+69,أم لطيفة,أكل وحلويات,بريدة,True,preorder,gap,preorder: gap
+70,لمسات منيرة,أكل وحلويات,المدينة المنورة,False,city;personalise;subscription,blocked,city: blocked | personalise: limit | subscription: gap
+71,بيت منيرة,تطريز,جازان,False,city;gift;long_prep;helper,blocked,city: blocked | gift: pass | long_prep: pass | helper: limit
+72,أم سلمى,عطور وبخور,مكة المكرمة,False,city;b2b_invoice;gift,blocked,city: blocked | b2b_invoice: limit | gift: pass
+73,خيرات الجوهرة,عبايات,الدمام والخبر,True,gcc_buyers;voice,gap,gcc_buyers: limit | voice: gap
+74,مطبخ الهنوف,أكل وحلويات,جدة,True,capacity;voice;long_prep,gap,capacity: pass | voice: gap | long_prep: pass
+75,لمسات سلمى,منتجات رقمية (باترونات، كتب وصفات),تبوك,False,city;digital,blocked,city: blocked | digital: gap
+76,أم لطيفة,أكل وحلويات,بريدة,True,preorder,gap,preorder: gap
+77,دار الهنوف,فخار وحرف يدوية,بريدة,True,custom;cod,gap,custom: pass | cod: gap
+78,خيرات سلمى,ولائم مجمّدة,الدمام والخبر,True,subscription;cod,gap,subscription: gap | cod: gap
+79,حرفة لطيفة,تمور وقهوة,الرياض,True,preorder;gcc_buyers,gap,preorder: gap | gcc_buyers: limit
+80,سفرة ريم,ملابس أطفال,جدة,True,notify_me;gift;vacation,gap,notify_me: gap | gift: pass | vacation: pass
+81,روائح وعد,أكل وحلويات,تبوك,False,city;long_prep,blocked,city: blocked | long_prep: pass
+82,روائح لطيفة,تمور وقهوة,الدمام والخبر,True,tiered;preorder,gap,tiered: gap | preorder: gap
+83,لمسات وعد,تطريز,الرياض,True,helper;variants,limit,helper: limit | variants: pass
+84,حرفة لطيفة,أكل وحلويات,جدة,True,notify_me;vacation,gap,notify_me: gap | vacation: pass
+85,مطبخ مها,تمور وقهوة,المدينة المنورة,False,city;gift;preorder,blocked,city: blocked | gift: pass | preorder: gap
+86,لمسات هند,تطريز,الرياض,True,custom,pass,custom: pass
+87,حرفة غادة,منتجات رقمية (باترونات، كتب وصفات),جدة,True,digital,gap,digital: gap
+88,لمسات ريم,تطريز,الرياض,True,gift;english;relative_bank,limit,gift: pass | english: limit | relative_bank: pass
+89,ركن سلمى,تطريز,الدمام والخبر,True,gift;variants,pass,gift: pass | variants: pass
+90,ركن منيرة,أكل وحلويات,مكة المكرمة,False,city;b2b_invoice;cod,blocked,city: blocked | b2b_invoice: limit | cod: gap
+91,روائح سلمى,عبايات,المدينة المنورة,False,city;bnpl;notify_me,blocked,city: blocked | bnpl: gap | notify_me: gap
+92,بيت أسماء,عطور وبخور,بريدة,True,liquid;gcc_buyers;b2b_invoice,limit,liquid: pass | gcc_buyers: limit | b2b_invoice: limit
+93,ركن لطيفة,ملابس أطفال,جدة,True,variants;gift,pass,variants: pass | gift: pass
+94,ركن فهد,عبايات,الرياض,True,variants,pass,variants: pass
+95,خيرات هند,عطور وبخور,الدمام والخبر,True,gift;b2b_invoice;relative_bank,limit,gift: pass | b2b_invoice: limit | relative_bank: pass
+96,لمسات ريم,ولائم مجمّدة,الدمام والخبر,True,chilled,limit,chilled: limit
+97,لمسات سلمى,تمور وقهوة,الدمام والخبر,True,variants;gcc_buyers,limit,variants: pass | gcc_buyers: limit
+98,حرفة عبير,أكل وحلويات,الأحساء,False,city;custom;tiered;vacation,blocked,city: blocked | custom: pass | tiered: gap | vacation: pass
+99,حرفة سعد,ولائم مجمّدة,الرياض,True,subscription,gap,subscription: gap
+100,دار لطيفة,ملابس أطفال,الدمام والخبر,True,personalise;variants;bnpl;relative_bank,gap,personalise: limit | variants: pass | bnpl: gap | relative_bank: pass

@@ -445,7 +445,7 @@ Nothing is called done until its tests run green in CI and the output is shown; 
 | 15 | Payment gateway in sandbox mode | P1 | Not started | 9 | 5 |
 | 16 | Email templates (sent through task 20) | P1 | Not started | 20 | 5 |
 | 17 | SEO and JSON-LD | P1 | Not started | 6 | 6 |
-| 18 | E2E, security and performance pass | P0 | Not started | 1–25, 27–31, 34, 35 | 6 |
+| 18 | E2E, security and performance pass | P0 | Not started | 1–25, 27–31, 34–36 | 6 |
 | 19 | Demo seeder and staging deploy | P1 | Not started | 18 | 6 |
 | 20 | Notification service: in-app, email, WhatsApp | P0 | Not started | 2, 3 | 4 |
 | 21 | Buyer–vendor chat | P1 | Not started | 9, 20 | 5 |
@@ -463,6 +463,7 @@ Nothing is called done until its tests run green in CI and the output is shown; 
 | 33 | Privacy: data export and erase, retention jobs, cookie consent | P1 | Not started | 2 | 7 |
 | 34 | Vacation mode, preparation time and weekly stock | P1 | Not started | 7 | 4 |
 | 35 | Custom orders: requests and offers in the chat (ADR 0014) | P1 | Not started | 9, 15, 21 | 5 |
+| 36 | Launch rules (ADR 0015): parcel types and same-city chilled food, company invoices and vendor VAT number, relative payout accounts, helper accounts | P1 | Not started | 3, 5, 7, 8, 13 | 6 |
 
 **Task specs**
 
