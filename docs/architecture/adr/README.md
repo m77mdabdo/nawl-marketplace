@@ -1,0 +1,18 @@
+# Architecture decision records
+
+Each record: context, decision, consequences, alternatives. Status is Accepted, Proposed (needs a fact or a provider) or Superseded.
+
+| # | Decision | Status |
+|---|---|---|
+| 0001 | [Build on WordPress and WooCommerce with our own marketplace plugin](0001-build-on-wordpress-and-woocommerce-with.md) | Accepted |
+| 0002 | [One parent order and one child order per family](0002-one-parent-order-and-one-child.md) | Accepted |
+| 0003 | [Money as integer minor units with a currency, in an append-only ledger](0003-money-as-integer-minor-units-with.md) | Accepted |
+| 0004 | [Money is collected and paid out by a licensed gateway; our ledger is the record](0004-money-is-collected-and-paid-out.md) | Proposed |
+| 0005 | [A payment provider interface; webhooks are signals, never proof](0005-a-payment-provider-interface-webhooks-are.md) | Accepted |
+| 0006 | [Chat by REST polling first, push later](0006-chat-by-rest-polling-first-push.md) | Accepted |
+| 0007 | [One notification service with channels and a queue](0007-one-notification-service-with-channels-and.md) | Accepted |
+| 0008 | [Storefront as a block theme with the Interactivity API](0008-storefront-as-a-block-theme-with.md) | Accepted |
+| 0009 | [Marketplace data in custom tables](0009-marketplace-data-in-custom-tables.md) | Accepted |
+| 0010 | [Host production in Saudi Arabia](0010-host-production-in-saudi-arabia.md) | Proposed |
+| 0011 | [One install per country from one codebase](0011-one-install-per-country-from-one.md) | Accepted |
+| 0012 | [Arabic first, right to left, with country settings for numbers](0012-arabic-first-right-to-left-with.md) | Accepted |

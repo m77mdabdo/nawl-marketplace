@@ -56,6 +56,11 @@ Two pieces of custom code sit on WordPress + WooCommerce: `nawl-core` (all marke
 
 *Diagram: nawl-core adds the marketplace on top of WooCommerce through hooks (System architecture · theme, WooCommerce, nawl-core, data)*
 
+Customer (browser)\
+Vendor (phone)\
+Admin / moderator\
+nawl-theme
+
 Customers and vendors only touch the theme and its blocks; staff work in wp-admin; everything marketplace-specific runs in nawl-core and stores its data in its own tables.
 
 **Stack**
@@ -107,7 +112,7 @@ WooCommerce keeps owning products, orders and customers; six core custom tables 
 
 - Product ownership = `wp_posts.post_author` (already indexed) + meta `_nawl_vendor_id` for fast joins in reports.
 - Orders: one parent order (what the customer pays) + one child order per vendor (`parent_id` = parent order). Child orders carry meta `_nawl_vendor_id`. All order access goes through `wc_get_order()` / `wc_get_orders()` so HPOS works; the plugin declares HPOS compatibility.
-- Money is stored as `DECIMAL(12,2)` in SAR and calculated in PHP as integer halalas (`nawl_to_halalas()`), never as floats.
+- Money is stored as `DECIMAL(12,2)` in SAR and calculated in PHP as integer halalas (`nawl_to_halalas()`), never as floats. Phase 5 replaces this with integer minor units plus a currency code on every amount, because KWD, BHD and OMR use three decimals (ADR 0003 in docs/architecture/adr).
 
 **Custom tables** (prefix `{$wpdb->prefix}nawl_`)
 
@@ -245,7 +250,7 @@ Three platform services sit beside the money path: a buyer–vendor chat inside 
 
 **Webhooks**
 
-- Inbound, payment gateway: `POST /wp-json/nawl/v1/webhooks/{provider}`. The handler checks the HMAC signature, rejects events older than 5 minutes, stores the raw event with a unique (provider, event\_id) so a repeated delivery is ignored, answers 200 within 2 s and processes the event in a background job.
+- Inbound, payment gateway: `POST /wp-json/nawl/v1/webhooks/{provider}`. The handler verifies the event the way each provider requires (Moyasar puts a shared secret token in the body; Tap signs a header), never trusts the body for money but fetches the payment from the gateway API, stores the raw event with a unique (provider, event\_id) so a repeated delivery is ignored, answers 200 within 2 s and processes the event in a background job.
 - The job updates the WooCommerce order only through the gateway’s verified status; if the webhook and the order disagree, the job asks the gateway API and logs the mismatch.
 - Inbound, WhatsApp: delivery and read statuses update the notification rows.
 - Outbound (P2): order and payout events sent to URLs the admin registers, signed with HMAC-SHA256, retried with exponential backoff for up to 24 hours, then moved to a failed list in the admin.
