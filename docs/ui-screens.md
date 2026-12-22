@@ -45,7 +45,7 @@ Screens use real photography from Unsplash (free licence), colour-graded to the 
 | 22 | Report a problem | Reason, details, photo (required for food); money held meanwhile | [buyer-22-report-a-problem](../design/screens/buyer-22-report-a-problem.jpg) |
 | 23 | Dispute case | Timeline: report, family reply, Nawl decision, refund; accept an offer or escalate | [buyer-23-dispute-case](../design/screens/buyer-23-dispute-case.jpg) |
 | 24 | Policy page | Template for returns, terms, privacy, shipping; final text with a legal advisor | [buyer-24-policy-page](../design/screens/buyer-24-policy-page.jpg) |
-| 25 | Cookie consent | Necessary only or accept all; analytics off by default | [buyer-25-cookie-consent](../design/screens/buyer-25-cookie-consent.jpg) |
+| 25 | Cookie consent (separate statistics and ads switches, off by default) | Necessary only or accept all; analytics off by default | [buyer-25-cookie-consent](../design/screens/buyer-25-cookie-consent.jpg) |
 | 26 | Install the app (PWA) | Install sheet after the second visit; iPhone "Add to Home Screen" hint | [buyer-26-install-app-pwa](../design/screens/buyer-26-install-app-pwa.jpg) |
 | 27 | Offline | Cart kept, reloads when the connection returns | [buyer-27-offline](../design/screens/buyer-27-offline.jpg) |
 | 28 | Welcome | First open: photo hero, three promises (verified families, money held until receipt, talk to the family), city choice | [buyer-28-welcome](../design/screens/buyer-28-welcome.jpg) |
@@ -136,6 +136,7 @@ Screens use real photography from Unsplash (free licence), colour-graded to the 
 | 19 | Nawl campaigns and coupons | [admin-19-campaigns](../design/screens/admin-19-campaigns.jpg) |
 | 20 | Support inbox with saved replies | [admin-20-support](../design/screens/admin-20-support.jpg) |
 | 21 | SEO: indexed pages, issues to fix, title templates, what is never indexed | [admin-21-seo](../design/screens/admin-21-seo.jpg) |
+| 22 | Ads and tracking: consent rate, server-side events, platform connections, UTM builder | [admin-22-ads-and-tracking](../design/screens/admin-22-ads-and-tracking.jpg) |
 
 Figures in the admin screens are design examples, not real data.
 
