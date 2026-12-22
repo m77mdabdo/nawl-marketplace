@@ -4,7 +4,7 @@ Phase 4, steps 2 to 4: wireframes, final screens and components. 61 screens: 6 w
 
 Interactive canvas: https://claude.ai/artifact/DudLUHcaPfdPPBUBTAGFxw · Sitemap: [sitemap.md](sitemap.md)
 
-Screens with product photos use labelled picture slots; real photos come from the families.
+Screens use real photography from Unsplash (free licence), colour-graded to the brand palette; see [design/photo-credits.md](../design/photo-credits.md). They are samples: at launch, product and store photos come from the families.
 
 ## Wireframes
 
