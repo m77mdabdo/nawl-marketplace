@@ -21,6 +21,7 @@ tags:
 - name: Vendor money
 - name: Disputes
 - name: Chat
+- name: Custom orders
 - name: Notifications
 - name: Admin
 - name: Webhooks
@@ -1115,6 +1116,194 @@ paths:
                   - other
                 details:
                   type: string
+  /conversations/{id}/custom-requests:
+    post:
+      tags:
+      - Custom orders
+      summary: Buyer describes a custom order to the family
+      description: 'Access: buyer + conversation member.'
+      responses:
+        '201':
+          description: Request posted as a chat message
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Message'
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+        '429': *id001
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - description
+              properties:
+                occasion:
+                  type: string
+                  enum:
+                  - wedding
+                  - newborn
+                  - eid_ramadan
+                  - gift
+                  - corporate
+                  - other
+                description:
+                  type: string
+                  maxLength: 1000
+                quantity:
+                  type: string
+                  maxLength: 60
+                needed_by:
+                  type: string
+                  format: date
+                budget_band:
+                  type: string
+                  enum:
+                  - under_150
+                  - '150_250'
+                  - over_250
+                image_ids:
+                  type: array
+                  maxItems: 3
+                  items:
+                    type: integer
+  /conversations/{id}/offers:
+    post:
+      tags:
+      - Custom orders
+      summary: Family sends a priced offer in the chat
+      description: 'Access: nawl_vendor + conversation member.'
+      responses:
+        '201':
+          description: Offer posted
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Offer'
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+        '429': *id001
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - title
+              - price
+              - deliver_by
+              - valid_hours
+              properties:
+                title:
+                  type: string
+                  maxLength: 120
+                details:
+                  type: string
+                  maxLength: 1000
+                price:
+                  $ref: '#/components/schemas/Money'
+                deliver_by:
+                  type: string
+                  format: date
+                valid_hours:
+                  type: integer
+                  enum:
+                  - 24
+                  - 48
+  /offers/{id}:
+    get:
+      tags:
+      - Custom orders
+      summary: Read an offer
+      description: 'Access: conversation member.'
+      responses:
+        '200':
+          description: Offer
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Offer'
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+    delete:
+      tags:
+      - Custom orders
+      summary: Family withdraws an open offer
+      description: 'Access: nawl_vendor + owner.'
+      responses:
+        '204':
+          description: Withdrawn
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+        '409':
+          $ref: '#/components/responses/Conflict'
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+  /offers/{id}/accept:
+    post:
+      tags:
+      - Custom orders
+      summary: 'Buyer accepts: a private one-off product is created at the locked price and put in the cart'
+      description: 'Access: buyer + conversation member.'
+      responses:
+        '200':
+          description: Ready for checkout
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  offer:
+                    $ref: '#/components/schemas/Offer'
+                  checkout_url:
+                    type: string
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+        '409':
+          $ref: '#/components/responses/Conflict'
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+      - $ref: '#/components/parameters/idempotencyKey'
   /notifications:
     get:
       tags:
@@ -1528,6 +1717,18 @@ components:
       properties:
         id:
           type: integer
+        kind:
+          type: string
+          enum:
+          - text
+          - image
+          - custom_request
+          - offer
+          - system
+        offer_id:
+          type:
+          - integer
+          - 'null'
         sender_id:
           type: integer
         text:
@@ -1544,6 +1745,41 @@ components:
         created_at:
           type: string
           format: date-time
+    Offer:
+      type: object
+      properties:
+        id:
+          type: integer
+        conversation_id:
+          type: integer
+        vendor_id:
+          type: integer
+        buyer_id:
+          type: integer
+        title:
+          type: string
+        details:
+          type: string
+        price: *id009
+        deliver_by:
+          type: string
+          format: date
+        expires_at:
+          type: string
+          format: date-time
+        status:
+          type: string
+          enum:
+          - open
+          - accepted
+          - paid
+          - withdrawn
+          - expired
+        product_id:
+          type:
+          - integer
+          - 'null'
+          description: Private one-off product created on accept (ADR 0014)
     Notification:
       type: object
       properties:

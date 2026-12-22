@@ -159,12 +159,12 @@ The money path is the heart of the system: one payment in, split per vendor, com
 1. Hook on order creation (`woocommerce_checkout_order_created` for classic checkout and `woocommerce_store_api_checkout_order_processed` for block checkout).
 2. If the order has items from 2+ vendors, enqueue an Action Scheduler job `nawl_split_order` (idempotent: skipped if children already exist).
 3. The job creates one child order per vendor with its line items, shipping line and totals, `parent_id` = parent, meta `_nawl_vendor_id`. Stock is reduced only once (on the parent).
-4. Payment stays on the parent. When the parent becomes `processing`, children move to `processing`; vendors then move their own child to `shipped` (custom status `wc-nawl-shipped`) and `completed`. Parent completes when all children complete.
+4. Payment stays on the parent. When the parent becomes `processing`, children move to `processing`; vendors then move their own child to `shipped` (custom status `wc-nawl-shipped`). A child becomes completed when the buyer taps “I received it”, or automatically 5 days after shipped; the vendor cannot complete it. Parent completes when all children complete.
 
 **5. Commission and ledger**
 
 1. On child `processing`: write a `commissions` row as `pending` with rate = vendor override or global rate (default set in settings), commission and VAT on commission.
-2. On child `completed`: mark commission `earned`, and write two ledger rows: `sale_credit` (+gross) and `commission_debit` (−commission − VAT), both with `available_at` = now + hold days (setting, default 7).
+2. On child `completed`: mark commission `earned`, and write two ledger rows: `sale_credit` (+gross) and `commission_debit` (−commission − VAT), both with `available_at` = completion time + hold days (setting, default 2 = the buyer’s 48-hour window to report a problem; an open dispute keeps the rows held until it is decided).
 3. Formula: `vendor_net = gross + shipping − commission − vat_on_commission`, rounded per line in halalas.
 
 **6. Refunds and cancellations**
@@ -281,6 +281,22 @@ Three platform services sit beside the money path: a buyer–vendor chat inside 
 | `POST /nawl/v1/notifications/read` | Signed-in user | Mark notifications as read |
 | `PUT /nawl/v1/notification-prefs` | Signed-in user | Change channel preferences |
 | `POST /nawl/v1/webhooks/{provider}` | Payment gateway, WhatsApp | Signed inbound events |
+
+## Custom orders: offers in the chat
+
+A buyer can ask a family for something that is not in the catalogue (a size, a quantity, a name on a card). The family answers with a priced offer inside the conversation, and the buyer pays it through the normal checkout. Decision: ADR 0014.
+
+1. Buyer posts a custom request (`POST /conversations/{id}/custom-requests`): occasion, description, quantity, needed-by date, budget band, up to 3 photos.
+2. Family posts an offer (`POST /conversations/{id}/offers`): title, details, price in minor units, delivery date, valid for 24 or 48 hours. Stored in `{prefix}nawl_offers` and shown as an offer card message.
+3. Buyer accepts (`POST /offers/{id}/accept`, with an idempotency key). The server creates a private one-off WooCommerce product (hidden from the catalogue, quantity 1, bought only by this buyer) at the locked price and adds it to the cart. The price is never taken from the client.
+4. Checkout, order split, commission, ledger and disputes are unchanged: an offer becomes a normal child order.
+5. An Action Scheduler job expires open offers; a family can withdraw an offer until it is accepted.
+
+Table `offers`: `id`, `conversation_id`, `vendor_id`, `buyer_id`, `title`, `details`, `price_minor`, `currency`, `deliver_by`, `expires_at`, `status` (open, accepted, paid, withdrawn, expired), `product_id`, `created_at`. Indexes: (`conversation_id`, `id`), (`status`, `expires_at`).
+
+Risks: a family pushes the buyer to pay outside Nawl (chat masking and the report button stay on; offers are the only priced path), and a tampered accept (server re-reads the offer, checks the buyer, status and expiry, and locks the row).
+
+Backlog: task 35, P1, week 5, depends on the order split (task 9), the payment gateway (task 15) and chat (task 21).
 
 ## Mobile app: Progressive Web App
 
@@ -429,7 +445,7 @@ Nothing is called done until its tests run green in CI and the output is shown; 
 | 15 | Payment gateway in sandbox mode | P1 | Not started | 9 | 5 |
 | 16 | Email templates (sent through task 20) | P1 | Not started | 20 | 5 |
 | 17 | SEO and JSON-LD | P1 | Not started | 6 | 6 |
-| 18 | E2E, security and performance pass | P0 | Not started | 1–25, 27–31, 34 | 6 |
+| 18 | E2E, security and performance pass | P0 | Not started | 1–25, 27–31, 34, 35 | 6 |
 | 19 | Demo seeder and staging deploy | P1 | Not started | 18 | 6 |
 | 20 | Notification service: in-app, email, WhatsApp | P0 | Not started | 2, 3 | 4 |
 | 21 | Buyer–vendor chat | P1 | Not started | 9, 20 | 5 |
@@ -446,6 +462,7 @@ Nothing is called done until its tests run green in CI and the output is shown; 
 | 32 | Returns and disputes flow | P1 | Not started | 12, 21 | 7 |
 | 33 | Privacy: data export and erase, retention jobs, cookie consent | P1 | Not started | 2 | 7 |
 | 34 | Vacation mode, preparation time and weekly stock | P1 | Not started | 7 | 4 |
+| 35 | Custom orders: requests and offers in the chat (ADR 0014) | P1 | Not started | 9, 15, 21 | 5 |
 
 **Task specs**
 

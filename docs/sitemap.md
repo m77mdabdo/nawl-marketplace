@@ -29,6 +29,11 @@ Legend: **(new)** chat, notification and webhook screens added with the launch d
 | Screen states | | 404, server error, maintenance; empty cart, no search results; cookie consent banner |
 | App (PWA) | `/manifest.webmanifest`, `/sw.js`, `/offline` | Install sheet, offline page (ADR 0013) |
 | Dispute case | `/account/orders/{id}/problem` | Report a problem, follow the case, accept or escalate |
+| Welcome | `/welcome` | First open only: three promises and "Where do we deliver?" city choice **(new)** |
+| Nawl Guarantee | `/guarantee` | How the money is held, the 48-hour report window, how families are verified **(new)** |
+| Custom request | `/messages/{id}/custom` | Occasion, idea, quantity, date, budget band, photo; the family replies with an offer card **(new, ADR 0014)** |
+| Order placed | `/checkout/order-received/{id}` | Per-family next steps and dates, guarantee, install prompt **(new)** |
+| My orders | `/account/orders` | Current and previous; track, cancel before shipping, "I received it", rate, reorder **(new)** |
 
 ## Family dashboard — `/vendor`
 
@@ -40,7 +45,7 @@ Legend: **(new)** chat, notification and webhook screens added with the launch d
 | Home | `/vendor` | Today's summary; getting-started checklist after approval |
 | Products | `/vendor/products` | Add and edit from mobile; preparation time and available quantity; shipping fee per city |
 | Orders | `/vendor/orders` | Order details and one "Shipped" button; cancellation and return requests |
-| Messages | `/vendor/messages` | Conversation with the buyer **(new)** |
+| Messages | `/vendor/messages` | Conversation with the buyer **(new)**; "Custom offer" button **(new, ADR 0014)** |
 | Reviews | `/vendor/reviews` | Reply to a review |
 | Wallet | `/vendor/wallet` | Available and held balance, statement; payout request |
 | Reports | `/vendor/reports` | |

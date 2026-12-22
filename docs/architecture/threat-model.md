@@ -126,6 +126,8 @@ The gateways do not sign webhooks the same way. Moyasar puts a **shared secret t
 | H4 | Info disclosure | EXIF location in shared photos | M | Re-encode images, strip metadata, private storage, signed short-lived URLs | Test file with GPS EXIF → stripped |
 | H5 | Denial / abuse | Spam or harassment | M | 20 messages per minute per user, block user, report, new accounts limited until first order | Rate-limit test |
 | H6 | Info disclosure | Messages kept forever | L | Retention 24 months, then deleted; export with account data | Scheduled job test |
+| H7 | Tampering | Buyer changes the price or reuses an expired offer when accepting a custom order | H | Accept takes only the offer id; server re-reads price, buyer, status and expiry under a row lock; idempotency key; the private product is stock 1 and purchasable only by that buyer (ADR 0014) | Integration tests: tampered body, expired offer, second accept, other buyer → refused |
+| H8 | Spoofing | Family sends a fake "offer" as plain text with a payment link | M | Only `offer` messages render as an offer card with the Pay button; links stay masked; "offers are paid only from the card" note in chat | Masking fixtures; UI test that text never renders as a card |
 
 ### 8. Notifications (in-app, email, WhatsApp)
 

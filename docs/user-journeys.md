@@ -63,6 +63,26 @@ When an order arrives with a problem. Food cannot be sent back, so food refunds 
 
 Built in task 32 (Returns and disputes flow), on top of task 12 (Refunds and cancellations) and task 21 (chat).
 
+## Custom order journey
+
+The most common real request from buyers of home-made goods is "can you make it for my occasion?". This journey keeps that conversation, the price and the payment inside Nawl (ADR 0014).
+
+| | 1. Ask | 2. Offer | 3. Accept and pay | 4. Making | 5. Delivery | 6. After |
+|---|---|---|---|---|---|---|
+| Buyer | Taps "Order it custom" on a product, in the chat "+" menu, or on a search with no results; picks the occasion and writes the idea | Sees an offer card: what, price, delivery date, time left | Taps "Accept and pay"; lands on the one-page checkout with the item in the cart | Gets a photo of the work before shipping | Taps "I received it" | Rates the family; can reorder |
+| Family | Gets the request as a chat message with photos | Sends an offer from the "Custom offer" button; sees the net after commission | Gets "Paid" and the child order | Sends a progress photo | Marks shipped | Money becomes available 48 hours after receipt |
+| Nawl | Masks numbers and links in messages | Stores the offer, locks the price | Creates a private one-off product at the stored price | Nothing to do | Auto-completes 5 days after shipping if the buyer does nothing | Normal ledger and dispute rules |
+| Pain point | "I don't know if they do custom work" | "Is this price fair? Will it arrive on time?" | "Is it safe to pay?" | "Will it look like what I asked for?" | "Did it really arrive?" | "Can I order the same again?" |
+| What we build | Entry points in three places, a short form | Offer card with expiry, budget band in the request | Guarantee line on the card and at checkout | Photo messages with captions | Receipt button and auto rule | Reorder from Orders |
+
+Built in task 35, on top of task 9 (order split), task 15 (gateway) and task 21 (chat). Screens: buyer Chat, Custom request, vendor Chat and Send offer.
+
+## Design principles for the buyer journey
+
+1. **Easy.** One path a first-time buyer can finish without help: Welcome (pick city) → Home → Product → Cart → one-page Checkout → Order placed → Orders → Tracking. Apple Pay is pre-selected; address and delivery dates show on the same page; nothing asks to sign in before checkout needs it.
+2. **Creative.** The family is the product: real faces and hands, the family's story, progress photos in chat, a hand-written gift card option, custom offers, a small celebration when the order is placed.
+3. **Safe.** "Nawl Guarantee" is one page and one line, repeated where people hesitate (product, checkout, order placed, chat): the money is held until receipt plus 48 hours, families are verified, numbers and links are masked in chat, offers are paid only from the offer card.
+
 ## Launch decisions (working assumptions)
 
 | Decision | Assumption |
