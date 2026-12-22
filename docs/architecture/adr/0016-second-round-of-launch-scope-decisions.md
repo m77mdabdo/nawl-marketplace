@@ -39,5 +39,5 @@ The 100-business walkthrough ([simulated-test-100.md](../../simulated-test-100.m
 
 ## Still open
 
-- Commission rate.
+- ~~Commission rate~~ (decided in ADR 0017: 15%).
 - Which food-safety document is required from families selling food (needs the municipal and SFDA rules checked).

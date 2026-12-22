@@ -546,7 +546,7 @@ The biggest risk is the order split and money logic; it is built and tested befo
 
 - [ ] Name chosen: Nawl (نَوْل). A web search found no marketplace or brand like ours with this name; before a real launch, check the domain (nawl.sa / nawl.com) and the trademark register at the Saudi Authority for Intellectual Property (SAIP).
 - [ ] Which documents a vendor must upload (freelance permit, commercial registration, or ID only) — confirm current Saudi requirements.
-- [ ] Default commission rate and payout hold days.
+- [x] Default commission rate and payout hold days: 15% of products plus VAT on the commission, hold 2 days after receipt (ADR 0017).
 - [ ] Payment gateway for the demo: Moyasar or Tap.
 - [ ] Hosting for staging and production (existing Hostinger VPS or a new server).
 - [ ] Confirm VAT and PDPL handling with an accountant and a legal advisor before a real launch.

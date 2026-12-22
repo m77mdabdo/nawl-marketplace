@@ -35,7 +35,7 @@ A senior review of everything designed before code: brand, journeys, sitemap, sc
 | V2 | Registration had only step 2 of 4 | Steps 1 (account and OTP), 3 (IBAN) and 4 (review and submit) drawn |
 | V3 | No screen to change the bank account, though the threat model requires an OTP and a 72-hour payout hold | **Change bank account** screen with OTP and the 72-hour hold |
 | V4 | Cancellation and return requests were in the sitemap only | **Cancellation and return requests** list with reply deadlines |
-| V5 | The family had no way to price custom work | **Custom offer** button and sheet in the family chat; net after commission uses the commission placeholder |
+| V5 | The family had no way to price custom work | **Custom offer** button and sheet in the family chat; net after commission (15%, ADR 0017) |
 
 ## 3. Admin screens
 
@@ -66,7 +66,7 @@ A senior review of everything designed before code: brand, journeys, sitemap, sc
 
 These cannot be settled by design. They block launch, not the start of code.
 
-1. **Commission rate.** Shown as a placeholder on Join, the earnings calculator, the wallet and the offer sheet.
+1. ~~**Commission rate.**~~ Decided: 15% of products plus VAT on the commission (ADR 0017).
 2. **The five sitemap questions:** English at launch, guest checkout, launch cities, coupons, food-safety documents for families selling food.
 3. **ADR 0004** (payouts through the gateway) and **ADR 0010** (hosting in Saudi Arabia) are still proposed.
 4. **Testing with people:** a simulated walkthrough with 10 fictional businesses is in [simulated-test.md](simulated-test.md); it does not replace real tests. Run the clickable prototype with 3–4 families and 3–4 buyers before task 7; the custom-offer flow and the one-page checkout are the first to test.

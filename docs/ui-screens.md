@@ -83,7 +83,7 @@ Screens use real photography from Unsplash (free licence), colour-graded to the 
 
 | # | Screen | What it solves | Image |
 |---|---|---|---|
-| 1 | Join | Benefits, earnings calculator (commission rate is a placeholder until decided), what documents are needed | [vendor-01-join-and-calculator](../design/screens/vendor-01-join-and-calculator.jpg) |
+| 1 | Join | Benefits, earnings calculator (15% commission plus VAT on it, ADR 0017), what documents are needed | [vendor-01-join-and-calculator](../design/screens/vendor-01-join-and-calculator.jpg) |
 | 2 | Registration | 4 steps, document upload with "What is this?", finish later | [vendor-02-registration](../design/screens/vendor-02-registration.jpg) |
 | 3 | Review status | Decision deadline shown as a time, what to do meanwhile, rejection reason and resubmit | [vendor-03-review-status](../design/screens/vendor-03-review-status.jpg) |
 | 4 | Home | Getting-started checklist, today's KPIs, today's orders | [vendor-04-home-checklist](../design/screens/vendor-04-home-checklist.jpg) |
@@ -103,7 +103,7 @@ Screens use real photography from Unsplash (free licence), colour-graded to the 
 | 18 | Change bank account | New IBAN, OTP, payouts held 72 hours, alert to the old contact | [vendor-18-change-bank-account](../design/screens/vendor-18-change-bank-account.jpg) |
 | 19 | Cancellation and return requests | Reply deadlines, approve or decline with reason, open the dispute | [vendor-19-cancellations-and-returns](../design/screens/vendor-19-cancellations-and-returns.jpg) |
 | 20 | Chat with offers | Progress photo, sent offer with status, safety note, quick replies, "Custom offer" button | [vendor-20-chat-with-offers](../design/screens/vendor-20-chat-with-offers.jpg) |
-| 21 | Send a custom offer | Title, details, price, delivery date, validity; net after commission (rate is a placeholder) | [vendor-21-send-offer](../design/screens/vendor-21-send-offer.jpg) |
+| 21 | Send a custom offer | Title, details, price, delivery date, validity; net after 15% commission and its VAT | [vendor-21-send-offer](../design/screens/vendor-21-send-offer.jpg) |
 | 22 | Discount codes | Percent or fixed, minimum order, use limit, expiry; paid from the family's share | [vendor-22-discount-codes](../design/screens/vendor-22-discount-codes.jpg) |
 | 23 | Products from a file | Excel template, row-by-row errors, send valid rows for review | [vendor-23-products-from-file](../design/screens/vendor-23-products-from-file.jpg) |
 
@@ -165,4 +165,4 @@ Plain Modern Standard Arabic, short, says what happened and what to do next. Fam
 
 ## Open decisions that affect the screens
 
-See [sitemap.md](sitemap.md#open-questions-need-a-decision): only the food-safety document for families selling food is still open (the other four were decided in ADR 0016). The commission rate in the calculator and order screens is a placeholder.
+See [sitemap.md](sitemap.md#open-questions-need-a-decision): only the food-safety document for families selling food is still open (the other four were decided in ADR 0016). The commission is 15% (ADR 0017).
