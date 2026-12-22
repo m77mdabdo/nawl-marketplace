@@ -5,7 +5,7 @@ Every external service Nawl talks to, what it is for, what data leaves Nawl, wha
 | # | Service | Purpose | Data sent | When it fails | Backlog |
 |---|---|---|---|---|---|
 | 1 | Payment gateway (Moyasar, Tap as fallback; ADR 0005) | mada, Apple Pay, Visa/Mastercard; refunds | Amount, currency, order reference, buyer email; card data never touches Nawl (hosted form) | Hide only the failed method; "Payment pending" screen while the webhook is late; duplicate charges refunded automatically | 15 |
-| 2 | Buy now, pay later (one provider at launch: Tabby or Tamara) | 4 instalments without interest | Order lines, amount, buyer phone and email | "Not approved this time" with other methods; refunds go back through the provider | 37 |
+| 2 | Buy now, pay later: **Tabby and Tamara** (ADR 0019) | Interest-free instalments, plan set by the provider | Order lines, amount, buyer phone and email | "Not approved this time" with the other provider and card methods; refunds go back through the provider | 37 |
 | 3 | SMS provider (OTP) | Sign-in and bank-change codes | Phone number, code | Resend by WhatsApp or voice call; 5 sends per hour per number | 29 |
 | 4 | WhatsApp Business API (through a provider) | Order, chat and payout notifications; OTP fallback | Phone number, approved template values | SMS fallback for important events; failures in the notification log | 20 |
 | 5 | Email (SMTP or a transactional email service) | Receipts, weekly summary | Email address, message | WhatsApp and in-app carry the same message | 20 |

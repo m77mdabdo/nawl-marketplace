@@ -1554,6 +1554,38 @@ paths:
         required: true
         schema:
           type: integer
+  /checkout/instalments/{provider}:
+    post:
+      tags:
+      - Cart
+      summary: Start an instalment checkout with Tabby or Tamara; returns the provider's page. The order is paid only after
+        a server-side check or a verified webhook (ADR 0005, ADR 0019)
+      description: 'Access: anyone with a cart and a verified phone.'
+      responses:
+        '200':
+          description: Redirect to the provider
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  redirect_url:
+                    type: string
+                  session_id:
+                    type: string
+        '422':
+          $ref: '#/components/responses/BadRequest'
+        '429': *id001
+      parameters:
+      - name: provider
+        in: path
+        required: true
+        schema:
+          type: string
+          enum:
+          - tabby
+          - tamara
+      - $ref: '#/components/parameters/idempotencyKey'
   /notifications:
     get:
       tags:
@@ -1697,7 +1729,7 @@ paths:
         required: true
         schema:
           type: string
-        description: moyasar or tap
+        description: moyasar, tap, tabby or tamara
       requestBody:
         required: true
         content:

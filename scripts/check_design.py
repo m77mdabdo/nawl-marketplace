@@ -20,6 +20,11 @@ check("T2 food documents cover KSA, GCC and Egypt", not missing, missing)
 check("T2 no food-document placeholder in screens", not [f for f, s in screens.items() if "[مستند سلامة الغذاء]" in s])
 check("T2 registration names the health certificate", "الشهادة الصحية" in screens.get("Register.dc.html", ""))
 check("T2 Country config has food_documents", "'food_documents'" in docs.get("docs/architecture/multi-country.md", ""))
+# T3 Tabby and Tamara
+check("T3 no instalment placeholders", not [f for f, s in screens.items() if "[مزود التقسيط]" in s or "[Tabby أو Tamara]" in s])
+for f in ["Checkout.dc.html", "DCheckout.dc.html", "Product.dc.html", "DProduct.dc.html", "APayments.dc.html"]:
+    s = screens.get(f, ""); check(f"T3 {f} shows Tabby and Tamara", ("تابي" in s or "tabby" in s) and ("تمارا" in s or "tamara" in s))
+check("T3 integrations doc names both", "Tabby and Tamara" in docs.get("docs/architecture/integrations.md", ""))
 # links between screens (all tasks)
 broken = {f: [h for h in re.findall(r'href="([^"#]+\.dc\.html)"', s) if h not in screens] for f, s in screens.items()}
 broken = {k: v for k, v in broken.items() if v}

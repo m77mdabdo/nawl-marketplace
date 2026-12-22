@@ -18,7 +18,7 @@ The 100-business walkthrough ([simulated-test-100.md](../../simulated-test-100.m
 | Quantity prices | Price tiers inside product options (for example 10+ and 50+) | VProduct, ProductPreorder |
 | Pickup | Optional pickup point per family; buyers see the district only, the exact place after payment; families are told to use a public spot if they prefer | Checkout, VSettings |
 | Heavy items | Shipping surcharge by size (small, medium, large) per product | VSettings |
-| Instalments | One BNPL provider at launch (Tabby or Tamara), chosen with the gateway contract | Checkout, APayments |
+| Instalments | ~~One BNPL provider~~ Both Tabby and Tamara (ADR 0019) | Checkout, APayments |
 | Cash on delivery | **Not offered**: prepayment is what makes the Nawl Guarantee work | Checkout |
 | Language | Arabic only at launch; English after launch (closes sitemap question 1) | — |
 | Guest checkout | No password needed: the phone OTP at checkout creates the account (closes sitemap question 2) | Login |

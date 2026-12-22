@@ -42,7 +42,7 @@ return [
     'digits'          => 'arab',              // arab (١٢٣) or latn (123)
     'phone_prefixes'  => [ '+966' ],
     'cities'          => 'config/cities/sa.json',
-    'payment'         => [ 'provider' => 'moyasar', 'methods' => [ 'mada', 'applepay', 'creditcard' ] ],
+    'payment'         => [ 'provider' => 'moyasar', 'methods' => [ 'mada', 'applepay', 'creditcard', 'tabby', 'tamara' ] ],
     'einvoicing'      => 'zatca',             // or null
     'hosting_region'  => 'sa',
     'legal_pages'     => [ 'terms', 'privacy', 'returns', 'shipping' ],
