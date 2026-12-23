@@ -55,6 +55,14 @@ Rules:
 - Instalment widgets show only when the price is inside the provider's limits; if their script fails, the product page still works and the checkout still lists the method from the server.
 - Lighthouse CI runs each budgeted page twice: with the default (no consent) and with ads consent on. Both must stay inside the page totals in section 2, plus the third-party budget above.
 
+## 2b. Pages that change with the buyer's city
+
+Home and category pages show what delivers to the buyer's city, and they are page-cached. To keep one buyer from seeing another city's products:
+
+- The cached HTML is city-neutral (all products, the city filter off). The city part ("delivers to Riyadh", the filtered grid) is filled by one REST call after load, cached per city in Redis.
+- City-specific pages that must be indexed have the city in the URL (`/{city}/{category}`), so each URL is one cache entry and one canonical page.
+- The page cache never varies on a cookie.
+
 ## 3. Server budgets (95th percentile)
 
 | Request | Budget | Notes |
@@ -63,7 +71,7 @@ Rules:
 | Uncached product or category page | ≤ 400 ms | Object cache warm |
 | Cart, checkout, account (never page-cached) | ≤ 600 ms | |
 | REST read (`nawl/v1`) | ≤ 200 ms | |
-| Chat poll with nothing new | ≤ 60 ms and ≤ 1 KB | `?after=<last_id>`, answer from Redis counter first, 204 when nothing changed |
+| Chat poll with nothing new | ≤ 60 ms and ≤ 1 KB | `?after=<last_id>`, 204 when nothing changed. Reachable only if answered **before WordPress and WooCommerce load**: a must-use plugin catches the poll route on `muplugins_loaded`, checks a short-lived signed poll token and the conversation's message counter in Redis, and exits; only when something changed does the full REST route run. A normal REST request loads every plugin and cannot meet 60 ms or 3 queries |
 | Payment webhook acknowledgement | ≤ 300 ms (gateway limit 2 s) | Verify, store, enqueue, return 200 |
 | Order split job after payment | ≤ 5 s from webhook | Action Scheduler; buyer sees "paid" immediately |
 | Action Scheduler queue lag | ≤ 60 s | Real cron every minute, not page-load cron |
@@ -100,7 +108,7 @@ Assumptions, to be replaced by real data after launch: 200 active families, 5,00
 | Load | Estimate | Plan |
 |---|---|---|
 | Page views at peak | ~25 per second | Page cache absorbs anonymous traffic |
-| Open chats at peak | 300 | 300 ÷ 10 s = 30 polls/s while open, far fewer in the background (60 s); each ≤ 60 ms → fits in a few PHP-FPM workers |
+| Open chats at peak | 300 | 300 ÷ 10 s = 30 polls/s while open, far fewer in the background (60 s). At 60 ms each that is 1.8 CPU-seconds every second: most of a 2-vCPU server. So the poll must take the early exit above (target ≤ 10 ms, about 0.3 CPU), the interval backs off to 30 s after 2 minutes with no new message, and production starts at 4 vCPU until k6 numbers say otherwise |
 | Orders at peak | 2 per minute | Order split and notifications are background jobs |
 
 When open chats pass about 1,000 at once, move chat delivery to a push channel (see ADR 0006). The REST contract stays the same.

@@ -61,7 +61,7 @@ Every arrow that crosses a boundary is validated on the receiving side. Nothing 
 
 | # | STRIDE | Threat | Risk | Mitigation | Test |
 |---|---|---|---|---|---|
-| A1 | Spoofing | OTP brute force on a phone number | H | 4-digit code expires in 5 min, 5 tries per code, 5 sends per number per hour, per-IP limit; lock and alert on spikes | Integration test: 6th try rejected, new code needed |
+| A1 | Spoofing | OTP brute force on a phone number | H | Code expires in 5 min, 5 tries per code, 5 sends per number per hour **and 10 per day**, 15 wrong tries in 24 h lock the number for 24 h, per-IP limit; lock and alert on spikes. With 4 digits and no daily cap, an attacker could make about 600 guesses a day (6% of the 10,000 codes); 6 digits are recommended (owner decision, review-2.md) | Integration test: 6th try rejected, new code needed |
 | A2 | Spoofing | SMS/WhatsApp pumping (attacker triggers paid OTP messages to premium numbers) | M | Send OTP only to allowed country codes (+966 at launch), CAPTCHA after 3 sends per IP, daily cost alarm | Unit test on country allow-list |
 | A3 | Spoofing | Account enumeration from login or reset messages | L | Same message whether the number exists or not | Snapshot test of responses |
 | A4 | Elevation | Session theft via XSS | H | All output escaped, CSP header (`default-src 'self'` + only the third-party domains in performance budget 2a; ad domains only on storefront pages), `HttpOnly` + `Secure` + `SameSite=Lax` cookies | PHPCS escaping sniffs; CSP checked in E2E |
@@ -119,10 +119,11 @@ The gateways do not sign webhooks the same way. Moyasar puts a **shared secret t
 
 | # | STRIDE | Threat | Risk | Mitigation | Test |
 |---|---|---|---|---|---|
-| L1 | Tampering | Double payout from parallel requests | H | Debit on request inside a transaction with `SELECT … FOR UPDATE` on the vendor balance **(task 13)** | Parallel-request test |
+| L1 | Tampering | Double payout, or a wrong balance, from parallel ledger writes | H | Every ledger write (payout, sale, refund, adjustment) goes through one `Ledger::append()` inside a transaction with `SELECT … FOR UPDATE` on the vendor row **(tasks 10, 13)** | Parallel-request test |
 | L2 | Tampering | Rounding errors leak money | M | Integer minor units, one rounding rule, nightly ledger integrity job | Property test on random carts |
 | L3 | Elevation | Vendor changes IBAN then requests payout (account takeover cash-out) | H | IBAN change requires OTP, holds payouts 72 h and notifies the old contact | Test: payout blocked during hold |
 | L4 | Repudiation | Admin edits a balance silently | H | Ledger is append-only; corrections are new rows with reason and admin id; no UPDATE on ledger rows | DB test: UPDATE refused by repository |
+| L5 | Elevation | A family marks its own order completed to release the money before the buyer receives it | H | The family API accepts `shipped` only; completion comes from the buyer's "I received it" or the 5-day timer; disputes put a hold in `ledger_holds` | Test: PATCH with `completed` returns 400; money stays held |
 
 ### 7. Buyer–vendor chat
 

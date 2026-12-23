@@ -1,6 +1,6 @@
 # UI screens
 
-Phase 4, steps 2 to 4: wireframes, final screens and components. 61 screens: 6 wireframes, 27 buyer mobile, 2 buyer desktop, 14 family dashboard, 11 admin, and the components board. Arabic first, RTL, mobile first (390 × 844). Built on the Nawl design system ([brand/tokens.json](../brand/tokens.json)): wool ground, one accent (fuwwa `#9E4F36`), IBM Plex Sans Arabic for the interface and Reem Kufi for display headings.
+Phase 4, steps 2 to 4: wireframes, final screens and components. 110 screens: 6 wireframes, 46 buyer mobile, 7 buyer desktop, 26 family dashboard, 22 admin, and 3 component and state boards. Arabic first, RTL, mobile first (390 × 844). Built on the Nawl design system ([brand/tokens.json](../brand/tokens.json)): wool ground, one accent (fuwwa `#9E4F36`), IBM Plex Sans Arabic for the interface and Reem Kufi for display headings.
 
 Interactive canvas: https://claude.ai/artifact/DudLUHcaPfdPPBUBTAGFxw · Sitemap: [sitemap.md](sitemap.md)
 

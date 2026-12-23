@@ -19,12 +19,12 @@ What it takes to build everything designed so far, task by task, and what it wou
 | | Hours | With 20% contingency | One developer (30 h/week) | Two developers |
 |---|---|---|---|---|
 | Everything (46 tasks) | 1,368 | 1,642 | 55 weeks | 27 weeks |
-| **Launch version** (33 tasks) | 920 | 1,104 | 37 weeks | **18 weeks** |
-| After launch (13 tasks) | 448 | 538 | 18 weeks | 9 weeks |
+| **Launch version** (34 tasks) | 952 | 1,142 | 38 weeks | **19 weeks** |
+| After launch (12 tasks) | 416 | 499 | 17 weeks | 8 weeks |
 
 Tasks 35–46 (from the design review and the walkthroughs) add 448 hours of the total.
 
-**Important:** the backlog's "Week" column (1–7) is the order of work, not a calendar. Seven weeks is not realistic for this scope; the launch version needs about 18 weeks with two developers, or about 37 weeks alone.
+**Important:** the backlog's "Week" column (1–7) is the order of work, not a calendar. Seven weeks is not realistic for this scope; the launch version needs about 19 weeks with two developers, or about 38 weeks alone.
 
 ## Cost
 
@@ -32,9 +32,9 @@ Three rates, from public figures for Saudi Arabia (1 USD = 3.75 SAR):
 
 | Scenario | Rate | Everything | Launch version | After launch |
 |---|---|---|---|---|
-| Employee cost | 75 SAR/h | 123,150 SAR | 82,800 SAR | 40,350 SAR |
-| Saudi agency median | 140 SAR/h | 229,880 SAR | 154,560 SAR | 75,320 SAR |
-| Senior freelancer | 190 SAR/h | 311,980 SAR | 209,760 SAR | 102,220 SAR |
+| Employee cost | 75 SAR/h | 123,150 SAR | 85,650 SAR | 37,425 SAR |
+| Saudi agency median | 140 SAR/h | 229,880 SAR | 159,880 SAR | 69,860 SAR |
+| Senior freelancer | 190 SAR/h | 311,980 SAR | 216,980 SAR | 94,810 SAR |
 
 - Employee cost: SalaryExpert puts a WordPress developer in Riyadh at about 155,716 SAR a year, about 75 SAR an hour (before benefits, equipment and management).
 - Agency: GoodFirms lists a median of $37 an hour for WordPress companies in Riyadh.
@@ -69,7 +69,7 @@ Not included: design (done), monthly running costs (hosting, WhatsApp and SMS me
 | 21 | Buyer–vendor chat | P1 | 48 | Launch |
 | 22 | Payment webhooks and reconciliation | P0 | 32 | Launch |
 | 23 | Outbound webhooks | P2 | 16 | After launch |
-| 24 | Journey features: delivers-to-city filter, report a problem, follow and reorder, earnings calculator | P1 | 32 | After launch |
+| 24 | Journey features: delivers-to-city filter, report a problem, follow and reorder, earnings calculator | P1 | 32 | Launch |
 | 25 | PWA: web app manifest, service worker, install prompt, offline page | P1 | 24 | Launch |
 | 26 | Web push notifications for the installed app | P2 | 16 | After launch |
 | 27 | Money in integer minor units with currency (ADR 0003) | P0 | 12 | Launch |

@@ -192,6 +192,33 @@ check("G10 checklist screen count matches the canvas", f"{len(boards)} screens" 
 check("G10 every waiting ADR has a launch item", all(f"ADR {os.path.basename(a)[:4]}" in cl for a in proposed))
 check("G10 system design has no stale 6-week plan", "over 6 weeks" not in sd and "Moyasar or Tap." not in sd)
 
+# G11 senior review 2: the money path, speed and stale text stay fixed
+sd = read("docs/system-design.md")
+perf = read("docs/architecture/performance-budget.md")
+threat = read("docs/architecture/threat-model.md")
+enum = api["/vendor/orders/{id}"]["patch"]["requestBody"]["content"]["application/json"]["schema"]["properties"]["status"]["enum"]
+check("G11 R2 the family API cannot complete an order", enum == ["shipped"], str(enum))
+check("G11 R2 threat L5 covers self-completion", re.search(r"^\| L5 \|", threat, re.M) is not None)
+check("G11 R1 ledger credits gross plus shipping", "(+gross + shipping" in sd)
+check("G11 R3 disputes hold money in ledger_holds", "ledger_holds" in sd and "minus active" in sd)
+check("G11 R4 every ledger write takes the vendor lock", "Ledger::append()" in sd and "Ledger::append()" in threat)
+check("G11 R5 chat poll answered before WordPress loads", "muplugins_loaded" in perf and "4 vCPU" in read("docs/decisions-needed.md"))
+check("G11 R6 cached pages are city-neutral", "## 2b." in perf and "S6b" in read("docs/seo.md"))
+check("G11 R7 VAT on commission tied to registration", "only while Nawl is VAT-registered" in sd and "## 3. VAT" in read("docs/decisions-needed.md"))
+check("G11 R8 OTP has a daily cap", "10 per day" in threat)
+tok = {t["name"]: t["value"]["light"] for t in json.load(open(os.path.join(ROOT, "brand/tokens.json")))["color"]["tokens"]}
+check("G11 R9 system design tokens match brand/tokens.json", all(tok[n] in sd for n in ["wool", "fuwwa", "ink", "surface"]) and "#C2552D" not in sd)
+old_urls = [u for u in ["/become-a-vendor", "`/vendor-dashboard`", "/store/{slug}", "/product/{slug}", "/shop`", "/stores`"] if u in sd]
+check("G11 R9 no old URLs in the system design", not old_urls, str(old_urls))
+for stale in ["DECIMAL(12,2)", "MVP (6 weeks)", "transfers outside the system", "one Saudi gateway (Moyasar or Tap)"]:
+    check(f"G11 R10 stale text gone: {stale}", stale not in sd)
+spec = __import__("importlib.util").util.spec_from_file_location("est", os.path.join(ROOT, "scripts/estimate.py"))
+est = __import__("importlib.util").util.module_from_spec(spec); spec.loader.exec_module(est)
+check("G11 R11 task 24 is in the launch version", 24 in est.LAUNCH)
+launch_h = round(sum(est.H[k] for k in est.LAUNCH) * 1.2)
+check("G11 R11 estimate.md shows the launch hours", f"| {launch_h:,} |" in read("docs/estimate.md"), str(launch_h))
+check("G11 R12 UI screens count matches the canvas", f"{len(boards)} screens" in read("docs/ui-screens.md"))
+
 fails = [r for r in results if not r[1]]
 for name, ok, detail in results:
     print(("PASS " if ok else "FAIL ") + name + (f"  ({detail})" if detail and not ok else ""))

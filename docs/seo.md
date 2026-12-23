@@ -12,6 +12,7 @@ How Nawl gets found in Google for Arabic searches like «معمول بيتي ا�
 | S4 | Indexable pages | Home, categories, products, family stores, city × category pages, guarantee, help and policy pages. |
 | S5 | Not indexed | Cart, checkout, account, chat, search results, filtered URLs with parameters (`?sort=`, `?price=`), private custom-offer products (ADR 0014), thank-you pages. `noindex,follow` plus excluded from sitemaps; cart and account also blocked in `robots.txt`. |
 | S6 | City pages | `/الرياض/معمول` is built only when at least **6 products** from families that deliver to that city exist; below that it is `noindex` so Google does not see thin pages. |
+| S6b | One page per URL | Category and home pages are city-neutral in their HTML (the city filter runs after load, performance budget 2b), so search engines and every buyer see the same page; city-specific content lives only on `/{city}/{category}`. |
 | S7 | Out of stock and pre-order | Page stays live (200) with `availability` OutOfStock or PreOrder and the "notify me" button. A deleted product returns 301 to its family store. A family on vacation stays indexed. |
 | S8 | Families' privacy | No home address, phone or exact pickup point in any page or schema; stores show the city only. No LocalBusiness schema for families. |
 | S9 | Images | WebP, max 1600 px, lazy below the fold, `alt` from the product name and what the photo shows (Arabic). The first product photo is preloaded as the LCP image. |

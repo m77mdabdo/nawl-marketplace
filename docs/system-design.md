@@ -14,15 +14,15 @@ Nawl (نَوْل) is a bilingual Arabic/English marketplace where home-based pro
 
 **Scope by phase**
 
-| Area | MVP (6 weeks) | Phase 2 |
+| Area | Launch version (docs/estimate.md) | After launch |
 | --- | --- | --- |
-| Vendors | Apply, document upload, admin approval, store page | Vendor staff accounts, store vacations |
-| Products | Vendor creates and edits products, admin moderation | Bulk import, variations templates |
-| Checkout | One cart and one payment across many vendors, split into sub-orders | Scheduled delivery slots |
-| Shipping | Per-vendor flat rate by city + local pickup | Courier API integration |
-| Money | Commission engine, vendor ledger, payout requests, refunds | Automatic bank transfers, ZATCA e-invoices for commission |
-| Trust | Product reviews, vendor rating | Disputes and returns center |
-| Discovery | Category and city filters, vendor directory, JSON-LD | Search by distance, featured vendors |
+| Families | Apply with documents (food documents per ADR 0018), decision within 48 hours, store page, vacation mode | Trusted-family publishing (task 46) |
+| Products | Create and edit from the phone, admin review, food label | Excel import and family coupons (task 41); stock alerts, pre-orders, price tiers (task 40) |
+| Checkout | One cart, one payment (mada, Apple Pay, cards through Moyasar), split per family | Tabby and Tamara (task 37) |
+| Shipping | Fee per city set by each family; families deliver themselves | Parcel types and pickup point (tasks 36, 41); courier links |
+| Money | Commission 15% plus VAT, ledger with holds, payouts, refunds | ZATCA integration phase when ZATCA notifies Nawl’s wave (task 39) |
+| Trust | Chat, custom offers, report a problem, disputes, reviews | Voice notes and dispute video (task 41) |
+| Discovery | Categories, delivers-to-city filter, search, SEO | Ads tracking and campaign tools (task 44) |
 
 **Success criteria for the MVP**
 
@@ -112,7 +112,7 @@ WooCommerce keeps owning products, orders and customers; custom tables (below, i
 
 - Product ownership = `wp_posts.post_author` (already indexed) + meta `_nawl_vendor_id` for fast joins in reports.
 - Orders: one parent order (what the customer pays) + one child order per vendor (`parent_id` = parent order). Child orders carry meta `_nawl_vendor_id`. All order access goes through `wc_get_order()` / `wc_get_orders()` so HPOS works; the plugin declares HPOS compatibility.
-- Money is stored as `DECIMAL(12,2)` in SAR and calculated in PHP as integer halalas (`nawl_to_halalas()`), never as floats. Phase 5 replaces this with integer minor units plus a currency code on every amount, because KWD, BHD and OMR use three decimals (ADR 0003 in docs/architecture/adr).
+- Money is stored as integer minor units (`BIGINT`, halalas for SAR) plus a `currency CHAR(3)` on every amount, and calculated with `Money::toMinor( amount, currency )`, never as floats; KWD, BHD and OMR use three decimals (ADR 0003). Money columns below are listed by name; each is `…_minor` plus `currency` in the schema.
 
 **Custom tables** (prefix `{$wpdb->prefix}nawl_`)
 
@@ -130,13 +130,14 @@ WooCommerce keeps owning products, orders and customers; custom tables (below, i
 | `consents` | `id, user_id (nullable), visitor_hash, statistics, ads, policy_version, created_at`; append-only, the latest row wins | `user_id, visitor_hash` |
 | `event_outbox` | `id, event_id, name, platform, order_id, payload_json (hashed ids only), status, attempts, sent_at` (server-side ad events, ads.md) | `UNIQUE (event_id, platform), (status, attempts)` |
 | `data_requests` | `id, user_id, type (access, correct, delete), status, due_at, handled_by, closed_at` (PDPL) | `(status, due_at)` |
+| `ledger_holds` | `id, vendor_id, ref_type, ref_id, amount_minor, currency, reason, created_at, released_at` (disputes hold money without editing the append-only ledger) | `(vendor_id, released_at), (ref_type, ref_id)` |
 
 **Kept in WooCommerce meta, not new tables:** food label (`_nawl_ingredients`, `_nawl_allergens`, `_nawl_best_before_days`, `_nawl_licence_ref`), pre-order (`_nawl_preorder_until`, `_nawl_ships_from`), quantity price tiers (`_nawl_price_tiers` as JSON in minor units), Nawl-funded or family-funded coupons (`shop_coupon` with `_nawl_vendor_id` and `_nawl_funded_by`), instalment orders (`_nawl_bnpl_provider`, `_nawl_bnpl_payment_id`), and campaign UTM on the parent order (`_nawl_utm`). Support conversations reuse `conversations` with `type = support`.
 
 **Integrity rules**
 
 - The ledger is append-only: no UPDATE or DELETE from code. Corrections are new `adjustment` rows with a reason.
-- Vendor balance = the last `balance_after` for that vendor; available balance = sum of rows with `available_at <= NOW()`.
+- Vendor balance = the last `balance_after` for that vendor; available balance = sum of rows with `available_at <= NOW()` minus active rows in `ledger_holds`. Every ledger write (sales, refunds, payouts, adjustments) goes through one `Ledger::append()` that locks the vendor row (`SELECT … FOR UPDATE` on `nawl_vendors`) inside a transaction, so two jobs finishing at the same moment cannot compute `balance_after` from the same stale row.
 - `payout_details_enc` (bank name, IBAN) is encrypted with `sodium_crypto_secretbox()` using a key defined in `wp-config.php` (`NAWL_ENC_KEY`), never stored in plain text and never sent in REST responses except masked (last 4).
 
 * **Phase 5 change (ADR 0003):** every money column above (`gross`, `shipping`, `commission`, `vat_on_commission`, `vendor_net`, `amount`, `balance_after`, `fee`, `free_over`) becomes `BIGINT …_minor` plus `currency CHAR(3)`; `nawl_to_halalas()` becomes `Money::toMinor( amount, currency )`. Extra indexes are listed in docs/architecture/performance-budget.md.
@@ -147,7 +148,7 @@ The money path is the heart of the system: one payment in, split per vendor, com
 
 **1. Vendor onboarding**
 
-1. Logged-in user opens `/become-a-vendor` and submits store name, city, phone, bio and documents (ID + freelance or commercial permit).
+1. A visitor reads `/join` (earnings calculator, documents needed) and registers at `/vendor/register` in 4 steps: account, store, bank account, review; documents per country (ADR 0018).
 2. Plugin creates a `vendors` row (`pending`) and stores files in `wp-content/uploads/nawl-private/` (blocked by `.htaccess` / Nginx rule, served only through a capability-checked download endpoint).
 3. Moderator approves or rejects with a note. Approval adds the `nawl_vendor` role, creates default shipping rows, and emails the vendor.
 
@@ -172,7 +173,7 @@ The money path is the heart of the system: one payment in, split per vendor, com
 **5. Commission and ledger**
 
 1. On child `processing`: write a `commissions` row as `pending` with rate = vendor override or global rate (default set in settings), commission and VAT on commission.
-2. On child `completed`: mark commission `earned`, and write two ledger rows: `sale_credit` (+gross) and `commission_debit` (−commission − VAT), both with `available_at` = completion time + hold days (setting, default 2 = the buyer’s 48-hour window to report a problem; an open dispute keeps the rows held until it is decided).
+2. On child `completed`: mark commission `earned`, and write two ledger rows: `sale_credit` (+gross + shipping: the family keeps shipping in full) and `commission_debit` (−commission − VAT), both with `available_at` = completion time + hold days (setting, default 2 = the buyer’s 48-hour window to report a problem; an open dispute keeps the money held until it is decided). The ledger stays append-only, so a dispute does not edit `available_at`: it writes a row in `ledger_holds` (`vendor_id`, `ref_type`, `ref_id`, `amount_minor`, `currency`, `created_at`, `released_at`), and available balance = available rows minus active holds. The decision releases the hold and writes any refund as a new row.
 3. Formula: `vendor_net = gross + shipping − commission − vat_on_commission`, rounded per line in halalas.
 
 **6. Refunds and cancellations**
@@ -184,7 +185,7 @@ The money path is the heart of the system: one payment in, split per vendor, com
 
 1. Vendor requests a payout up to their available balance (minimum set in settings).
 2. A `payout_debit` row is written immediately, so the same money cannot be requested twice.
-3. Admin approves, transfers outside the system, then marks it `paid` with the bank reference. A rejected payout writes a reversing `adjustment` row.
+3. Admin approves; the money is sent through the gateway's payout API (ADR 0004) and marked `paid` with the provider's reference when the provider confirms. Until that contract is signed (docs/decisions-needed.md), the sandbox records a manual transfer reference. A rejected payout writes a reversing `adjustment` row.
 
 **8. Reviews**
 
@@ -202,7 +203,7 @@ All marketplace endpoints live under `nawl/v1`; each route has a `permission_cal
 | GET, PATCH | `/vendor/me` | `nawl_vendor` | Read and update own store profile |
 | GET, PUT | `/vendor/shipping` | `nawl_vendor` | Own shipping rates by city |
 | GET | `/vendor/orders` | `nawl_vendor` | Own child orders, filter by status |
-| PATCH | `/vendor/orders/{id}` | `nawl_vendor` + owner | Move to `shipped` or `completed` only |
+| PATCH | `/vendor/orders/{id}` | `nawl_vendor` + owner | Move to `shipped` only; completion comes from the buyer or the 5-day timer, never from the family |
 | GET | `/vendor/ledger` | `nawl_vendor` | Own ledger rows, paginated |
 | GET | `/vendor/balance` | `nawl_vendor` | Total and available balance |
 | POST | `/vendor/payouts` | `nawl_vendor` | Request a payout |
@@ -232,7 +233,7 @@ Three decisions are fixed as working assumptions so the screens and the code can
 
 | Decision | Working assumption | Why | What it shapes |
 | --- | --- | --- | --- |
-| Payment at launch | mada, Apple Pay and Visa/Mastercard through one Saudi gateway (Moyasar or Tap), sandbox first | The methods Saudi buyers use most; one gateway keeps webhooks and reconciliation simple | Checkout, payment webhooks, task 15 |
+| Payment at launch | mada, Apple Pay and Visa/Mastercard through Moyasar (Tap as the second provider, ADR 0005); Tabby and Tamara after launch (ADR 0019); sandbox first | The methods Saudi buyers use most; one gateway keeps webhooks and reconciliation simple | Checkout, payment webhooks, task 15 |
 | Shipping | Each family ships herself (her own driver or a delivery app) and sets a fee per city; a carrier integration comes later | No carrier contract is needed for the MVP, and families already deliver this way | Per-vendor shipping, order statuses, vendor dashboard |
 | Vendor review time | A decision within 48 hours, shown to the applicant | The journey map shows waiting without a date as a drop-off point | Sign-up screens, moderation queue, notifications |
 
@@ -343,7 +344,7 @@ Every request path is checked for capability, ownership, nonce and input/output 
 
 - The platform’s commission is a service subject to 15% VAT, stored separately as `vat_on_commission`.
 - Saudi VAT registration is mandatory above SAR 375,000 of annual taxable supplies and optional from SAR 187,500 ([ZATCA](https://www.zatca.gov.sa/en/eServices/Pages/eServices_002.aspx)); many productive families sit below that, so product prices default to VAT-exempt per vendor, with a per-vendor “VAT registered” flag and VAT number for those above it.
-- ZATCA e-invoices (FATOORAH) for the platform’s commission invoices are Phase 2; confirm the setup with an accountant.
+- VAT on commission is charged only while Nawl is VAT-registered (a country setting). Once registered, ZATCA’s phase 1 (generation) applies from the first invoice: compliant electronic commission invoices, with a QR code on simplified invoices. Phase 2 (integration with ZATCA) follows when ZATCA notifies Nawl’s wave, at least 6 months ahead (task 39). Registration at launch is an owner decision (docs/decisions-needed.md); confirm with an accountant.
 
 ## Performance and scalability
 
@@ -366,22 +367,25 @@ A custom block theme (`nawl-theme`) with Arabic RTL as the default and English a
 
 | Page | URL | Audience | Main content |
 | --- | --- | --- | --- |
-| Home | `/` | Everyone | Categories, featured stores, newest products, “how it works” for families |
-| Shop | `/shop` | Customers | Filters by category, city, price, rating |
-| Store | `/store/{slug}` | Customers | Banner, bio, rating, shipping info, products |
-| Vendors directory | `/stores` | Customers | All approved stores with city filter |
-| Product | `/product/{slug}` | Customers | Gallery, price, vendor card, reviews |
-| Cart and checkout | `/cart`, `/checkout` | Customers | Items grouped by vendor, one shipping line per vendor |
-| Become a vendor | `/become-a-vendor` | Visitors | Benefits, steps, application form |
-| Vendor dashboard | `/vendor-dashboard` | Vendors | Overview, products, orders, earnings, payouts, store settings |
-| My account | `/my-account` | Customers | Orders (with sub-order status per vendor), reviews |
+| Home | `/` | Everyone | City-aware products, categories, families, the guarantee |
+| Category | `/c/{category}` | Buyers | Delivers-to-city filter, occasion, price, preparation time |
+| City page | `/{city}/{category}` | Buyers from search and ads | Products that deliver to that city (indexed from 6 products) |
+| Search | `/search` | Buyers | Families first, then products |
+| Family store | `/f/{slug}` | Buyers | Cover, story, verified badge, products |
+| Product | `/p/{slug}` | Buyers | Gallery, price, delivery to the buyer’s city, ask the family |
+| Cart and checkout | `/cart`, `/checkout` | Buyers | Items grouped by family, one shipping line per family |
+| Join | `/join` | Families | Earnings calculator, documents needed |
+| Family dashboard | `/vendor` | Families | Orders, products, messages, wallet, documents, settings |
+| My account | `/account` | Buyers | Orders with per-family tracking, addresses, favourites |
+
+Every route, with the screens that draw it: docs/sitemap.md.
 
 **Custom blocks** (`nawl/*`, apiVersion 3, dynamic with `render.php`): vendor card, vendor grid, store header, vendor products, shipping-by-city notice, earnings summary, orders table, payout request form.
 
 **Design direction**
 
 - Warm, handmade feel without looking like a template: cream backgrounds, one terracotta accent, deep green-black text, real photos of products, generous spacing.
-- Arabic-first type: IBM Plex Sans Arabic (UI) + a display face for headings; English falls back to IBM Plex Sans.
+- Arabic-first type: IBM Plex Sans Arabic for the interface, Reem Kufi for display headings, Montserrat only in the wordmark; English falls back to IBM Plex Sans.
 - Logical CSS properties only (`margin-inline-start`, `padding-inline`) so RTL and LTR need no separate stylesheet.
 - Mobile-first dashboard: bottom tab bar on phones, big touch targets (min 44 px), order status changed in one tap.
 - Motion respects `prefers-reduced-motion`; contrast meets WCAG AA.
@@ -390,16 +394,16 @@ A custom block theme (`nawl-theme`) with Arabic RTL as the default and English a
 
 | Token | Value | Use |
 | --- | --- | --- |
-| `base` | `#FBF7F0` | Page background |
-| `surface` | `#FFFFFF` | Cards |
-| `contrast` | `#1E2A24` | Text |
-| `accent` | `#C2552D` | Buttons, links, active states |
-| `muted` | `#6B6B63` | Secondary text |
-| `border` | `#E7DFD2` | Dividers, inputs |
-| `success` / `warning` / `danger` | `#2F7D4F` / `#B7791F` / `#B42318` | Order and payout statuses |
-| Font sizes | 14 / 16 / 20 / 28 / 40 px (fluid) | Small, body, h3, h2, h1 |
-| Radius | 6 px controls, 12 px cards |  |
-| Spacing scale | 4 / 8 / 12 / 16 / 24 / 32 / 48 / 64 px |  |
+| `wool` | `#F6F1E7` | Page background |
+| `surface` | `#FFFDF8` | Cards, sheets, inputs |
+| `sand` | `#E8DECB` | Quiet fills, chips, skeletons |
+| `border` / `border-strong` | `#D9CDB6` / `#857561` | Hairlines / input and button outlines (3:1) |
+| `ink` / `ink-muted` | `#2B2622` / `#6B6158` | Text / secondary text |
+| `fuwwa` / `fuwwa-strong` | `#9E4F36` / `#84402B` | The one accent: primary action / hover |
+| `olive`, `nila` | `#5E6546`, `#3A4A68` | Badges / links and focus ring |
+| `success` / `warning` / `danger` | `#4A6636` / `#8A5E0F` / `#A3322A` | Statuses, always with words |
+
+The source of truth is brand/tokens.json (light and dark values, type scale, spacing, radius); `theme.json` is generated from it.
 
 ## Testing, quality and DevOps
 
@@ -432,7 +436,7 @@ Nothing is called done until its tests run green in CI and the output is shown; 
 
 ## Task backlog
 
-46 tasks (25 to 34 from the PWA decision and Phase 5; 35 to 46 from the design review, the simulated walkthroughs and ADRs 0014 to 0020). The Week column is the order of work, not a calendar: the estimate is about 1,640 hours, and the launch version about 1,100 hours, roughly 18 weeks with two developers (docs/estimate.md); the money path (tasks 9 to 13) is the critical part, so tasks 1 to 11 and the notification service (task 20) are P0 and must finish by the end of week 4. Payment webhooks (task 22) are P0 in week 5.
+46 tasks (25 to 34 from the PWA decision and Phase 5; 35 to 46 from the design review, the simulated walkthroughs and ADRs 0014 to 0020). The Week column is the order of work, not a calendar: the estimate is about 1,640 hours, and the launch version about 1,140 hours (34 tasks, task 24 included), roughly 19 weeks with two developers or 38 alone (docs/estimate.md); the money path (tasks 9 to 13) is the critical part, so tasks 1 to 11 and the notification service (task 20) are P0 and must finish by the end of week 4. Payment webhooks (task 22) are P0 in week 5.
 
 | # | Task | Priority | Status | Depends on | Week |
 | --- | --- | --- | --- | --- | --- |
@@ -502,7 +506,7 @@ Nothing is called done until its tests run green in CI and the output is shown; 
   **Goal:** onboarding flow 1. **Files:** `src/Vendors/VendorRepository.php`, `src/Vendors/ApplicationController.php`, `src/Vendors/Documents.php`, `src/Admin/VendorsListTable.php`, `blocks/vendor-apply/`. **Requirements:** REST `POST /vendor/apply`, private document storage, rate limit, admin list with approve/reject/suspend + note, role switch on approval. **Acceptance:** a user applies, admin approves, user becomes vendor and gets an email; documents not reachable by direct URL. **Tests:** apply validation errors, duplicate application blocked, non-admin cannot approve, document URL returns 403.
 - 6\. Store page and vendors directory
 
-  **Goal:** public `/store/{slug}` and `/stores`. **Files:** `src/Frontend/StoreRewrite.php`, `blocks/store-header/`, `blocks/vendor-grid/`, `blocks/vendor-card/`, `templates/store.html`. **Requirements:** rewrite rule + query var, only approved vendors visible, city filter, pagination, primed vendor data (no N+1). **Acceptance:** suspended store returns 404; directory query count stays flat from 10 to 50 vendors. **Tests:** rewrite resolves slug, 404 for pending/suspended, `GET /vendors` filters.
+  **Goal:** public family store pages at `/f/{slug}` and the families list (`GET /vendors`, shown in search). **Files:** `src/Frontend/StoreRewrite.php`, `blocks/store-header/`, `blocks/vendor-grid/`, `blocks/vendor-card/`, `templates/store.html`. **Requirements:** rewrite rule + query var, only approved vendors visible, city filter, pagination, primed vendor data (no N+1). **Acceptance:** suspended store returns 404; directory query count stays flat from 10 to 50 vendors. **Tests:** rewrite resolves slug, 404 for pending/suspended, `GET /vendors` filters.
 - 7\. Vendor product management
 
   **Goal:** vendors manage their own products from the dashboard. **Files:** `src/Products/VendorProductGuard.php`, `src/Products/Moderation.php`, `src/Dashboard/ProductsView.php`. **Requirements:** create/edit via `wc/v3/products` restricted to own products, new products `pending`, moderation queue for staff, image upload limits. **Acceptance:** vendor sees only own products; cannot publish without review; cannot edit another vendor’s product by changing the ID. **Tests:** REST ownership 403s, pending on create, moderator publish.
@@ -552,7 +556,7 @@ The biggest risk is the order split and money logic; it is built and tested befo
 | Order split breaks with a WooCommerce update | Wrong vendor orders | Only public WC APIs, integration tests in CI against latest WC, pin WC version in production |
 | Rounding errors in commissions | Money mismatch | Integer halalas, per-line rounding rule, nightly ledger integrity check |
 | Double payouts | Money loss | Debit on request, transaction + row lock, parallel-request test |
-| Scope creep (launch version is about 1,100 hours, docs/estimate.md) | Late demo | Phase 2 list is frozen; P1 tasks drop before P0 tasks slip |
+| Scope creep (launch version is about 1,140 hours, docs/estimate.md) | Late demo | Phase 2 list is frozen; P1 tasks drop before P0 tasks slip |
 | Vendors find the dashboard hard on phones | Low adoption | Mobile-first design, test with 2–3 real families before launch |
 
 **Open decisions**

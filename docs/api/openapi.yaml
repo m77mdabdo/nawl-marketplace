@@ -460,7 +460,7 @@ paths:
     patch:
       tags:
       - Vendor
-      summary: Mark shipped or completed
+      summary: Mark shipped. Completion comes from the buyer or the 5-day timer, never from the family
       description: 'Access: nawl_vendor + owner.'
       responses:
         '200':
@@ -494,7 +494,6 @@ paths:
                   type: string
                   enum:
                   - shipped
-                  - completed
                 tracking_number:
                   type: string
   /vendor/ledger:

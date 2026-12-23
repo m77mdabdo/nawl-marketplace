@@ -15,7 +15,7 @@ Requirement: servers, database, file storage and backups inside Saudi Arabia (PD
 | AWS | Saudi Arabia | Announced for December 2026 | Widest service list | Confirm it is open and which services it has before choosing |
 | Hostinger VPS (the current server) | None: VPS locations are in Europe and Asia, not Saudi Arabia | Live | Cheap, already in use | Does not meet the requirement: **staging with fake data only** |
 
-**Recommendation:** shortlist Oracle Cloud Riyadh and Google Cloud Dammam (both live today), ask each for a quote for: 2 vCPU / 8 GB app server, managed MySQL 8, Redis, 200 GB object storage, backups in the Kingdom. Keep Hostinger for staging. Decide when the two quotes are in.
+**Recommendation:** shortlist Oracle Cloud Riyadh and Google Cloud Dammam (both live today), ask each for a quote for: 4 vCPU / 8 GB app server (chat polling needs the headroom until load tests say otherwise, performance budget section 4), managed MySQL 8, Redis, 200 GB object storage, backups in the Kingdom. Keep Hostinger for staging. Decide when the two quotes are in.
 
 **Owner's decision:** ☐ Oracle ☐ Google ☐ other: ______ · date: ______
 
@@ -39,7 +39,18 @@ Requirement: a licensed provider holds and moves the money; Nawl's ledger decide
 
 **Owner's decision:** ☐ A ☐ other: ______ · date: ______
 
-When both are decided, set ADR 0004 and ADR 0010 to **Accepted** with the chosen provider.
+## 3. VAT registration of Nawl at launch
+
+Nawl charges 15% commission. If Nawl is VAT-registered, it adds 15% VAT on that commission and must issue compliant electronic commission invoices from the first one (ZATCA phase 1); if it is not, it must not add VAT. Registration is mandatory above SAR 375,000 of taxable supplies a year and optional from SAR 187,500.
+
+| Option | Effect on families | Effect on the build |
+|---|---|---|
+| A. Registered from launch | Keep 82.75 SAR of a 100 SAR sale | ZATCA phase 1 invoices at launch (part of task 39 moves into the launch version) |
+| B. Not registered until the threshold | Keep 85.00 SAR of a 100 SAR sale | VAT switch off in the country settings; screens show commission without VAT |
+
+**Owner's decision:** ☐ A ☐ B · date: ______ (confirm with an accountant)
+
+When these are decided, set ADR 0004 and ADR 0010 to **Accepted** with the chosen provider.
 
 ## Sources
 

@@ -65,6 +65,7 @@ docs/
   sitemap.md           pages and routes for buyer, family dashboard and admin
   ui-screens.md        wireframes, screens, states, components and microcopy
   review.md            design review of phases 1 to 5: findings and fixes
+  review-2.md          senior review 2: speed, quality and fit; 12 findings, 2 critical in the money path
   simulated-test.md    walkthrough of the prototype as 10 fictional home businesses
   simulated-test-100.md  rule-based run with 100 fictional businesses (script: scripts/sim100.py)
   ads.md               ads readiness: events, server-side conversions, consent, UTM, creative rules
