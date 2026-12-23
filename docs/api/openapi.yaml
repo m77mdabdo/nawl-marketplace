@@ -1400,6 +1400,224 @@ paths:
       responses:
         '204':
           description: Removed
+  /vendor/documents:
+    get:
+      tags:
+      - Vendor onboarding
+      summary: My documents with status and expiry (ADR 0018)
+      description: 'Access: nawl_vendor + owner.'
+      responses:
+        '200':
+          description: Documents
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/VendorDocument'
+        '400': *id002
+        '401': *id003
+        '403': *id004
+    post:
+      tags:
+      - Vendor onboarding
+      summary: 'Upload a document: health certificate, family or freelance licence, food licence'
+      description: 'Access: nawl_vendor + owner.'
+      responses:
+        '201':
+          description: Uploaded; waits for review
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/VendorDocument'
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '429': *id001
+        '413':
+          description: File too large
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              required:
+              - type
+              - file
+              - expires_at
+              properties:
+                type:
+                  type: string
+                  enum:
+                  - health_certificate
+                  - productive_family
+                  - freelance
+                  - food_licence
+                person_name:
+                  type: string
+                number:
+                  type: string
+                  description: Stored hashed; shown masked
+                expires_at:
+                  type: string
+                  format: date
+                file:
+                  type: string
+                  format: binary
+                  description: jpg, png, webp or pdf, at most 5 MB
+  /vendor/documents/{id}/file:
+    get:
+      tags:
+      - Vendor onboarding
+      summary: Download my document through a short-lived signed link (never a public URL)
+      description: 'Access: nawl_vendor + owner, or moderator (logged).'
+      responses:
+        '302':
+          description: Redirect to a signed URL valid 5 minutes
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+  /me/stock-alerts:
+    get:
+      tags:
+      - Account
+      summary: My back-in-stock alerts
+      description: 'Access: signed-in buyer.'
+      responses:
+        '200':
+          description: Alerts
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object
+                  properties:
+                    product_id:
+                      type: integer
+                    channels:
+                      type: array
+                      items:
+                        type: string
+                    created_at:
+                      type: string
+                      format: date-time
+        '400': *id002
+        '401': *id003
+        '403': *id004
+  /me/stock-alerts/{product_id}:
+    delete:
+      tags:
+      - Account
+      summary: Stop a back-in-stock alert
+      description: 'Access: signed-in buyer + owner.'
+      responses:
+        '204':
+          description: Stopped
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+      parameters:
+      - name: product_id
+        in: path
+        required: true
+        schema:
+          type: integer
+  /me/repeat-reminders:
+    get:
+      tags:
+      - Account
+      summary: My repeat-order reminders
+      description: 'Access: signed-in buyer.'
+      responses:
+        '200':
+          description: Reminders
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object
+                  properties:
+                    id:
+                      type: integer
+                    source_order_id:
+                      type: integer
+                    every:
+                      type: string
+                      enum:
+                      - week
+                      - two_weeks
+                      - month
+                    next_at:
+                      type: string
+                      format: date-time
+        '400': *id002
+        '401': *id003
+        '403': *id004
+  /me/repeat-reminders/{id}:
+    delete:
+      tags:
+      - Account
+      summary: Stop a repeat reminder
+      description: 'Access: signed-in buyer + owner.'
+      responses:
+        '204':
+          description: Stopped
+        '400': *id002
+        '401': *id003
+        '403': *id004
+        '404': *id005
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+  /consent:
+    post:
+      tags:
+      - Account
+      summary: Record the cookie choice (statistics, ads); off by default
+      description: 'Access: anyone (visitor hash or signed-in user).'
+      responses:
+        '204':
+          description: Saved, append-only
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '429': *id001
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - statistics
+              - ads
+              - policy_version
+              properties:
+                statistics:
+                  type: boolean
+                ads:
+                  type: boolean
+                policy_version:
+                  type: string
+                  example: 2027-01
+      security: []
   /vendor/coupons:
     get:
       tags:
@@ -2027,6 +2245,35 @@ components:
         created_at:
           type: string
           format: date-time
+    VendorDocument:
+      type: object
+      properties:
+        id:
+          type: integer
+        type:
+          type: string
+          enum:
+          - health_certificate
+          - productive_family
+          - freelance
+          - food_licence
+        person_name:
+          type: string
+        number_masked:
+          type: string
+          example: ••••4471
+        status:
+          type: string
+          enum:
+          - pending
+          - approved
+          - rejected
+          - expired
+        expires_at:
+          type: string
+          format: date
+        note:
+          type: string
     Coupon:
       type: object
       properties:

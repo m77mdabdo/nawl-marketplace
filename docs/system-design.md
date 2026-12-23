@@ -106,7 +106,7 @@ Each module registers its own hooks from one `register()` method, so modules can
 
 ## Data model
 
-WooCommerce keeps owning products, orders and customers; six core custom tables hold everything marketplace-specific (the chat, notification and webhook tables are listed under Messaging, notifications and webhooks), created with `dbDelta()` and versioned by the option `nawl_db_version`.
+WooCommerce keeps owning products, orders and customers; custom tables (below, including the rows added for ADRs 0016 to 0019) hold everything marketplace-specific (the chat, notification and webhook tables are listed under Messaging, notifications and webhooks), created with `dbDelta()` and versioned by the option `nawl_db_version`.
 
 **Reuse of WooCommerce data**
 
@@ -124,6 +124,14 @@ WooCommerce keeps owning products, orders and customers; six core custom tables 
 | `ledger` | `id`, `vendor_id`, `entry_type` (sale\_credit, commission\_debit, refund\_debit, payout\_debit, adjustment), `amount` (signed), `balance_after`, `ref_type`, `ref_id`, `available_at`, `created_by`, `created_at` | (`vendor_id`, `id`), (`ref_type`, `ref_id`), `available_at` |
 | `payouts` | `id`, `vendor_id`, `amount`, `status` (requested, approved, paid, rejected), `method`, `transfer_ref`, `admin_note`, `requested_at`, `processed_by`, `processed_at` | (`vendor_id`, `status`), `status` |
 | `vendor_shipping` | `id`, `vendor_id`, `city`, `fee`, `free_over`, `delivery_days`, `pickup_enabled` | UNIQUE (`vendor_id`, `city`) |
+| `vendor_docs` (added, ADR 0018) | `country, person_name, doc_number_hash, issuer, issued_at, expires_at, reminded_at` | `(status, expires_at)` for the daily expiry job |
+| `stock_alerts` | `id, product_id, user_id, channel, created_at, sent_at` | `UNIQUE (product_id, user_id), (product_id, sent_at)` |
+| `repeat_reminders` | `id, user_id, source_order_id, every_days, next_at, status` (never charges; one tap re-creates the cart) | `(status, next_at), user_id` |
+| `consents` | `id, user_id (nullable), visitor_hash, statistics, ads, policy_version, created_at`; append-only, the latest row wins | `user_id, visitor_hash` |
+| `event_outbox` | `id, event_id, name, platform, order_id, payload_json (hashed ids only), status, attempts, sent_at` (server-side ad events, ads.md) | `UNIQUE (event_id, platform), (status, attempts)` |
+| `data_requests` | `id, user_id, type (access, correct, delete), status, due_at, handled_by, closed_at` (PDPL) | `(status, due_at)` |
+
+**Kept in WooCommerce meta, not new tables:** food label (`_nawl_ingredients`, `_nawl_allergens`, `_nawl_best_before_days`, `_nawl_licence_ref`), pre-order (`_nawl_preorder_until`, `_nawl_ships_from`), quantity price tiers (`_nawl_price_tiers` as JSON in minor units), Nawl-funded or family-funded coupons (`shop_coupon` with `_nawl_vendor_id` and `_nawl_funded_by`), instalment orders (`_nawl_bnpl_provider`, `_nawl_bnpl_payment_id`), and campaign UTM on the parent order (`_nawl_utm`). Support conversations reuse `conversations` with `type = support`.
 
 **Integrity rules**
 

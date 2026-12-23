@@ -123,6 +123,20 @@ if CANVAS:
 else:
     check("G4 canvas folder given", False, "pass the canvas project folder")
 
+# G5 data model and G6 API: every new feature has its storage and its endpoint
+sd = read("docs/system-design.md")
+for t in ["stock_alerts", "repeat_reminders", "consents", "event_outbox", "data_requests", "expires_at", "_nawl_allergens", "_nawl_bnpl_provider", "_nawl_price_tiers", "_nawl_preorder_until", "_nawl_utm"]:
+    check(f"G5 data model has {t}", f"`{t}`" in sd or f"{t}," in sd or f" {t}" in sd)
+import yaml
+api = yaml.safe_load(read("docs/api/openapi.yaml"))["paths"]
+for path, method in [("/vendor/documents", "post"), ("/vendor/documents/{id}/file", "get"), ("/me/stock-alerts", "get"),
+                     ("/products/{id}/stock-alerts", "post"), ("/me/repeat-reminders", "get"), ("/consent", "post"),
+                     ("/checkout/instalments/{provider}", "post")]:
+    check(f"G6 API has {method.upper()} {path}", path in api and method in api[path])
+doc_post = api.get("/vendor/documents", {}).get("post", {})
+req = doc_post.get("requestBody", {}).get("content", {}).get("multipart/form-data", {}).get("schema", {}).get("required", [])
+check("G6 document upload requires an expiry date", "expires_at" in req)
+
 fails = [r for r in results if not r[1]]
 for name, ok, detail in results:
     print(("PASS " if ok else "FAIL ") + name + (f"  ({detail})" if detail and not ok else ""))
