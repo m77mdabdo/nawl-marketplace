@@ -32,7 +32,7 @@ Screens use real photography from Unsplash (free licence), colour-graded to the 
 | 9 | Chat | Family header with verified badge and reply time; product context; progress photo; custom offer card with expiry and "Accept and pay"; masked-number notice; read receipts; typing indicator; quick replies; "+" opens a custom request | [buyer-09-chat](../design/screens/buyer-09-chat.jpg) |
 | 10 | Notifications | New and earlier, mark all as read | [buyer-10-notifications](../design/screens/buyer-10-notifications.jpg) |
 | 11 | Notification settings | Per event: in-app, WhatsApp, email; browser push later; security messages always on | [buyer-11-notification-settings](../design/screens/buyer-11-notification-settings.jpg) |
-| 12 | Login with OTP | 4-digit code, resend timer, change number, email fallback | [buyer-12-login-otp](../design/screens/buyer-12-login-otp.jpg) |
+| 12 | Login with OTP | 6-digit code (one-time-code autofill), resend timer, change number, email fallback | [buyer-12-login-otp](../design/screens/buyer-12-login-otp.jpg) |
 | 13 | Account | Every row opens its screen: orders, favourites, addresses, notifications, guarantee, help, privacy; sign out; delete account | [buyer-13-account](../design/screens/buyer-13-account.jpg) |
 | 14 | Empty cart | Points to families that ship to the buyer's city | [buyer-14-empty-cart](../design/screens/buyer-14-empty-cart.jpg) |
 | 15 | 404 | Same layout for server error and maintenance | [buyer-15-not-found](../design/screens/buyer-15-not-found.jpg) |

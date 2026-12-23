@@ -7,6 +7,7 @@
 
 - Nawl's commission is **15%** of the price of the products in a child order. Shipping is not commissioned.
 - VAT on the commission (15% in Saudi Arabia, from the `Country` configuration) is added on top and deducted with it, so a family keeps **82.75%** of the product price plus all of its shipping fee.
+- VAT on the commission applies only while Nawl is VAT-registered: `vat.platform_registered` in the country configuration, switched in admin (Commission and VAT). Switched off, the family keeps **85%** of the product price and no tax invoice is issued for the commission. Both cases are covered by `scripts/check_commission.py`.
 - Family discount codes reduce the product price first; commission is charged on the price after the discount. Nawl-wide campaigns are paid by Nawl and do not reduce the family's share.
 - Custom offers use the same rule on the offer price.
 - Rounding: each amount is rounded to the halala, half up, in integer minor units (ADR 0003).

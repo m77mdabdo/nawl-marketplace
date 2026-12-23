@@ -38,7 +38,8 @@ return [
     'code'            => 'SA',
     'currency'        => 'SAR',
     'minor_digits'    => 2,
-    'vat'             => [ 'standard' => 1500, 'basis_points' => true, 'vendor_threshold_minor' => 37500000 ],
+    'vat'             => [ 'standard' => 1500, 'basis_points' => true, 'vendor_threshold_minor' => 37500000,
+                           'platform_registered' => true ],  // admin switch; false = commission without VAT, no e-invoice
     'digits'          => 'arab',              // arab (١٢٣) or latn (123)
     'phone_prefixes'  => [ '+966' ],
     'cities'          => 'config/cities/sa.json',

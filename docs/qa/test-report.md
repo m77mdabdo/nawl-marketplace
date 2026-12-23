@@ -29,6 +29,7 @@ Evidence: [evidence/](evidence/). Scripts: [qa/](../../qa/).
 | D7 | Minor (copy) | Admin commission, admin payouts | Internal references "(ADR 0004)" and "(ADR 0011)" shown to staff | **Fixed** |
 | D8 | Info | Every page with photos | Prototype photos are 1,600 px wide for cards shown at 150 px | **Not a product defect**: with the budget's rule (resize every upload, `srcset`), every page passes. The build must keep Lighthouse CI with `budget.json` (performance budget section 5) |
 | D9 | Minor | Nawl Guarantee | "Back" always returns to the product page, even when opened from checkout or the account (S019) | **Accepted** for the prototype (fixed links); in the build, "back" uses the browser history. Tracked in the test plan's coverage ledger for the build |
+| D10 | Major | Sign-in | The sign-in screen asked for a 4-digit code while forgot-password, registration and bank change asked for 6 (found in senior review 2) | **Fixed**: 6 digits everywhere, one-time-code autofill; check G12 guards it; S011 and axe pass again |
 
 ## Triaged and closed as not defects
 

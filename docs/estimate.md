@@ -26,6 +26,18 @@ Tasks 35–46 (from the design review and the walkthroughs) add 448 hours of the
 
 **Important:** the backlog's "Week" column (1–7) is the order of work, not a calendar. Seven weeks is not realistic for this scope; the launch version needs about 19 weeks with two developers, or about 38 weeks alone.
 
+## Release plan
+
+The owner's goals (a custom codebase for the portfolio, and a marketplace families use) are met in stages, each one usable on its own. Cutting scope saves little: the money core, onboarding and the guarantee cannot be cut.
+
+| Release | What | Tasks | Hours | With 20% | One developer | Two developers |
+|---|---|---|---|---|---|---|
+| 1. Pilot | Riyadh only, invited families, the full money path, chat, disputes, food documents | 30 | 844 | 1,013 | 34 weeks | 17 weeks |
+| 2. Public launch | Reviews, SEO, installable app (PWA), custom orders | 4 | 108 | 130 | 4 weeks | 2 weeks |
+| 3. After launch | Instalments, ZATCA integration, ads, the rest | 12 | 416 | 499 | 17 weeks | 8 weeks |
+
+Release 1 costs 75,975 to 192,470 SAR at the rates below. The pilot keeps every P0 task; the four tasks it leaves for release 2 are P1, and their screens stay hidden until then. If Nawl is VAT-registered for the pilot, the first part of task 39 (compliant commission invoices with a QR code) moves into release 1. The one lever that halves the time is a second developer; with one developer, release 1 is about 34 weeks.
+
 ## Cost
 
 Three rates, from public figures for Saudi Arabia (1 USD = 3.75 SAR):

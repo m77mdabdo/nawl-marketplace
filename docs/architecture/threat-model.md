@@ -61,7 +61,7 @@ Every arrow that crosses a boundary is validated on the receiving side. Nothing 
 
 | # | STRIDE | Threat | Risk | Mitigation | Test |
 |---|---|---|---|---|---|
-| A1 | Spoofing | OTP brute force on a phone number | H | Code expires in 5 min, 5 tries per code, 5 sends per number per hour **and 10 per day**, 15 wrong tries in 24 h lock the number for 24 h, per-IP limit; lock and alert on spikes. With 4 digits and no daily cap, an attacker could make about 600 guesses a day (6% of the 10,000 codes); 6 digits are recommended (owner decision, review-2.md) | Integration test: 6th try rejected, new code needed |
+| A1 | Spoofing | OTP brute force on a phone number | H | 6-digit code, expires in 5 min, 5 tries per code, 5 sends per number per hour **and 10 per day**, 15 wrong tries in 24 h lock the number for 24 h, per-IP limit; lock and alert on spikes. At most 15 wrong guesses a day reach a number before the lock, 0.0015% of the 1,000,000 codes (review-2.md R8) | Integration test: 6th try rejected, new code needed |
 | A2 | Spoofing | SMS/WhatsApp pumping (attacker triggers paid OTP messages to premium numbers) | M | Send OTP only to allowed country codes (+966 at launch), CAPTCHA after 3 sends per IP, daily cost alarm | Unit test on country allow-list |
 | A3 | Spoofing | Account enumeration from login or reset messages | L | Same message whether the number exists or not | Snapshot test of responses |
 | A4 | Elevation | Session theft via XSS | H | All output escaped, CSP header (`default-src 'self'` + only the third-party domains in performance budget 2a; ad domains only on storefront pages), `HttpOnly` + `Secure` + `SameSite=Lax` cookies | PHPCS escaping sniffs; CSP checked in E2E |

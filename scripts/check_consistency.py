@@ -219,6 +219,27 @@ launch_h = round(sum(est.H[k] for k in est.LAUNCH) * 1.2)
 check("G11 R11 estimate.md shows the launch hours", f"| {launch_h:,} |" in read("docs/estimate.md"), str(launch_h))
 check("G11 R12 UI screens count matches the canvas", f"{len(boards)} screens" in read("docs/ui-screens.md"))
 
+# G12 owner decisions taken with the recommended option
+otp_screens = {}
+for f in sorted(os.listdir(CANVAS)):
+    if not f.endswith(".dc.html"):
+        continue
+    h = open(os.path.join(CANVAS, f), encoding="utf-8").read()
+    for grp in re.findall(r'role="group" aria-label="رمز التحقق">(.*?)</div>', h, re.S):
+        otp_screens[f] = len(re.findall(r"<span|<input", grp))
+check("G12 every verification code has 6 boxes", otp_screens and set(otp_screens.values()) == {6}, str(otp_screens))
+check("G12 no screen promises a 4-digit code", not any(re.search(r"رمز[ًا]* من ٤ أرقام", open(os.path.join(CANVAS, f), encoding="utf-8").read()) for f in os.listdir(CANVAS) if f.endswith(".dc.html")))
+check("G12 threat model A1 says 6 digits", "6-digit code" in threat)
+acom = open(os.path.join(CANVAS, "ACommission.dc.html"), encoding="utf-8").read()
+check("G12 admin has the VAT registration switch", 'role="switch"' in acom and "مسجّلة في ضريبة القيمة المضافة" in acom)
+check("G12 country config has platform_registered", "'platform_registered'" in read("docs/architecture/multi-country.md"))
+check("G12 commission check covers the unregistered case", "platform_vat_registered=False" in read("scripts/check_commission.py"))
+pilot = sorted(set(est.LAUNCH) - set(est.PILOT_DEFER))
+check("G12 pilot keeps every P0 task", all(k in pilot for k, v in est.PRIO.items() if v == "P0"))
+ph = round(sum(est.H[k] for k in pilot) * 1.2)
+check("G12 estimate shows the pilot hours", f"| {len(pilot)} | {sum(est.H[k] for k in pilot):,} | {ph:,} |" in read("docs/estimate.md"))
+check("G12 review-2 has no open owner decision", "owner decision**" not in read("docs/review-2.md") and "Partly fixed" not in read("docs/review-2.md"))
+
 fails = [r for r in results if not r[1]]
 for name, ok, detail in results:
     print(("PASS " if ok else "FAIL ") + name + (f"  ({detail})" if detail and not ok else ""))

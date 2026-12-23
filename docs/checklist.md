@@ -35,6 +35,8 @@ Status: **Done** (evidence linked) · **Planned** (backlog task that does it) ·
 | B5 | Money tests first: split, commission, ledger, parallel payouts | Planned | tasks 9, 10, 13, 27 |
 | B6 | Payment, Tabby and Tamara in sandbox only until contracts are signed | Planned | tasks 15, 22, 37 |
 | B7 | Definition of done (below) agreed | Done | this page |
+| B8 | Release 1 is a pilot in Riyadh with invited families: 30 tasks, every P0 task included | Done | [estimate.md](estimate.md) (release plan) |
+| B9 | Senior review 2: 12 findings fixed, checked by G11 and G12 | Done | [review-2.md](review-2.md) |
 
 ## C. Before a real launch (not blocking the code)
 

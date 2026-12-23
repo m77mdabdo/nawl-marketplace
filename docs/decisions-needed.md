@@ -48,7 +48,7 @@ Nawl charges 15% commission. If Nawl is VAT-registered, it adds 15% VAT on that 
 | A. Registered from launch | Keep 82.75 SAR of a 100 SAR sale | ZATCA phase 1 invoices at launch (part of task 39 moves into the launch version) |
 | B. Not registered until the threshold | Keep 85.00 SAR of a 100 SAR sale | VAT switch off in the country settings; screens show commission without VAT |
 
-**Owner's decision:** ☐ A ☐ B · date: ______ (confirm with an accountant)
+**Built as a switch** (`vat.platform_registered`, admin → Commission and VAT), **on (A) by default**, so either answer needs no rework. Still to do: confirm with an accountant before the pilot, then set the switch.
 
 When these are decided, set ADR 0004 and ADR 0010 to **Accepted** with the chosen provider.
 
