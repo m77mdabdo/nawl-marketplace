@@ -176,6 +176,22 @@ for sc in sorted(os.listdir(os.path.join(ROOT, "scripts"))):
     if sc.endswith(".py") and not sc.startswith("sim"):
         check(f"G8 CI runs {sc}", f"scripts/{sc}" in wf)
 
+# G10 phase 6 checklist: evidence exists, counts match the repo, stale text gone
+cl = read("docs/checklist.md")
+links = re.findall(r"\]\(([^)#\s]+)", cl)
+missing = [l for l in links if not l.startswith("http") and not os.path.exists(os.path.normpath(os.path.join(ROOT, "docs", l)))]
+check("G10 every checklist link exists", not missing, str(missing))
+adrs = sorted(glob.glob(os.path.join(ROOT, "docs/architecture/adr/0*.md")))
+proposed = [a for a in adrs if "**Status:** Proposed" in open(a, encoding="utf-8").read()]
+m = re.search(r"(\d+) ADRs: (\d+) accepted, (\d+) waiting", cl)
+check("G10 checklist ADR counts match the ADR files", bool(m) and (int(m.group(1)), int(m.group(3))) == (len(adrs), len(proposed)) and int(m.group(2)) == len(adrs) - len(proposed), m.group(0) if m else "no count")
+m = re.search(r"REST API \((\d+) paths", cl)
+check("G10 checklist API path count matches openapi.yaml", bool(m) and int(m.group(1)) == len(api), f"{m.group(1) if m else '?'} vs {len(api)}")
+boards = json.load(open(os.path.join(CANVAS, "canvas.json"), encoding="utf-8"))["boards"]
+check("G10 checklist screen count matches the canvas", f"{len(boards)} screens" in cl, str(len(boards)))
+check("G10 every waiting ADR has a launch item", all(f"ADR {os.path.basename(a)[:4]}" in cl for a in proposed))
+check("G10 system design has no stale 6-week plan", "over 6 weeks" not in sd and "Moyasar or Tap." not in sd)
+
 fails = [r for r in results if not r[1]]
 for name, ok, detail in results:
     print(("PASS " if ok else "FAIL ") + name + (f"  ({detail})" if detail and not ok else ""))

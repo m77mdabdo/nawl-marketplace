@@ -9,7 +9,7 @@ Nawl is an Arabic-first, multi-vendor marketplace where home-based producers (ا
 
 It is built on **WordPress + WooCommerce** with a custom plugin (`nawl-core`) and a block theme (`nawl-theme`), with no third-party marketplace plugin. The project is designed end to end before any code is written: brand, visual identity, user journeys, screens, threat model and architecture.
 
-> Status: **design phase**. The code starts after phase 6.
+> Status: **design complete** ([checklist](docs/checklist.md)). The build (phase 7) starts in sandbox mode.
 
 ## Roadmap
 
@@ -20,8 +20,8 @@ It is built on **WordPress + WooCommerce** with a custom plugin (`nawl-core`) an
 | 3 | User journeys | ✅ Done (launch decisions set) | [docs/user-journeys.md](docs/user-journeys.md) |
 | 4 | Sitemap, wireframes, UI screens | ✅ Done | [docs/sitemap.md](docs/sitemap.md), [docs/ui-screens.md](docs/ui-screens.md), [docs/review.md](docs/review.md) |
 | 5 | Threat model, performance budget, ADRs, multi-country architecture | ✅ Done (2 decisions wait for quotes: [decisions-needed.md](docs/decisions-needed.md)) | [docs/architecture/](docs/architecture/) |
-| 6 | Final review checklist | 🔄 Next | docs/checklist.md |
-| 7 | Build: plugin + theme, tests, CI | ⏳ | src/ |
+| 6 | Final review checklist | ✅ Done: ready to build in sandbox | [docs/checklist.md](docs/checklist.md) |
+| 7 | Build: plugin + theme, tests, CI | 🔄 Next | src/ |
 
 ## Architecture at a glance
 
@@ -69,6 +69,7 @@ docs/
   simulated-test-100.md  rule-based run with 100 fictional businesses (script: scripts/sim100.py)
   ads.md               ads readiness: events, server-side conversions, consent, UTM, creative rules
   estimate.md          hours, phases and cost of the build at Saudi market rates
+  checklist.md         phase 6: what is done, what the build needs, what blocks a real launch
   qa/                  test plan, 25 test scenarios, defect log and test report of the prototype
   decisions-needed.md  options for the two open decisions: hosting in Saudi Arabia and payouts
   seo.md               SEO rules, templates, structured data, build checklist

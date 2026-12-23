@@ -552,14 +552,14 @@ The biggest risk is the order split and money logic; it is built and tested befo
 | Order split breaks with a WooCommerce update | Wrong vendor orders | Only public WC APIs, integration tests in CI against latest WC, pin WC version in production |
 | Rounding errors in commissions | Money mismatch | Integer halalas, per-line rounding rule, nightly ledger integrity check |
 | Double payouts | Money loss | Debit on request, transaction + row lock, parallel-request test |
-| Scope creep over 6 weeks | Late demo | Phase 2 list is frozen; P1 tasks drop before P0 tasks slip |
+| Scope creep (launch version is about 1,100 hours, docs/estimate.md) | Late demo | Phase 2 list is frozen; P1 tasks drop before P0 tasks slip |
 | Vendors find the dashboard hard on phones | Low adoption | Mobile-first design, test with 2–3 real families before launch |
 
 **Open decisions**
 
 - [ ] Name chosen: Nawl (نَوْل). A web search found no marketplace or brand like ours with this name; before a real launch, check the domain (nawl.sa / nawl.com) and the trademark register at the Saudi Authority for Intellectual Property (SAIP).
-- [ ] Which documents a vendor must upload (freelance permit, commercial registration, or ID only) — confirm current Saudi requirements.
+- [x] Which documents a vendor must upload: decided in ADR 0018 (per country, researched in docs/compliance/food-safety-by-country.md); each country’s list is confirmed with its authority before that country opens.
 - [x] Default commission rate and payout hold days: 15% of products plus VAT on the commission, hold 2 days after receipt (ADR 0017).
-- [ ] Payment gateway for the demo: Moyasar or Tap.
-- [ ] Hosting for staging and production (existing Hostinger VPS or a new server).
+- [x] Payment gateway: Moyasar first, Tap as the second implementation (ADR 0005); how families are paid out waits on the Moyasar contract (ADR 0004, docs/decisions-needed.md).
+- [ ] Hosting: the Hostinger VPS for staging with fake data only; production in a Saudi region, options in docs/decisions-needed.md (ADR 0010).
 - [ ] Confirm VAT and PDPL handling with an accountant and a legal advisor before a real launch.
