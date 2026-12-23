@@ -77,6 +77,48 @@ The most common real request from buyers of home-made goods is "can you make it 
 
 Built in task 35, on top of task 9 (order split), task 15 (gateway) and task 21 (chat). Screens: buyer Chat, Custom request, vendor Chat and Send offer.
 
+## Food documents journey (family)
+
+A family that sells food must keep its documents valid, or its food products stop selling. This journey keeps that from surprising anyone (ADR 0018, [food-safety-by-country.md](compliance/food-safety-by-country.md)).
+
+| | 1. Learn | 2. Upload | 3. Review | 4. Sell | 5. Before expiry | 6. Expired or renewed |
+|---|---|---|---|---|---|---|
+| Family | Sees on the Join page which documents its country needs | In registration step 2: family or freelance registration with a food activity, a health certificate for each person who cooks, number and expiry date | Waits; sees "decision within 48 hours" | Adds food products with the label: ingredients, allergens, best-before, licence number | Gets a reminder 30 days before, in the app and on WhatsApp | Uploads the new document; food products come back after review |
+| Nawl team | Keeps the list per country in the configuration | Stores files privately; the number is hashed | Checks number, name and expiry against the issuing portal (Balady in Saudi Arabia); every decision logged | Product review checks the label fields | Watches the expiry list in the applications screen | Daily job hides food products on the expiry day; non-food products keep selling |
+| Buyer | | | | Sees the label and the licence number on the product and the printed label | | Never buys from a family whose food documents have expired |
+| Pain point | "What paper do I need?" | "Where do I get a health certificate?" | "Why is it taking long?" | "Do I write all the ingredients?" | Forgetting the date | Losing sales overnight |
+| What we build | Country list on the Join page with links to the authority | "What is this?" next to each document | Review queue with a 48-hour timer | Label fields required for food | Reminder job | Expiry job, "Renew" button on the documents page |
+
+Built in task 42, on top of task 7 (vendor onboarding). Screens: Join, Registration, Add product, Print order, Invoices and documents, admin Family applications.
+
+## Paying in instalments (Tabby or Tamara)
+
+A buyer pays for a large order or a custom offer in instalments. The family is paid exactly as for any other order (ADR 0019).
+
+| | 1. See it | 2. Choose | 3. Provider decides | 4. Paid | 5. Delivery | 6. Refund if needed |
+|---|---|---|---|---|---|---|
+| Buyer | Sees both providers' messages under the price on the product page and in the cart | Picks Tabby or Tamara at checkout | Completes the provider's steps; if declined, comes back to checkout with the cart kept and the other methods offered | Sees "Order placed" only after the payment is confirmed | Confirms receipt as usual | Gets the refund through the same provider, on the provider's timing |
+| Family | Nothing changes | Nothing changes | Nothing changes | Gets the child order | Ships | Share and commission are adjusted the same way as a card refund |
+| Nawl | Shows the messages only when the price is inside the provider's limits | Creates the provider session from the server | Waits for the server check or verified notification; the redirect proves nothing | Marks paid, sends `purchase` to ad platforms from the server | Holds the family's money until receipt | Refunds through the provider with an idempotency key; reconciles in Finance |
+| Pain point | "Can I split this?" | "Which one should I pick?" | "Was I charged twice?" | "Did it go through?" | | "When does my money come back?" |
+| What we build | Both widgets, space reserved so nothing shifts | Two clear options with logos | Payment pending screen | Server confirmation | Same guarantee | Refund status in the dispute case |
+
+Built in task 37. Screens: Product, Pre-order, Checkout, Payment pending, Payment failed, admin Payment gateway and Finance.
+
+## Seasonal pre-order (Ramadan and Eid)
+
+Families take orders weeks before Eid and cook close to the date. Dates are shown in Hijri and Gregorian, computed, never typed (ADR 0020).
+
+| | 1. Plan | 2. Publish | 3. Order | 4. Close | 5. Cook and ship | 6. Late |
+|---|---|---|---|---|---|---|
+| Family | Sets the order-by date, the ship-from date and the total quantity | Product shows "Pre-order" with both dates and price tiers | Sees orders and how many are left | Orders stop at the order-by date or when the quantity runs out | Ships from the ship-from date, before Eid | |
+| Buyer | | Sees the dates in Hijri and Gregorian, remaining quantity, tiers and instalments | Pays in full now (no deposits) | | Gets it before Eid | Gets a full refund if the family ships after the promised date |
+| Nawl | Date helper with the Umm al-Qura calendar | Checks the ship-from date is before the occasion | Holds the money as usual | | Reminds the family the day before | Refunds automatically and tells the family |
+| Pain point | "Will I have enough time?" | "Will people trust a pre-order?" | "Will it arrive before Eid?" | Overselling | Rush before Eid | Disappointment on the day |
+| What we build | Pre-order fields | Pre-order card with both calendars | Quantity counter | Automatic close | Reminder | Late-shipping refund rule |
+
+Built in tasks 40 and 46. Screen: Pre-order. Example in the design: Eid al-Fitr 1448 on 9 March 2027; order by 28 February (21 Ramadan), ships from 4 March (25 Ramadan).
+
 ## Design principles for the buyer journey
 
 1. **Easy.** One path a first-time buyer can finish without help: Welcome (pick city) → Home → Product → Cart → one-page Checkout → Order placed → Orders → Tracking. Apple Pay is pre-selected; address and delivery dates show on the same page; nothing asks to sign in before checkout needs it.

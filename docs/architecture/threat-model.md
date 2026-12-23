@@ -78,7 +78,7 @@ Every arrow that crosses a boundary is validated on the receiving side. Nothing 
 | V5 | Info disclosure | Documents kept forever | M | Delete documents 90 days after approval or rejection, keep only the decision and a hash (retention setting) | Scheduled job test |
 | V6 | Spoofing / fraud | Payout account in a "relative's" name used to launder money or take over a store | H | First-degree relatives only, family-record proof, manual check before the first payout, 72-hour hold on any change, alert to the owner's phone (ADR 0015) | Integration test: relative account without approved proof → payouts blocked |
 | V7 | Elevation | A helper account withdraws money or changes the bank account | H | Helper role has no wallet, payout or bank capabilities; owner-only capability checks on those routes; every helper action logged with the helper's id | Capability tests per route |
-| V8 | Spoofing | Forged or expired health certificate or food licence for a family that sells food | H | Number and expiry typed by the family and checked by a reviewer against the issuing portal (Balady in Saudi Arabia); food products hidden the day a document expires; reminders 30 and 7 days before; every check logged (ADR 0018) | Test: expired document hides food products; review decision logged |
+| V8 | Spoofing | Forged or expired health certificate or food licence for a family that sells food | H | Number and expiry typed by the family and checked by a reviewer against the issuing portal (Balady in Saudi Arabia); food products hidden the day a document expires; a reminder 30 days before; every check logged (ADR 0018) | Test: expired document hides food products; review decision logged |
 
 ### 3. Products and content
 

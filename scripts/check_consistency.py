@@ -137,6 +137,24 @@ doc_post = api.get("/vendor/documents", {}).get("post", {})
 req = doc_post.get("requestBody", {}).get("content", {}).get("multipart/form-data", {}).get("schema", {}).get("required", [])
 check("G6 document upload requires an expiry date", "expires_at" in req)
 
+# G7 journeys: every flow that has an ADR has a journey, and seasonal dates are real
+uj = read("docs/user-journeys.md")
+for h in ["## Returns and disputes journey", "## Custom order journey", "## Food documents journey",
+          "## Paying in instalments", "## Seasonal pre-order"]:
+    check(f"G7 journey: {h[3:]}", h in uj)
+try:
+    from hijridate import Gregorian
+    for (d, m, hijri) in [(28, 2, "21 Ramadan"), (4, 3, "25 Ramadan")]:
+        hd = Gregorian(2027, m, d).to_hijri()
+        check(f"G7 {d}/{m}/2027 is {hijri} 1448", hd.year == 1448 and hd.month == 9 and str(hd.day) == hijri.split()[0])
+        check(f"G7 journey states {d} {'February' if m == 2 else 'March'} ({hijri})", f"({hijri})" in uj)
+    eid = Gregorian(2027, 3, 9).to_hijri()
+    check("G7 Eid al-Fitr 1448 is 9 March 2027", (eid.month, eid.day) == (10, 1))
+except ImportError:
+    check("G7 hijridate installed", False, "pip install hijridate")
+v8 = re.search(r"^\| V8 \|(.*)$", threat, re.M).group(1)
+check("G7 threat model reminder matches ADR 0018 (30 days)", "30 days" in v8 and "30 and 7" not in v8)
+
 fails = [r for r in results if not r[1]]
 for name, ok, detail in results:
     print(("PASS " if ok else "FAIL ") + name + (f"  ({detail})" if detail and not ok else ""))
