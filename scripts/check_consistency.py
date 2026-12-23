@@ -76,6 +76,53 @@ for name in ["Meta", "Snapchat", "TikTok", "Google", "Consent manager", "Tabby",
 nums = [int(n) for n in re.findall(r"^\| (\d+) \|", integ, re.M)]
 check("G3 integration rows numbered 1..n", nums == list(range(1, len(nums) + 1)), str(nums))
 
+# G4 sitemap: every designed screen (buyer, family, admin) has a route or admin row
+SITEMAP_KEY = {
+    "Main": "`/`", "DHome": "`/`", "Category": "`/c/{category}`", "DCategory": "`/c/{category}`",
+    "Product": "`/p/{slug}`", "DProduct": "`/p/{slug}`", "ProductSoldOut": "Sold out", "ProductPreorder": "pre-order",
+    "Cart": "`/cart`", "DCart": "`/cart`", "EmptyCart": "empty cart", "Checkout": "`/checkout`", "DCheckout": "`/checkout`",
+    "PayFailed": "Payment didn't go through", "PaymentPending": "`/checkout/pending/{id}`",
+    "OrderPlaced": "`/checkout/order-received/{id}`", "Tracking": "per-family tracking",
+    "Messages": "`/messages`", "Chat": "`/messages/{id}`", "ChatMenu": "`/messages/{id}`", "CustomRequest": "`/messages/{id}/custom`",
+    "Notifications": "`/notifications`", "NotifSettings": "`/account/notifications`",
+    "Login": "`/login`", "LoginPassword": "`/login/password`", "ForgotPassword": "`/login/forgot`",
+    "Account": "`/account`", "DAccount": "`/account/orders`", "Orders": "`/account/orders`",
+    "CancelOrder": "`/account/orders/{id}/cancel`", "RepeatOrder": "`/account/orders/{id}/repeat`",
+    "WriteReview": "`/account/orders/{id}/review`", "ReportProblem": "`/account/orders/{id}/problem`",
+    "DisputeCase": "`/account/orders/{id}/problem`", "Favorites": "`/account/favorites`",
+    "Addresses": "`/account/addresses`", "AddAddress": "`/account/addresses/new`", "DeleteAccount": "`/account/delete`",
+    "NotFound": "404", "ServerError": "server error", "Maintenance": "maintenance", "NoResults": "no search results",
+    "Cookies": "cookie consent", "FamilyStore": "`/f/{slug}`", "Search": "`/search`", "Filters": "Filters:",
+    "Policy": "`/terms`", "Help": "`/help`", "InstallApp": "Install sheet", "Offline": "`/offline`",
+    "Welcome": "`/welcome`", "Guarantee": "`/guarantee`", "DCity": "`/{city}/{category}`",
+    "Join": "`/join`", "Register": "`/vendor/register`", "VReg1": "`/vendor/register`", "VReg3": "`/vendor/register`",
+    "VReg4": "`/vendor/register`", "Review": "`/vendor/register/status`", "VHome": "`/vendor`",
+    "VProduct": "`/vendor/products`", "VProducts": "`/vendor/products`", "VBulk": "`/vendor/products/import`",
+    "VOrder": "`/vendor/orders`", "VOrders": "`/vendor/orders`", "VCancels": "`/vendor/orders/requests`",
+    "VPrint": "`/vendor/orders/{id}/print`", "VMessages": "`/vendor/messages`", "VChat": "`/vendor/messages`",
+    "VOffer": "`/vendor/messages/{id}/offer`", "VReviews": "`/vendor/reviews`", "Wallet": "`/vendor/wallet`",
+    "VReports": "`/vendor/reports`", "VSettings": "`/vendor/settings`", "VBank": "`/vendor/settings/bank`",
+    "VDispute": "cancellation and return requests", "VCoupons": "`/vendor/coupons`",
+    "VInvoices": "`/vendor/documents`", "VStoreProfile": "`/vendor/store`",
+    "AApplications": "| Family applications", "AChatReports": "| Chat reports", "AWebhooks": "| Payment webhook log",
+    "ADashboard": "| KPI dashboard", "AProducts": "| Product review", "ADisputes": "| Orders and disputes",
+    "APayouts": "| Payouts", "ACommission": "| Commission and VAT", "ATemplates": "| Notification templates",
+    "ARoles": "| Users and roles", "AAudit": "| Audit log", "AFamilies": "| Families", "AOrders": "| Orders and disputes",
+    "ATaxonomy": "| Categories and launch cities", "ABanners": "| Home page banners", "APayments": "| Payment gateway settings",
+    "AFinance": "| Finance and reconciliation", "ABuyers": "| Buyers and data requests", "ACampaigns": "| Campaigns and coupons",
+    "ASupport": "| Support inbox", "ASeo": "| SEO", "AMarketing": "| Ads and tracking",
+}
+sitemap = read("docs/sitemap.md")
+if CANVAS:
+    boards = json.load(open(os.path.join(CANVAS, "canvas.json"), encoding="utf-8"))["boards"]
+    screens = [k[:-8] for k, v in boards.items() if v["page"] in ("buyer", "vendor", "admin")]
+    unmapped = [x for x in screens if x not in SITEMAP_KEY]
+    check("G4 every screen has a sitemap key", not unmapped, str(unmapped))
+    missing = [x for x in screens if x in SITEMAP_KEY and SITEMAP_KEY[x].lower() not in sitemap.lower()]
+    check(f"G4 all {len(screens)} screens are on the sitemap", not missing, str(missing))
+else:
+    check("G4 canvas folder given", False, "pass the canvas project folder")
+
 fails = [r for r in results if not r[1]]
 for name, ok, detail in results:
     print(("PASS " if ok else "FAIL ") + name + (f"  ({detail})" if detail and not ok else ""))
