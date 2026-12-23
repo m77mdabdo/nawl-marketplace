@@ -1,0 +1,79 @@
+{
+ "Main": {
+  "kb": 1020,
+  "budget": 450,
+  "FCP": 916,
+  "LCP": 5608,
+  "CLS": 0.001
+ },
+ "Category": {
+  "kb": 659,
+  "budget": 350,
+  "FCP": 804,
+  "LCP": 2888,
+  "CLS": 0.0
+ },
+ "Product": {
+  "kb": 426,
+  "budget": 300,
+  "FCP": 708,
+  "CLS": 0.001,
+  "LCP": 2560
+ },
+ "Cart": {
+  "kb": 385,
+  "budget": 250,
+  "FCP": 676,
+  "LCP": 1880,
+  "CLS": 0.0
+ },
+ "Checkout": {
+  "kb": 388,
+  "budget": 250,
+  "FCP": 672,
+  "LCP": 1980,
+  "CLS": 0.03
+ },
+ "Chat": {
+  "kb": 509,
+  "budget": 150,
+  "FCP": 832,
+  "CLS": 0.014,
+  "LCP": 2392
+ },
+ "DHome": {
+  "kb": 762,
+  "budget": 450,
+  "FCP": 836,
+  "LCP": 4212,
+  "CLS": 0.001
+ },
+ "DProduct": {
+  "kb": 696,
+  "budget": 300,
+  "FCP": 780,
+  "LCP": 3824,
+  "CLS": 0.001
+ },
+ "DCity": {
+  "kb": 522,
+  "budget": 450,
+  "FCP": 876,
+  "LCP": 3076,
+  "CLS": 0.021
+ },
+ "Welcome": {
+  "kb": 320,
+  "budget": 450,
+  "FCP": 612,
+  "LCP": 2228,
+  "CLS": 0.014
+ },
+ "VHome": {
+  "kb": 168,
+  "budget": 300,
+  "FCP": 580,
+  "CLS": 0,
+  "LCP": 1500
+ }
+}

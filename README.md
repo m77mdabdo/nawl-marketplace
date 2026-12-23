@@ -69,6 +69,7 @@ docs/
   simulated-test-100.md  rule-based run with 100 fictional businesses (script: scripts/sim100.py)
   ads.md               ads readiness: events, server-side conversions, consent, UTM, creative rules
   estimate.md          hours, phases and cost of the build at Saudi market rates
+  qa/                  test plan, 25 test scenarios, defect log and test report of the prototype
   decisions-needed.md  options for the two open decisions: hosting in Saudi Arabia and payouts
   seo.md               SEO rules, templates, structured data, build checklist
   dashboard-audit.md   task-based audit of the family and admin dashboards
@@ -80,6 +81,7 @@ docs/
 design/
   screens/             rendered wireframes and UI screens
   canvas-project/      source of every screen (HTML artboards and canvas.json)
+qa/                    browser test suite for the prototype: journeys, accessibility, RTL, widths, links, performance
 scripts/
   check_consistency.py cross-document checks: third parties, threats, sitemap, data model, API, journeys, open decisions
   contrast.py          WCAG contrast check for the colour pairs used in the screens

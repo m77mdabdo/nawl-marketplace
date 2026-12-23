@@ -1,0 +1,1201 @@
+{
+ "WfHome.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "WfProduct.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "WfCart.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "WfCheckout.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "WfChat.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "WfRegister.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "Main.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "الكل 23x22"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "Category.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "اعرض الكل 58x21"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "Product.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "كلها 19x22"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "Cart.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "Checkout.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "INPUT 20x20",
+   "INPUT 20x20",
+   "INPUT 20x20",
+   "INPUT 20x20",
+   "الشروط 34x18",
+   "سياسة الاسترجاع 77x18"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "PayFailed.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "Tracking.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": true,
+  "leaks": []
+ },
+ "Messages.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "Chat.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "Notifications.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "NotifSettings.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "Login.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "Account.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "EmptyCart.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "NotFound.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "Join.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "Register.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "الأصناف المسموحة 89x18",
+   "ما هي وثيقة العمل الحر؟ 294x22"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "Review.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "VHome.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "الكل 23x22"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "VProduct.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "دليل التصوير 58x18",
+   "استخدمي قالبًا 65x18",
+   "INPUT 20x20",
+   "INPUT 20x20",
+   "INPUT 20x20",
+   "INPUT 20x20",
+   "تعديل الأسعار 69x22"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "VOrder.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "Wallet.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "الفواتير والمستندات 101x21"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "VSettings.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "AApplications.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "AChatReports.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "AWebhooks.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "Kit.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "FamilyStore.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "Search.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [
+   "نتائج البحث عن «معمول»"
+  ],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "Filters.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "INPUT 20x20",
+   "INPUT 20x20",
+   "INPUT 20x20",
+   "INPUT 20x20",
+   "INPUT 20x20"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "Favorites.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "Addresses.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "WriteReview.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "ReportProblem.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "INPUT 20x20",
+   "INPUT 20x20",
+   "INPUT 20x20",
+   "INPUT 20x20",
+   "INPUT 20x20"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "DisputeCase.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "Policy.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "متى يحق لك الاسترجاع 294x22",
+   "الأكل والمنتجات القابلة ل 294x22",
+   "المنتجات اليدوية 294x22",
+   "رجوع المبلغ 294x22"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "Cookies.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "سياسة الخصوصية 302x20"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "InstallApp.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [
+   "ثبّت نَوْل على جوالك"
+  ],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "Offline.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "DHome.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "أكل وحلويات 68x22",
+   "تطريز 27x22",
+   "عطور وبخور 59x22",
+   "عبايات 34x22",
+   "الاسترجاع 286x22",
+   "الشحن 286x22",
+   "الأسئلة الشائعة 286x22",
+   "انضمي لنَوْل 286x22",
+   "حاسبة الأرباح 286x22",
+   "الشروط 286x22",
+   "الخصوصية 286x22",
+   "تواصل معنا 286x22"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "DProduct.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "أكل وحلويات 68x22",
+   "تطريز 27x22",
+   "عطور وبخور 59x22",
+   "عبايات 34x22",
+   "الرئيسية 42x21",
+   "أكل وحلويات 68x21",
+   "الاسترجاع 286x22",
+   "الشحن 286x22",
+   "الأسئلة الشائعة 286x22",
+   "انضمي لنَوْل 286x22",
+   "حاسبة الأرباح 286x22",
+   "الشروط 286x22",
+   "الخصوصية 286x22",
+   "تواصل معنا 286x22"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "VOrders.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "VProducts.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "VReviews.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "VReports.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "VMessages.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "VDispute.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "INPUT 20x20",
+   "INPUT 20x20",
+   "INPUT 20x20",
+   "INPUT 20x20"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "ADashboard.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "AProducts.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "ADisputes.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "APayouts.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "ACommission.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "ATemplates.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "ARoles.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "AAudit.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "Welcome.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "Guarantee.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "سياسة الاسترجاع كاملة 294x22"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "ChatMenu.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "CustomRequest.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "OrderPlaced.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "Orders.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "CancelOrder.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "INPUT 20x20",
+   "INPUT 20x20",
+   "INPUT 20x20"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "LoginPassword.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "نسيت كلمة السر؟ 90x22",
+   "ابدأ من هنا 51x18"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "ForgotPassword.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "غيّر الرقم 40x18"
+  ],
+  "mixed": true,
+  "leaks": []
+ },
+ "AddAddress.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "INPUT 20x20"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "DeleteAccount.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "NoResults.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "ServerError.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "Maintenance.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "Help.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "DCategory.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "أكل وحلويات 68x22",
+   "تطريز 27x22",
+   "عطور وبخور 59x22",
+   "عبايات 34x22",
+   "الرئيسية 42x22",
+   "معمول بيتي في الرياض 114x21",
+   "INPUT 20x20",
+   "INPUT 20x20",
+   "INPUT 20x20",
+   "INPUT 20x20",
+   "INPUT 20x20",
+   "INPUT 20x20",
+   "INPUT 20x20",
+   "INPUT 20x20",
+   "اطلبه خاص 57x19",
+   "الاسترجاع 286x22",
+   "الشحن 286x22",
+   "الأسئلة الشائعة 286x22",
+   "ضمان نَوْل 286x22",
+   "انضمي لنَوْل 286x22",
+   "حاسبة الأرباح 286x22",
+   "الشروط 286x22",
+   "الخصوصية 286x22",
+   "تواصل معنا 286x22"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "DCart.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "أكل وحلويات 68x22",
+   "تطريز 27x22",
+   "عطور وبخور 59x22",
+   "عبايات 34x22",
+   "الاسترجاع 286x22",
+   "الشحن 286x22",
+   "الأسئلة الشائعة 286x22",
+   "ضمان نَوْل 286x22",
+   "انضمي لنَوْل 286x22",
+   "حاسبة الأرباح 286x22",
+   "الشروط 286x22",
+   "الخصوصية 286x22",
+   "تواصل معنا 286x22"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "DCheckout.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "أكل وحلويات 68x22",
+   "تطريز 27x22",
+   "عطور وبخور 59x22",
+   "عبايات 34x22",
+   "السلة 30x22",
+   "INPUT 20x20",
+   "INPUT 20x20",
+   "INPUT 20x20",
+   "INPUT 20x20",
+   "INPUT 20x20",
+   "الشروط 34x18",
+   "سياسة الاسترجاع 77x18",
+   "الاسترجاع 286x22",
+   "الشحن 286x22",
+   "الأسئلة الشائعة 286x22",
+   "ضمان نَوْل 286x22",
+   "انضمي لنَوْل 286x22",
+   "حاسبة الأرباح 286x22",
+   "الشروط 286x22",
+   "الخصوصية 286x22",
+   "تواصل معنا 286x22"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "DAccount.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "أكل وحلويات 68x22",
+   "تطريز 27x22",
+   "عطور وبخور 59x22",
+   "عبايات 34x22",
+   "بلّغ عن مشكلة 75x21",
+   "الاسترجاع 286x22",
+   "الشحن 286x22",
+   "الأسئلة الشائعة 286x22",
+   "ضمان نَوْل 286x22",
+   "انضمي لنَوْل 286x22",
+   "حاسبة الأرباح 286x22",
+   "الشروط 286x22",
+   "الخصوصية 286x22",
+   "تواصل معنا 286x22"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "VReg1.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "INPUT 20x20",
+   "شروط البيع في نَوْل 93x21"
+  ],
+  "mixed": true,
+  "leaks": []
+ },
+ "VReg3.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "INPUT 20x20"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "VReg4.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "VBank.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": true,
+  "leaks": []
+ },
+ "VCancels.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "VChat.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "VOffer.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "AFamilies.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "AOrders.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": true,
+  "leaks": []
+ },
+ "ATaxonomy.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "ABanners.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "APayments.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "٠ · افتح السجل 79x22"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "States.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": true,
+  "leaks": []
+ },
+ "ProductSoldOut.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "مطبخ ريم · الرياض 99x21",
+   "INPUT 20x20",
+   "INPUT 20x20"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "ProductPreorder.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "مطبخ أم فهد · الرياض 116x21"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "RepeatOrder.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "PaymentPending.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "IntegrationStates.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "VCoupons.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "VBulk.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "VPrint.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "VInvoices.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "VStoreProfile.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "AFinance.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "ABuyers.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "ACampaigns.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "ASupport.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": []
+ },
+ "DCity.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [
+   "أكل وحلويات 68x22",
+   "تطريز 27x22",
+   "عطور وبخور 59x22",
+   "عبايات 34x22",
+   "الرئيسية 42x21",
+   "الاسترجاع 286x22",
+   "الشحن 286x22",
+   "الأسئلة الشائعة 286x22",
+   "ضمان نَوْل 286x22",
+   "انضمي لنَوْل 286x22",
+   "حاسبة الأرباح 286x22",
+   "الشروط 286x22",
+   "الخصوصية 286x22",
+   "تواصل معنا 286x22"
+  ],
+  "mixed": false,
+  "leaks": []
+ },
+ "ASeo.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": false,
+  "leaks": [
+   "sitemap_index"
+  ]
+ },
+ "AMarketing.dc.html": {
+  "lang": "ar",
+  "dir": "rtl",
+  "hscroll": false,
+  "clipped": [],
+  "small": [],
+  "mixed": true,
+  "leaks": [
+   "view_item",
+   "add_to_cart",
+   "begin_checkout",
+   "sign_up_family",
+   "family_approved"
+  ]
+ }
+}

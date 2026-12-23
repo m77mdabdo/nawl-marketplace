@@ -2,4 +2,9 @@
 .env
 __pycache__/
 node_modules/
+qa/node_modules/
+qa/out/
+qa/package*.json
+qa/site-opt/
+qa/site/
 vendor/

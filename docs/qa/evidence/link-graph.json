@@ -1,0 +1,4898 @@
+{
+ "WfHome.dc.html": {
+  "page": "wf",
+  "title": "Wireframe · الرئيسية",
+  "links": [
+   {
+    "href": "WfHome.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "WfHome.dc.html",
+    "text": "الأقسام"
+   },
+   {
+    "href": "WfHome.dc.html",
+    "text": "السلة"
+   },
+   {
+    "href": "WfHome.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "WfHome.dc.html",
+    "text": "حسابي"
+   }
+  ]
+ },
+ "WfProduct.dc.html": {
+  "page": "wf",
+  "title": "Wireframe · المنتج",
+  "links": []
+ },
+ "WfCart.dc.html": {
+  "page": "wf",
+  "title": "Wireframe · السلة",
+  "links": [
+   {
+    "href": "WfHome.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "WfHome.dc.html",
+    "text": "الأقسام"
+   },
+   {
+    "href": "WfHome.dc.html",
+    "text": "السلة"
+   },
+   {
+    "href": "WfHome.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "WfHome.dc.html",
+    "text": "حسابي"
+   }
+  ]
+ },
+ "WfCheckout.dc.html": {
+  "page": "wf",
+  "title": "Wireframe · الدفع",
+  "links": []
+ },
+ "WfChat.dc.html": {
+  "page": "wf",
+  "title": "Wireframe · المحادثة",
+  "links": []
+ },
+ "WfRegister.dc.html": {
+  "page": "wf",
+  "title": "Wireframe · تسجيل الأسرة",
+  "links": []
+ },
+ "Main.dc.html": {
+  "page": "buyer",
+  "title": "الرئيسية",
+  "links": [
+   {
+    "href": "Messages.dc.html",
+    "text": "٢"
+   },
+   {
+    "href": "Notifications.dc.html",
+    "text": "٣"
+   },
+   {
+    "href": "Category.dc.html",
+    "text": "تصفّح منتجات مدينتك"
+   },
+   {
+    "href": "Category.dc.html",
+    "text": "أكل وحلويات"
+   },
+   {
+    "href": "Category.dc.html",
+    "text": "تطريز"
+   },
+   {
+    "href": "Category.dc.html",
+    "text": "عطور وبخور"
+   },
+   {
+    "href": "Category.dc.html",
+    "text": "عبايات"
+   },
+   {
+    "href": "Category.dc.html",
+    "text": "الكل"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "أسرة موثّقة\nمعمول تمر بالسمن\nأم فهد · الرياض\n٩٥ ر.س"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "أسرة موثّقة\nمبخرة فخار منقوشة\nبيت سلمى · جدة\n١٤٠ ر.س"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "شال مطرّز يدويًا\nأم نورة · الدمام\n٢١٠ ر.س"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "دهن عود بلدي ١٢ مل\nبيت العطّار · الرياض\n١٨٥ ر.س"
+   },
+   {
+    "href": "FamilyStore.dc.html",
+    "text": "مطبخ أم فهد\nمعمول وكليجا · الرياض · منذ ١٩٩٨\nتابِع"
+   },
+   {
+    "href": "FamilyStore.dc.html",
+    "text": "بيت سلمى للفخار\nفخار ومباخر · جدة\nتابِع"
+   },
+   {
+    "href": "Guarantee.dc.html",
+    "text": "ضمان نَوْل: دفعتك محفوظة عندنا حتى تستلم، وإن صار شي نرجّع ل"
+   },
+   {
+    "href": "Join.dc.html",
+    "text": "اعرفي أكثر"
+   },
+   {
+    "href": "Main.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "Category.dc.html",
+    "text": "الأقسام"
+   },
+   {
+    "href": "Cart.dc.html",
+    "text": "السلة"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "Account.dc.html",
+    "text": "حسابي"
+   }
+  ]
+ },
+ "Category.dc.html": {
+  "page": "buyer",
+  "title": "القسم والفلاتر",
+  "links": [
+   {
+    "href": "Main.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "Search.dc.html",
+    "text": "بحث"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "أسرة موثّقة\nمعمول تمر بالسمن\nأم فهد · الرياض\n٩٥ ر.س\nيُجهّز ف"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "أسرة موثّقة\nكوكيز بالشوكولاتة\nبيت الجوهرة · بريدة\n٧٠ ر.س\nيُج"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "بقلاوة بالفستق\nمطبخ ريم · الرياض\n٨٥ ر.س\nيُجهّز اليوم"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "كنافة عش بالفستق\nأم عبدالله · الرياض\n٥٥ ر.س\nيُجهّز اليوم"
+   },
+   {
+    "href": "Category.dc.html",
+    "text": "اعرض الكل"
+   },
+   {
+    "href": "Main.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "Category.dc.html",
+    "text": "الأقسام"
+   },
+   {
+    "href": "Cart.dc.html",
+    "text": "السلة"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "Account.dc.html",
+    "text": "حسابي"
+   }
+  ]
+ },
+ "Product.dc.html": {
+  "page": "buyer",
+  "title": "صفحة المنتج",
+  "links": [
+   {
+    "href": "Category.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "FamilyStore.dc.html",
+    "text": "مطبخ أم فهد\nالرياض · تصنع المعمول منذ ١٩٩٨"
+   },
+   {
+    "href": "Chat.dc.html",
+    "text": "اسأل الأسرة قبل الشراء"
+   },
+   {
+    "href": "CustomRequest.dc.html",
+    "text": "تبيه بمقاس أو كمية خاصة؟ اطلبه خاص"
+   },
+   {
+    "href": "Guarantee.dc.html",
+    "text": "ضمان نَوْل: دفعتك محفوظة عندنا حتى تستلم، وإن صار شي نرجّع ل"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "كلها"
+   },
+   {
+    "href": "Cart.dc.html",
+    "text": "أضف إلى السلة"
+   }
+  ]
+ },
+ "Cart.dc.html": {
+  "page": "buyer",
+  "title": "السلة",
+  "links": [
+   {
+    "href": "Chat.dc.html",
+    "text": "راسل الأسرة"
+   },
+   {
+    "href": "Chat.dc.html",
+    "text": "راسل الأسرة"
+   },
+   {
+    "href": "Checkout.dc.html",
+    "text": "إتمام الطلب"
+   },
+   {
+    "href": "Main.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "Category.dc.html",
+    "text": "الأقسام"
+   },
+   {
+    "href": "Cart.dc.html",
+    "text": "السلة"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "Account.dc.html",
+    "text": "حسابي"
+   }
+  ]
+ },
+ "Checkout.dc.html": {
+  "page": "buyer",
+  "title": "الدفع في صفحة واحدة",
+  "links": [
+   {
+    "href": "Cart.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "Addresses.dc.html",
+    "text": "تغيير"
+   },
+   {
+    "href": "PaymentPending.dc.html",
+    "text": "تابي\nقسّمها على ٤ دفعات بدون فوائد · ٩٦٫٢٥ ر.س اليوم · تكمّل"
+   },
+   {
+    "href": "PaymentPending.dc.html",
+    "text": "تمارا\nقسّمها بدون فوائد · الخطة والموافقة من تمارا · تكمّل ف"
+   },
+   {
+    "href": "Guarantee.dc.html",
+    "text": "ضمان نَوْل: المبلغ يبقى عندنا ولا يصل للأسرة إلا بعد ما تستل"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الشروط"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "سياسة الاسترجاع"
+   },
+   {
+    "href": "OrderPlaced.dc.html",
+    "text": "ادفع ٣٨٥ ر.س بـ Apple Pay"
+   }
+  ]
+ },
+ "PayFailed.dc.html": {
+  "page": "buyer",
+  "title": "الدفع لم يكتمل",
+  "links": [
+   {
+    "href": "Cart.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "Checkout.dc.html",
+    "text": "جرّب مرة أخرى"
+   },
+   {
+    "href": "Checkout.dc.html",
+    "text": "غيّر طريقة الدفع"
+   }
+  ]
+ },
+ "Tracking.dc.html": {
+  "page": "buyer",
+  "title": "تتبع الطلب",
+  "links": [
+   {
+    "href": "Orders.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "WriteReview.dc.html",
+    "text": "استلمت الطلب"
+   },
+   {
+    "href": "Chat.dc.html",
+    "text": "راسل الأسرة"
+   },
+   {
+    "href": "ReportProblem.dc.html",
+    "text": "فيه مشكلة"
+   },
+   {
+    "href": "Chat.dc.html",
+    "text": "راسل الأسرة"
+   },
+   {
+    "href": "CancelOrder.dc.html",
+    "text": "إلغاء هذا الجزء"
+   },
+   {
+    "href": "Main.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "Category.dc.html",
+    "text": "الأقسام"
+   },
+   {
+    "href": "Cart.dc.html",
+    "text": "السلة"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "Account.dc.html",
+    "text": "حسابي"
+   }
+  ]
+ },
+ "Messages.dc.html": {
+  "page": "buyer",
+  "title": "الرسائل",
+  "links": [
+   {
+    "href": "Chat.dc.html",
+    "text": "مطبخ أم فهد\n٩:٤٠ ص\nعن: معمول تمر بالسمن\nأكيد، أقدر أجهّزها ب"
+   },
+   {
+    "href": "Chat.dc.html",
+    "text": "بيت سلمى للفخار\nأمس\nطلب #١٠٢٤٨\nتم شحن المبخرة، رقم الشحنة في"
+   },
+   {
+    "href": "Chat.dc.html",
+    "text": "أم نورة للتطريز\nالخميس\nعن: شال مطرّز\nوصلتني صورة المقاس، شكر"
+   },
+   {
+    "href": "Main.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "Category.dc.html",
+    "text": "الأقسام"
+   },
+   {
+    "href": "Cart.dc.html",
+    "text": "السلة"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "Account.dc.html",
+    "text": "حسابي"
+   }
+  ]
+ },
+ "Chat.dc.html": {
+  "page": "buyer",
+  "title": "المحادثة والعرض الخاص",
+  "links": [
+   {
+    "href": "Messages.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "FamilyStore.dc.html",
+    "text": "مطبخ أم فهد\nترد عادة خلال ساعة · الرياض"
+   },
+   {
+    "href": "ChatMenu.dc.html",
+    "text": "خيارات المحادثة"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "تسأل عن: معمول تمر بالسمن\n٩٥ ر.س"
+   },
+   {
+    "href": "Checkout.dc.html",
+    "text": "اقبل وادفع"
+   },
+   {
+    "href": "CustomRequest.dc.html",
+    "text": "إضافة: صورة، منتج، طلب خاص"
+   }
+  ]
+ },
+ "Notifications.dc.html": {
+  "page": "buyer",
+  "title": "الإشعارات",
+  "links": [
+   {
+    "href": "Main.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "NotifSettings.dc.html",
+    "text": "الإعدادات"
+   },
+   {
+    "href": "Tracking.dc.html",
+    "text": "شُحن طلبك من مطبخ أم فهد\nطلب #١٠٢٤٨ · منذ ١٠ دقائق"
+   },
+   {
+    "href": "Chat.dc.html",
+    "text": "رسالة جديدة من مطبخ أم فهد\n«أكيد، أقدر أجهّزها بدون سكر…» · "
+   },
+   {
+    "href": "Tracking.dc.html",
+    "text": "كيف كان المعمول؟\nقيّم طلبك وساعد غيرك · منذ ساعة"
+   },
+   {
+    "href": "Tracking.dc.html",
+    "text": "تم الدفع بنجاح\n٣٨٥ ر.س · Apple Pay · الأحد"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "أضافت بيت سلمى منتجًا جديدًا\nأسرة تتابعها · السبت"
+   },
+   {
+    "href": "Main.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "Category.dc.html",
+    "text": "الأقسام"
+   },
+   {
+    "href": "Cart.dc.html",
+    "text": "السلة"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "Account.dc.html",
+    "text": "حسابي"
+   }
+  ]
+ },
+ "NotifSettings.dc.html": {
+  "page": "buyer",
+  "title": "إعدادات الإشعارات",
+  "links": [
+   {
+    "href": "Notifications.dc.html",
+    "text": "رجوع"
+   }
+  ]
+ },
+ "Login.dc.html": {
+  "page": "buyer",
+  "title": "الدخول برمز التحقق",
+  "links": [
+   {
+    "href": "Main.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "Main.dc.html",
+    "text": "تأكيد"
+   },
+   {
+    "href": "Login.dc.html",
+    "text": "غيّر رقم الجوال"
+   },
+   {
+    "href": "LoginPassword.dc.html",
+    "text": "الدخول بكلمة السر"
+   }
+  ]
+ },
+ "Account.dc.html": {
+  "page": "buyer",
+  "title": "حسابي",
+  "links": [
+   {
+    "href": "Orders.dc.html",
+    "text": "طلباتي\n٢ حالية"
+   },
+   {
+    "href": "Favorites.dc.html",
+    "text": "المفضلة والأسر التي أتابعها"
+   },
+   {
+    "href": "Addresses.dc.html",
+    "text": "العناوين"
+   },
+   {
+    "href": "NotifSettings.dc.html",
+    "text": "إعدادات الإشعارات"
+   },
+   {
+    "href": "Guarantee.dc.html",
+    "text": "ضمان نَوْل"
+   },
+   {
+    "href": "Help.dc.html",
+    "text": "المساعدة والأسئلة"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الخصوصية وبياناتي"
+   },
+   {
+    "href": "Join.dc.html",
+    "text": "افتحي متجرك في نَوْل"
+   },
+   {
+    "href": "Welcome.dc.html",
+    "text": "تسجيل الخروج"
+   },
+   {
+    "href": "DeleteAccount.dc.html",
+    "text": "حذف الحساب"
+   },
+   {
+    "href": "Main.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "Category.dc.html",
+    "text": "الأقسام"
+   },
+   {
+    "href": "Cart.dc.html",
+    "text": "السلة"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "Account.dc.html",
+    "text": "حسابي"
+   }
+  ]
+ },
+ "EmptyCart.dc.html": {
+  "page": "buyer",
+  "title": "سلة فارغة",
+  "links": [
+   {
+    "href": "Category.dc.html",
+    "text": "تصفّح منتجات الرياض"
+   },
+   {
+    "href": "Main.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "Category.dc.html",
+    "text": "الأقسام"
+   },
+   {
+    "href": "Cart.dc.html",
+    "text": "السلة"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "Account.dc.html",
+    "text": "حسابي"
+   }
+  ]
+ },
+ "NotFound.dc.html": {
+  "page": "buyer",
+  "title": "404",
+  "links": [
+   {
+    "href": "Main.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "Main.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "Category.dc.html",
+    "text": "الأقسام"
+   },
+   {
+    "href": "Cart.dc.html",
+    "text": "السلة"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "Account.dc.html",
+    "text": "حسابي"
+   }
+  ]
+ },
+ "Join.dc.html": {
+  "page": "vendor",
+  "title": "انضمي لنَوْل",
+  "links": [
+   {
+    "href": "Login.dc.html",
+    "text": "دخول"
+   },
+   {
+    "href": "VReg1.dc.html",
+    "text": "ابدئي التسجيل"
+   }
+  ]
+ },
+ "Register.dc.html": {
+  "page": "vendor",
+  "title": "التسجيل بالخطوات",
+  "links": [
+   {
+    "href": "Join.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الأصناف المسموحة"
+   },
+   {
+    "href": "Register.dc.html",
+    "text": "ما هي وثيقة العمل الحر؟"
+   },
+   {
+    "href": "Join.dc.html",
+    "text": "أكملي لاحقًا، نحفظ ما كتبتِه"
+   },
+   {
+    "href": "VReg1.dc.html",
+    "text": "السابق"
+   },
+   {
+    "href": "VReg3.dc.html",
+    "text": "التالي: الحساب البنكي"
+   }
+  ]
+ },
+ "Review.dc.html": {
+  "page": "vendor",
+  "title": "حالة المراجعة",
+  "links": [
+   {
+    "href": "VProduct.dc.html",
+    "text": "جهّزي صور منتجاتك\nدليل تصوير بالجوال في ٥ خطوات"
+   },
+   {
+    "href": "VSettings.dc.html",
+    "text": "حددي أسعار الشحن\nسعر لكل مدينة تشحنين لها"
+   },
+   {
+    "href": "Register.dc.html",
+    "text": "عدّلي وقدّمي مرة أخرى"
+   }
+  ]
+ },
+ "VHome.dc.html": {
+  "page": "vendor",
+  "title": "الرئيسية وقائمة البداية",
+  "links": [
+   {
+    "href": "VSettings.dc.html",
+    "text": "الإعدادات"
+   },
+   {
+    "href": "Notifications.dc.html",
+    "text": "٢"
+   },
+   {
+    "href": "VInvoices.dc.html",
+    "text": "الشهادة الصحية لسارة تنتهي بعد ٢٤ يومًا"
+   },
+   {
+    "href": "VOrders.dc.html",
+    "text": "الكل"
+   },
+   {
+    "href": "VOrder.dc.html",
+    "text": "#١٠٢٤٨ · نوف\nمعمول تمر × ٢ · الرياض\nجهّزيه اليوم"
+   },
+   {
+    "href": "VOrder.dc.html",
+    "text": "#١٠٢٥١ · سارة\nكليجا × ١ · جدة\nغدًا"
+   },
+   {
+    "href": "VReviews.dc.html",
+    "text": "التقييمات\n٢ بانتظار ردّك"
+   },
+   {
+    "href": "VReports.dc.html",
+    "text": "التقارير\nمبيعات الشهر"
+   },
+   {
+    "href": "VHome.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "VOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "VProducts.dc.html",
+    "text": "المنتجات"
+   },
+   {
+    "href": "VMessages.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "Wallet.dc.html",
+    "text": "المحفظة"
+   }
+  ]
+ },
+ "VProduct.dc.html": {
+  "page": "vendor",
+  "title": "إضافة منتج",
+  "links": [
+   {
+    "href": "VHome.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "VProduct.dc.html",
+    "text": "دليل التصوير"
+   },
+   {
+    "href": "VProduct.dc.html",
+    "text": "استخدمي قالبًا"
+   },
+   {
+    "href": "VSettings.dc.html",
+    "text": "تعديل الأسعار"
+   }
+  ]
+ },
+ "VOrder.dc.html": {
+  "page": "vendor",
+  "title": "تفاصيل الطلب",
+  "links": [
+   {
+    "href": "VHome.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "VChat.dc.html",
+    "text": "راسلي نوف"
+   },
+   {
+    "href": "VPrint.dc.html",
+    "text": "اطبعي ورقة التغليف والملصق"
+   }
+  ]
+ },
+ "Wallet.dc.html": {
+  "page": "vendor",
+  "title": "المحفظة",
+  "links": [
+   {
+    "href": "VInvoices.dc.html",
+    "text": "الفواتير والمستندات"
+   },
+   {
+    "href": "VHome.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "VOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "VProducts.dc.html",
+    "text": "المنتجات"
+   },
+   {
+    "href": "VMessages.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "Wallet.dc.html",
+    "text": "المحفظة"
+   }
+  ]
+ },
+ "VSettings.dc.html": {
+  "page": "vendor",
+  "title": "الإعدادات ووضع الإجازة",
+  "links": [
+   {
+    "href": "VHome.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "VCoupons.dc.html",
+    "text": "أكواد الخصم\n٢ فعّالة"
+   },
+   {
+    "href": "VBank.dc.html",
+    "text": "الحساب البنكي ••٤٢١٠"
+   },
+   {
+    "href": "VStoreProfile.dc.html",
+    "text": "بيانات المتجر وقصته"
+   }
+  ]
+ },
+ "AApplications.dc.html": {
+  "page": "admin",
+  "title": "مراجعة طلبات الأسر",
+  "links": [
+   {
+    "href": "ADashboard.dc.html",
+    "text": "لوحة المؤشرات"
+   },
+   {
+    "href": "AApplications.dc.html",
+    "text": "طلبات الأسر\n٧"
+   },
+   {
+    "href": "AFamilies.dc.html",
+    "text": "الأسر"
+   },
+   {
+    "href": "AProducts.dc.html",
+    "text": "مراجعة المنتجات\n١٢"
+   },
+   {
+    "href": "AOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "ADisputes.dc.html",
+    "text": "النزاعات\n٣"
+   },
+   {
+    "href": "AChatReports.dc.html",
+    "text": "بلاغات الشات\n٢"
+   },
+   {
+    "href": "ATaxonomy.dc.html",
+    "text": "الأقسام والمدن"
+   },
+   {
+    "href": "ABanners.dc.html",
+    "text": "بانرات الرئيسية"
+   },
+   {
+    "href": "ACommission.dc.html",
+    "text": "العمولات والضريبة"
+   },
+   {
+    "href": "APayouts.dc.html",
+    "text": "السحوبات\n٥"
+   },
+   {
+    "href": "AFinance.dc.html",
+    "text": "المالية والتسويات"
+   },
+   {
+    "href": "APayments.dc.html",
+    "text": "بوابة الدفع"
+   },
+   {
+    "href": "AWebhooks.dc.html",
+    "text": "سجل ويب هوك الدفع"
+   },
+   {
+    "href": "ATemplates.dc.html",
+    "text": "قوالب الإشعارات"
+   },
+   {
+    "href": "ARoles.dc.html",
+    "text": "المستخدمين والأدوار"
+   },
+   {
+    "href": "AAudit.dc.html",
+    "text": "سجل التدقيق"
+   },
+   {
+    "href": "ABuyers.dc.html",
+    "text": "المشترون وطلبات البيانات"
+   },
+   {
+    "href": "ACampaigns.dc.html",
+    "text": "الحملات والكوبونات"
+   },
+   {
+    "href": "ASupport.dc.html",
+    "text": "الدعم\n٦"
+   },
+   {
+    "href": "ASeo.dc.html",
+    "text": "السيو"
+   },
+   {
+    "href": "AMarketing.dc.html",
+    "text": "الإعلانات والتتبع"
+   }
+  ]
+ },
+ "AChatReports.dc.html": {
+  "page": "admin",
+  "title": "بلاغات الشات",
+  "links": [
+   {
+    "href": "ADashboard.dc.html",
+    "text": "لوحة المؤشرات"
+   },
+   {
+    "href": "AApplications.dc.html",
+    "text": "طلبات الأسر\n٧"
+   },
+   {
+    "href": "AFamilies.dc.html",
+    "text": "الأسر"
+   },
+   {
+    "href": "AProducts.dc.html",
+    "text": "مراجعة المنتجات\n١٢"
+   },
+   {
+    "href": "AOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "ADisputes.dc.html",
+    "text": "النزاعات\n٣"
+   },
+   {
+    "href": "AChatReports.dc.html",
+    "text": "بلاغات الشات\n٢"
+   },
+   {
+    "href": "ATaxonomy.dc.html",
+    "text": "الأقسام والمدن"
+   },
+   {
+    "href": "ABanners.dc.html",
+    "text": "بانرات الرئيسية"
+   },
+   {
+    "href": "ACommission.dc.html",
+    "text": "العمولات والضريبة"
+   },
+   {
+    "href": "APayouts.dc.html",
+    "text": "السحوبات\n٥"
+   },
+   {
+    "href": "AFinance.dc.html",
+    "text": "المالية والتسويات"
+   },
+   {
+    "href": "APayments.dc.html",
+    "text": "بوابة الدفع"
+   },
+   {
+    "href": "AWebhooks.dc.html",
+    "text": "سجل ويب هوك الدفع"
+   },
+   {
+    "href": "ATemplates.dc.html",
+    "text": "قوالب الإشعارات"
+   },
+   {
+    "href": "ARoles.dc.html",
+    "text": "المستخدمين والأدوار"
+   },
+   {
+    "href": "AAudit.dc.html",
+    "text": "سجل التدقيق"
+   },
+   {
+    "href": "ABuyers.dc.html",
+    "text": "المشترون وطلبات البيانات"
+   },
+   {
+    "href": "ACampaigns.dc.html",
+    "text": "الحملات والكوبونات"
+   },
+   {
+    "href": "ASupport.dc.html",
+    "text": "الدعم\n٦"
+   },
+   {
+    "href": "ASeo.dc.html",
+    "text": "السيو"
+   },
+   {
+    "href": "AMarketing.dc.html",
+    "text": "الإعلانات والتتبع"
+   }
+  ]
+ },
+ "AWebhooks.dc.html": {
+  "page": "admin",
+  "title": "سجل ويب هوك الدفع",
+  "links": [
+   {
+    "href": "ADashboard.dc.html",
+    "text": "لوحة المؤشرات"
+   },
+   {
+    "href": "AApplications.dc.html",
+    "text": "طلبات الأسر\n٧"
+   },
+   {
+    "href": "AFamilies.dc.html",
+    "text": "الأسر"
+   },
+   {
+    "href": "AProducts.dc.html",
+    "text": "مراجعة المنتجات\n١٢"
+   },
+   {
+    "href": "AOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "ADisputes.dc.html",
+    "text": "النزاعات\n٣"
+   },
+   {
+    "href": "AChatReports.dc.html",
+    "text": "بلاغات الشات\n٢"
+   },
+   {
+    "href": "ATaxonomy.dc.html",
+    "text": "الأقسام والمدن"
+   },
+   {
+    "href": "ABanners.dc.html",
+    "text": "بانرات الرئيسية"
+   },
+   {
+    "href": "ACommission.dc.html",
+    "text": "العمولات والضريبة"
+   },
+   {
+    "href": "APayouts.dc.html",
+    "text": "السحوبات\n٥"
+   },
+   {
+    "href": "AFinance.dc.html",
+    "text": "المالية والتسويات"
+   },
+   {
+    "href": "APayments.dc.html",
+    "text": "بوابة الدفع"
+   },
+   {
+    "href": "AWebhooks.dc.html",
+    "text": "سجل ويب هوك الدفع"
+   },
+   {
+    "href": "ATemplates.dc.html",
+    "text": "قوالب الإشعارات"
+   },
+   {
+    "href": "ARoles.dc.html",
+    "text": "المستخدمين والأدوار"
+   },
+   {
+    "href": "AAudit.dc.html",
+    "text": "سجل التدقيق"
+   },
+   {
+    "href": "ABuyers.dc.html",
+    "text": "المشترون وطلبات البيانات"
+   },
+   {
+    "href": "ACampaigns.dc.html",
+    "text": "الحملات والكوبونات"
+   },
+   {
+    "href": "ASupport.dc.html",
+    "text": "الدعم\n٦"
+   },
+   {
+    "href": "ASeo.dc.html",
+    "text": "السيو"
+   },
+   {
+    "href": "AMarketing.dc.html",
+    "text": "الإعلانات والتتبع"
+   }
+  ]
+ },
+ "Kit.dc.html": {
+  "page": "kit",
+  "title": "مكونات نَوْل والنصوص",
+  "links": [
+   {
+    "href": "Main.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "Category.dc.html",
+    "text": "الأقسام"
+   },
+   {
+    "href": "Cart.dc.html",
+    "text": "السلة"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "Account.dc.html",
+    "text": "حسابي"
+   }
+  ]
+ },
+ "FamilyStore.dc.html": {
+  "page": "buyer",
+  "title": "صفحة الأسرة",
+  "links": [
+   {
+    "href": "Product.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "Chat.dc.html",
+    "text": "راسل"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "معمول تمر بالسمن\nيُجهّز في يومين\n٩٥ ر.س"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "كوكيز بالشوكولاتة\nيُجهّز في يومين\n٧٠ ر.س"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "كنافة عش بالفستق\nيُجهّز في ٣ أيام\n١٢٠ ر.س"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "علبة هدية: تمر وقهوة\nيُجهّز في ٣ أيام\n١٨٠ ر.س"
+   },
+   {
+    "href": "Main.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "Category.dc.html",
+    "text": "الأقسام"
+   },
+   {
+    "href": "Cart.dc.html",
+    "text": "السلة"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "Account.dc.html",
+    "text": "حسابي"
+   }
+  ]
+ },
+ "Search.dc.html": {
+  "page": "buyer",
+  "title": "نتائج البحث",
+  "links": [
+   {
+    "href": "Main.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "Filters.dc.html",
+    "text": "الفلاتر (١)"
+   },
+   {
+    "href": "FamilyStore.dc.html",
+    "text": "مطبخ أم فهد\nأسرة · ١٤ منتجًا"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "أسرة موثّقة\nمعمول تمر بالسمن\nأم فهد · الرياض\n٩٥ ر.س"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "أسرة موثّقة\nبقلاوة بالفستق\nبيت الجوهرة · بريدة\n٨٥ ر.س"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "كنافة عش بالفستق\nأم فهد · الرياض\n١٢٠ ر.س"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "كوكيز بيتي ٢٠ حبة\nمطبخ ريم · الرياض\n١١٠ ر.س"
+   },
+   {
+    "href": "Main.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "Category.dc.html",
+    "text": "الأقسام"
+   },
+   {
+    "href": "Cart.dc.html",
+    "text": "السلة"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "Account.dc.html",
+    "text": "حسابي"
+   }
+  ]
+ },
+ "Filters.dc.html": {
+  "page": "buyer",
+  "title": "الفلاتر",
+  "links": [
+   {
+    "href": "Search.dc.html",
+    "text": "اعرض ٢٣ منتجًا"
+   }
+  ]
+ },
+ "Favorites.dc.html": {
+  "page": "buyer",
+  "title": "المفضلة",
+  "links": [
+   {
+    "href": "Account.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "معمول تمر بالسمن\nأم فهد · الرياض\n٩٥ ر.س"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "مبخرة فخار منقوشة\nبيت سلمى · جدة\n١٤٠ ر.س"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "شال مطرّز يدويًا\nأم نورة · الدمام\n٢١٠ ر.س\nلا يصل لمدينتك حال"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "دهن عود بلدي\nبيت العطّار · الرياض\n١٨٥ ر.س"
+   },
+   {
+    "href": "Main.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "Category.dc.html",
+    "text": "الأقسام"
+   },
+   {
+    "href": "Cart.dc.html",
+    "text": "السلة"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "Account.dc.html",
+    "text": "حسابي"
+   }
+  ]
+ },
+ "Addresses.dc.html": {
+  "page": "buyer",
+  "title": "العناوين",
+  "links": [
+   {
+    "href": "Account.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "AddAddress.dc.html",
+    "text": "أضف عنوانًا"
+   }
+  ]
+ },
+ "WriteReview.dc.html": {
+  "page": "buyer",
+  "title": "كتابة تقييم",
+  "links": [
+   {
+    "href": "Tracking.dc.html",
+    "text": "رجوع"
+   }
+  ]
+ },
+ "ReportProblem.dc.html": {
+  "page": "buyer",
+  "title": "فيه مشكلة",
+  "links": [
+   {
+    "href": "Tracking.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "DisputeCase.dc.html",
+    "text": "أرسل البلاغ"
+   }
+  ]
+ },
+ "DisputeCase.dc.html": {
+  "page": "buyer",
+  "title": "متابعة البلاغ",
+  "links": [
+   {
+    "href": "Tracking.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "Chat.dc.html",
+    "text": "محادثة الطلب"
+   },
+   {
+    "href": "Main.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "Category.dc.html",
+    "text": "الأقسام"
+   },
+   {
+    "href": "Cart.dc.html",
+    "text": "السلة"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "Account.dc.html",
+    "text": "حسابي"
+   }
+  ]
+ },
+ "Policy.dc.html": {
+  "page": "buyer",
+  "title": "صفحة سياسة",
+  "links": [
+   {
+    "href": "Account.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "Main.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "Category.dc.html",
+    "text": "الأقسام"
+   },
+   {
+    "href": "Cart.dc.html",
+    "text": "السلة"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "Account.dc.html",
+    "text": "حسابي"
+   }
+  ]
+ },
+ "Cookies.dc.html": {
+  "page": "buyer",
+  "title": "موافقة الكوكيز",
+  "links": [
+   {
+    "href": "Policy.dc.html",
+    "text": "سياسة الخصوصية"
+   }
+  ]
+ },
+ "InstallApp.dc.html": {
+  "page": "buyer",
+  "title": "ثبّت التطبيق (PWA)",
+  "links": [
+   {
+    "href": "OrderPlaced.dc.html",
+    "text": "ليس الآن"
+   },
+   {
+    "href": "Main.dc.html",
+    "text": "ثبّت"
+   }
+  ]
+ },
+ "Offline.dc.html": {
+  "page": "buyer",
+  "title": "بلا اتصال",
+  "links": [
+   {
+    "href": "Main.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "Category.dc.html",
+    "text": "الأقسام"
+   },
+   {
+    "href": "Cart.dc.html",
+    "text": "السلة"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "Account.dc.html",
+    "text": "حسابي"
+   }
+  ]
+ },
+ "DHome.dc.html": {
+  "page": "buyer",
+  "title": "الرئيسية (كمبيوتر)",
+  "links": [
+   {
+    "href": "DHome.dc.html",
+    "text": ""
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "أكل وحلويات"
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "تطريز"
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "عطور وبخور"
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "عبايات"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "٢"
+   },
+   {
+    "href": "Notifications.dc.html",
+    "text": "٣"
+   },
+   {
+    "href": "DCart.dc.html",
+    "text": "٣"
+   },
+   {
+    "href": "DAccount.dc.html",
+    "text": "حسابي"
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "تصفّح منتجات مدينتك"
+   },
+   {
+    "href": "Join.dc.html",
+    "text": "افتحي متجرك"
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "الكل"
+   },
+   {
+    "href": "DProduct.dc.html",
+    "text": "معمول تمر بالسمن\nأم فهد · الرياض\n٩٥ ر.س"
+   },
+   {
+    "href": "DProduct.dc.html",
+    "text": "مبخرة فخار منقوشة\nبيت سلمى · جدة\n١٤٠ ر.س"
+   },
+   {
+    "href": "DProduct.dc.html",
+    "text": "شال مطرّز يدويًا\nأم نورة · الدمام\n٢١٠ ر.س"
+   },
+   {
+    "href": "DProduct.dc.html",
+    "text": "دهن عود بلدي\nبيت العطّار · الرياض\n١٨٥ ر.س"
+   },
+   {
+    "href": "DProduct.dc.html",
+    "text": "كوكيز بالشوكولاتة\nبيت الجوهرة · بريدة\n٧٠ ر.س"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الاسترجاع"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الشحن"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الأسئلة الشائعة"
+   },
+   {
+    "href": "Join.dc.html",
+    "text": "انضمي لنَوْل"
+   },
+   {
+    "href": "Join.dc.html",
+    "text": "حاسبة الأرباح"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الشروط"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الخصوصية"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "تواصل معنا"
+   }
+  ]
+ },
+ "DProduct.dc.html": {
+  "page": "buyer",
+  "title": "المنتج (كمبيوتر)",
+  "links": [
+   {
+    "href": "DHome.dc.html",
+    "text": ""
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "أكل وحلويات"
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "تطريز"
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "عطور وبخور"
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "عبايات"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "٢"
+   },
+   {
+    "href": "Notifications.dc.html",
+    "text": "٣"
+   },
+   {
+    "href": "DCart.dc.html",
+    "text": "٣"
+   },
+   {
+    "href": "DAccount.dc.html",
+    "text": "حسابي"
+   },
+   {
+    "href": "DHome.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "أكل وحلويات"
+   },
+   {
+    "href": "DCart.dc.html",
+    "text": "أضف إلى السلة"
+   },
+   {
+    "href": "Chat.dc.html",
+    "text": "اسأل الأسرة قبل الشراء"
+   },
+   {
+    "href": "FamilyStore.dc.html",
+    "text": "مطبخ أم فهد\nالرياض · تصنع المعمول منذ ١٩٩٨"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الاسترجاع"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الشحن"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الأسئلة الشائعة"
+   },
+   {
+    "href": "Join.dc.html",
+    "text": "انضمي لنَوْل"
+   },
+   {
+    "href": "Join.dc.html",
+    "text": "حاسبة الأرباح"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الشروط"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الخصوصية"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "تواصل معنا"
+   }
+  ]
+ },
+ "VOrders.dc.html": {
+  "page": "vendor",
+  "title": "قائمة الطلبات",
+  "links": [
+   {
+    "href": "VCancels.dc.html",
+    "text": "٢ طلبات إلغاء واسترجاع تحتاج ردّك"
+   },
+   {
+    "href": "VOrder.dc.html",
+    "text": "#١٠٢٤٨ · نوف\nمعمول تمر × ٢ · الرياض · بدون سكر إضافي\nاشحنيه "
+   },
+   {
+    "href": "VOrder.dc.html",
+    "text": "#١٠٢٥١ · سارة\nكليجا × ١ · جدة\nغدًا"
+   },
+   {
+    "href": "VOrder.dc.html",
+    "text": "#١٠٢٥٣ · هند\nعلبة هدية × ١ · الرياض\nغدًا"
+   },
+   {
+    "href": "VDispute.dc.html",
+    "text": "بلاغ على #١٠٢٢١\n«وصل تالفًا» · ردّي قبل الخميس ٩:٠٠ ص\nيحتاج "
+   },
+   {
+    "href": "VHome.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "VOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "VProducts.dc.html",
+    "text": "المنتجات"
+   },
+   {
+    "href": "VMessages.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "Wallet.dc.html",
+    "text": "المحفظة"
+   }
+  ]
+ },
+ "VProducts.dc.html": {
+  "page": "vendor",
+  "title": "قائمة المنتجات",
+  "links": [
+   {
+    "href": "VProduct.dc.html",
+    "text": "منتج"
+   },
+   {
+    "href": "VBulk.dc.html",
+    "text": "أضيفي منتجات كثيرة من ملف"
+   },
+   {
+    "href": "VProduct.dc.html",
+    "text": "معمول تمر بالسمن\n٩٥ ر.س · ١٠ متاح هذا الأسبوع\nمنشور"
+   },
+   {
+    "href": "VProduct.dc.html",
+    "text": "كوكيز بالشوكولاتة\n٧٠ ر.س · نفد هذا الأسبوع\nمنشور"
+   },
+   {
+    "href": "VProduct.dc.html",
+    "text": "كنافة عش بالفستق\n١٢٠ ر.س · أُرسل اليوم\nقيد المراجعة"
+   },
+   {
+    "href": "VProduct.dc.html",
+    "text": "علبة هدية: تمر وقهوة\n١٨٠ ر.س\nيحتاج تعديل\nملاحظة الفريق: الصو"
+   },
+   {
+    "href": "VHome.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "VOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "VProducts.dc.html",
+    "text": "المنتجات"
+   },
+   {
+    "href": "VMessages.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "Wallet.dc.html",
+    "text": "المحفظة"
+   }
+  ]
+ },
+ "VReviews.dc.html": {
+  "page": "vendor",
+  "title": "التقييمات والرد",
+  "links": [
+   {
+    "href": "VHome.dc.html",
+    "text": "رجوع"
+   }
+  ]
+ },
+ "VReports.dc.html": {
+  "page": "vendor",
+  "title": "التقارير",
+  "links": [
+   {
+    "href": "VHome.dc.html",
+    "text": "رجوع"
+   }
+  ]
+ },
+ "VMessages.dc.html": {
+  "page": "vendor",
+  "title": "رسائل الأسرة",
+  "links": [
+   {
+    "href": "VChat.dc.html",
+    "text": "نوف\nممكن بدون سكر إضافي؟ · عن: معمول تمر\n١"
+   },
+   {
+    "href": "VChat.dc.html",
+    "text": "سارة\nشكرًا، وصل الطلب · طلب #١٠٢٥١"
+   },
+   {
+    "href": "VChat.dc.html",
+    "text": "هند\nهل تشحنون للخبر؟ · عن: علبة هدية"
+   },
+   {
+    "href": "VHome.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "VOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "VProducts.dc.html",
+    "text": "المنتجات"
+   },
+   {
+    "href": "VMessages.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "Wallet.dc.html",
+    "text": "المحفظة"
+   }
+  ]
+ },
+ "VDispute.dc.html": {
+  "page": "vendor",
+  "title": "الرد على بلاغ",
+  "links": [
+   {
+    "href": "VOrders.dc.html",
+    "text": "رجوع"
+   }
+  ]
+ },
+ "ADashboard.dc.html": {
+  "page": "admin",
+  "title": "لوحة المؤشرات",
+  "links": [
+   {
+    "href": "ADashboard.dc.html",
+    "text": "لوحة المؤشرات"
+   },
+   {
+    "href": "AApplications.dc.html",
+    "text": "طلبات الأسر\n٧"
+   },
+   {
+    "href": "AFamilies.dc.html",
+    "text": "الأسر"
+   },
+   {
+    "href": "AProducts.dc.html",
+    "text": "مراجعة المنتجات\n١٢"
+   },
+   {
+    "href": "AOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "ADisputes.dc.html",
+    "text": "النزاعات\n٣"
+   },
+   {
+    "href": "AChatReports.dc.html",
+    "text": "بلاغات الشات\n٢"
+   },
+   {
+    "href": "ATaxonomy.dc.html",
+    "text": "الأقسام والمدن"
+   },
+   {
+    "href": "ABanners.dc.html",
+    "text": "بانرات الرئيسية"
+   },
+   {
+    "href": "ACommission.dc.html",
+    "text": "العمولات والضريبة"
+   },
+   {
+    "href": "APayouts.dc.html",
+    "text": "السحوبات\n٥"
+   },
+   {
+    "href": "AFinance.dc.html",
+    "text": "المالية والتسويات"
+   },
+   {
+    "href": "APayments.dc.html",
+    "text": "بوابة الدفع"
+   },
+   {
+    "href": "AWebhooks.dc.html",
+    "text": "سجل ويب هوك الدفع"
+   },
+   {
+    "href": "ATemplates.dc.html",
+    "text": "قوالب الإشعارات"
+   },
+   {
+    "href": "ARoles.dc.html",
+    "text": "المستخدمين والأدوار"
+   },
+   {
+    "href": "AAudit.dc.html",
+    "text": "سجل التدقيق"
+   },
+   {
+    "href": "ABuyers.dc.html",
+    "text": "المشترون وطلبات البيانات"
+   },
+   {
+    "href": "ACampaigns.dc.html",
+    "text": "الحملات والكوبونات"
+   },
+   {
+    "href": "ASupport.dc.html",
+    "text": "الدعم\n٦"
+   },
+   {
+    "href": "ASeo.dc.html",
+    "text": "السيو"
+   },
+   {
+    "href": "AMarketing.dc.html",
+    "text": "الإعلانات والتتبع"
+   },
+   {
+    "href": "AApplications.dc.html",
+    "text": "طلبات أسر قرب نهاية الـ٤٨ ساعة\n٢"
+   },
+   {
+    "href": "ADisputes.dc.html",
+    "text": "نزاعات تنتظر قرارًا\n٣"
+   },
+   {
+    "href": "APayouts.dc.html",
+    "text": "طلبات سحب\n٥"
+   },
+   {
+    "href": "AWebhooks.dc.html",
+    "text": "فروق بين الطلبات والبوابة\n١"
+   }
+  ]
+ },
+ "AProducts.dc.html": {
+  "page": "admin",
+  "title": "مراجعة المنتجات",
+  "links": [
+   {
+    "href": "ADashboard.dc.html",
+    "text": "لوحة المؤشرات"
+   },
+   {
+    "href": "AApplications.dc.html",
+    "text": "طلبات الأسر\n٧"
+   },
+   {
+    "href": "AFamilies.dc.html",
+    "text": "الأسر"
+   },
+   {
+    "href": "AProducts.dc.html",
+    "text": "مراجعة المنتجات\n١٢"
+   },
+   {
+    "href": "AOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "ADisputes.dc.html",
+    "text": "النزاعات\n٣"
+   },
+   {
+    "href": "AChatReports.dc.html",
+    "text": "بلاغات الشات\n٢"
+   },
+   {
+    "href": "ATaxonomy.dc.html",
+    "text": "الأقسام والمدن"
+   },
+   {
+    "href": "ABanners.dc.html",
+    "text": "بانرات الرئيسية"
+   },
+   {
+    "href": "ACommission.dc.html",
+    "text": "العمولات والضريبة"
+   },
+   {
+    "href": "APayouts.dc.html",
+    "text": "السحوبات\n٥"
+   },
+   {
+    "href": "AFinance.dc.html",
+    "text": "المالية والتسويات"
+   },
+   {
+    "href": "APayments.dc.html",
+    "text": "بوابة الدفع"
+   },
+   {
+    "href": "AWebhooks.dc.html",
+    "text": "سجل ويب هوك الدفع"
+   },
+   {
+    "href": "ATemplates.dc.html",
+    "text": "قوالب الإشعارات"
+   },
+   {
+    "href": "ARoles.dc.html",
+    "text": "المستخدمين والأدوار"
+   },
+   {
+    "href": "AAudit.dc.html",
+    "text": "سجل التدقيق"
+   },
+   {
+    "href": "ABuyers.dc.html",
+    "text": "المشترون وطلبات البيانات"
+   },
+   {
+    "href": "ACampaigns.dc.html",
+    "text": "الحملات والكوبونات"
+   },
+   {
+    "href": "ASupport.dc.html",
+    "text": "الدعم\n٦"
+   },
+   {
+    "href": "ASeo.dc.html",
+    "text": "السيو"
+   },
+   {
+    "href": "AMarketing.dc.html",
+    "text": "الإعلانات والتتبع"
+   }
+  ]
+ },
+ "ADisputes.dc.html": {
+  "page": "admin",
+  "title": "النزاعات",
+  "links": [
+   {
+    "href": "ADashboard.dc.html",
+    "text": "لوحة المؤشرات"
+   },
+   {
+    "href": "AApplications.dc.html",
+    "text": "طلبات الأسر\n٧"
+   },
+   {
+    "href": "AFamilies.dc.html",
+    "text": "الأسر"
+   },
+   {
+    "href": "AProducts.dc.html",
+    "text": "مراجعة المنتجات\n١٢"
+   },
+   {
+    "href": "AOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "ADisputes.dc.html",
+    "text": "النزاعات\n٣"
+   },
+   {
+    "href": "AChatReports.dc.html",
+    "text": "بلاغات الشات\n٢"
+   },
+   {
+    "href": "ATaxonomy.dc.html",
+    "text": "الأقسام والمدن"
+   },
+   {
+    "href": "ABanners.dc.html",
+    "text": "بانرات الرئيسية"
+   },
+   {
+    "href": "ACommission.dc.html",
+    "text": "العمولات والضريبة"
+   },
+   {
+    "href": "APayouts.dc.html",
+    "text": "السحوبات\n٥"
+   },
+   {
+    "href": "AFinance.dc.html",
+    "text": "المالية والتسويات"
+   },
+   {
+    "href": "APayments.dc.html",
+    "text": "بوابة الدفع"
+   },
+   {
+    "href": "AWebhooks.dc.html",
+    "text": "سجل ويب هوك الدفع"
+   },
+   {
+    "href": "ATemplates.dc.html",
+    "text": "قوالب الإشعارات"
+   },
+   {
+    "href": "ARoles.dc.html",
+    "text": "المستخدمين والأدوار"
+   },
+   {
+    "href": "AAudit.dc.html",
+    "text": "سجل التدقيق"
+   },
+   {
+    "href": "ABuyers.dc.html",
+    "text": "المشترون وطلبات البيانات"
+   },
+   {
+    "href": "ACampaigns.dc.html",
+    "text": "الحملات والكوبونات"
+   },
+   {
+    "href": "ASupport.dc.html",
+    "text": "الدعم\n٦"
+   },
+   {
+    "href": "ASeo.dc.html",
+    "text": "السيو"
+   },
+   {
+    "href": "AMarketing.dc.html",
+    "text": "الإعلانات والتتبع"
+   },
+   {
+    "href": "AChatReports.dc.html",
+    "text": "افتح محادثة الطلب (يُسجّل)"
+   }
+  ]
+ },
+ "APayouts.dc.html": {
+  "page": "admin",
+  "title": "السحوبات",
+  "links": [
+   {
+    "href": "ADashboard.dc.html",
+    "text": "لوحة المؤشرات"
+   },
+   {
+    "href": "AApplications.dc.html",
+    "text": "طلبات الأسر\n٧"
+   },
+   {
+    "href": "AFamilies.dc.html",
+    "text": "الأسر"
+   },
+   {
+    "href": "AProducts.dc.html",
+    "text": "مراجعة المنتجات\n١٢"
+   },
+   {
+    "href": "AOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "ADisputes.dc.html",
+    "text": "النزاعات\n٣"
+   },
+   {
+    "href": "AChatReports.dc.html",
+    "text": "بلاغات الشات\n٢"
+   },
+   {
+    "href": "ATaxonomy.dc.html",
+    "text": "الأقسام والمدن"
+   },
+   {
+    "href": "ABanners.dc.html",
+    "text": "بانرات الرئيسية"
+   },
+   {
+    "href": "ACommission.dc.html",
+    "text": "العمولات والضريبة"
+   },
+   {
+    "href": "APayouts.dc.html",
+    "text": "السحوبات\n٥"
+   },
+   {
+    "href": "AFinance.dc.html",
+    "text": "المالية والتسويات"
+   },
+   {
+    "href": "APayments.dc.html",
+    "text": "بوابة الدفع"
+   },
+   {
+    "href": "AWebhooks.dc.html",
+    "text": "سجل ويب هوك الدفع"
+   },
+   {
+    "href": "ATemplates.dc.html",
+    "text": "قوالب الإشعارات"
+   },
+   {
+    "href": "ARoles.dc.html",
+    "text": "المستخدمين والأدوار"
+   },
+   {
+    "href": "AAudit.dc.html",
+    "text": "سجل التدقيق"
+   },
+   {
+    "href": "ABuyers.dc.html",
+    "text": "المشترون وطلبات البيانات"
+   },
+   {
+    "href": "ACampaigns.dc.html",
+    "text": "الحملات والكوبونات"
+   },
+   {
+    "href": "ASupport.dc.html",
+    "text": "الدعم\n٦"
+   },
+   {
+    "href": "ASeo.dc.html",
+    "text": "السيو"
+   },
+   {
+    "href": "AMarketing.dc.html",
+    "text": "الإعلانات والتتبع"
+   }
+  ]
+ },
+ "ACommission.dc.html": {
+  "page": "admin",
+  "title": "العمولات والضريبة",
+  "links": [
+   {
+    "href": "ADashboard.dc.html",
+    "text": "لوحة المؤشرات"
+   },
+   {
+    "href": "AApplications.dc.html",
+    "text": "طلبات الأسر\n٧"
+   },
+   {
+    "href": "AFamilies.dc.html",
+    "text": "الأسر"
+   },
+   {
+    "href": "AProducts.dc.html",
+    "text": "مراجعة المنتجات\n١٢"
+   },
+   {
+    "href": "AOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "ADisputes.dc.html",
+    "text": "النزاعات\n٣"
+   },
+   {
+    "href": "AChatReports.dc.html",
+    "text": "بلاغات الشات\n٢"
+   },
+   {
+    "href": "ATaxonomy.dc.html",
+    "text": "الأقسام والمدن"
+   },
+   {
+    "href": "ABanners.dc.html",
+    "text": "بانرات الرئيسية"
+   },
+   {
+    "href": "ACommission.dc.html",
+    "text": "العمولات والضريبة"
+   },
+   {
+    "href": "APayouts.dc.html",
+    "text": "السحوبات\n٥"
+   },
+   {
+    "href": "AFinance.dc.html",
+    "text": "المالية والتسويات"
+   },
+   {
+    "href": "APayments.dc.html",
+    "text": "بوابة الدفع"
+   },
+   {
+    "href": "AWebhooks.dc.html",
+    "text": "سجل ويب هوك الدفع"
+   },
+   {
+    "href": "ATemplates.dc.html",
+    "text": "قوالب الإشعارات"
+   },
+   {
+    "href": "ARoles.dc.html",
+    "text": "المستخدمين والأدوار"
+   },
+   {
+    "href": "AAudit.dc.html",
+    "text": "سجل التدقيق"
+   },
+   {
+    "href": "ABuyers.dc.html",
+    "text": "المشترون وطلبات البيانات"
+   },
+   {
+    "href": "ACampaigns.dc.html",
+    "text": "الحملات والكوبونات"
+   },
+   {
+    "href": "ASupport.dc.html",
+    "text": "الدعم\n٦"
+   },
+   {
+    "href": "ASeo.dc.html",
+    "text": "السيو"
+   },
+   {
+    "href": "AMarketing.dc.html",
+    "text": "الإعلانات والتتبع"
+   }
+  ]
+ },
+ "ATemplates.dc.html": {
+  "page": "admin",
+  "title": "قوالب الإشعارات",
+  "links": [
+   {
+    "href": "ADashboard.dc.html",
+    "text": "لوحة المؤشرات"
+   },
+   {
+    "href": "AApplications.dc.html",
+    "text": "طلبات الأسر\n٧"
+   },
+   {
+    "href": "AFamilies.dc.html",
+    "text": "الأسر"
+   },
+   {
+    "href": "AProducts.dc.html",
+    "text": "مراجعة المنتجات\n١٢"
+   },
+   {
+    "href": "AOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "ADisputes.dc.html",
+    "text": "النزاعات\n٣"
+   },
+   {
+    "href": "AChatReports.dc.html",
+    "text": "بلاغات الشات\n٢"
+   },
+   {
+    "href": "ATaxonomy.dc.html",
+    "text": "الأقسام والمدن"
+   },
+   {
+    "href": "ABanners.dc.html",
+    "text": "بانرات الرئيسية"
+   },
+   {
+    "href": "ACommission.dc.html",
+    "text": "العمولات والضريبة"
+   },
+   {
+    "href": "APayouts.dc.html",
+    "text": "السحوبات\n٥"
+   },
+   {
+    "href": "AFinance.dc.html",
+    "text": "المالية والتسويات"
+   },
+   {
+    "href": "APayments.dc.html",
+    "text": "بوابة الدفع"
+   },
+   {
+    "href": "AWebhooks.dc.html",
+    "text": "سجل ويب هوك الدفع"
+   },
+   {
+    "href": "ATemplates.dc.html",
+    "text": "قوالب الإشعارات"
+   },
+   {
+    "href": "ARoles.dc.html",
+    "text": "المستخدمين والأدوار"
+   },
+   {
+    "href": "AAudit.dc.html",
+    "text": "سجل التدقيق"
+   },
+   {
+    "href": "ABuyers.dc.html",
+    "text": "المشترون وطلبات البيانات"
+   },
+   {
+    "href": "ACampaigns.dc.html",
+    "text": "الحملات والكوبونات"
+   },
+   {
+    "href": "ASupport.dc.html",
+    "text": "الدعم\n٦"
+   },
+   {
+    "href": "ASeo.dc.html",
+    "text": "السيو"
+   },
+   {
+    "href": "AMarketing.dc.html",
+    "text": "الإعلانات والتتبع"
+   }
+  ]
+ },
+ "ARoles.dc.html": {
+  "page": "admin",
+  "title": "المستخدمين والأدوار",
+  "links": [
+   {
+    "href": "ADashboard.dc.html",
+    "text": "لوحة المؤشرات"
+   },
+   {
+    "href": "AApplications.dc.html",
+    "text": "طلبات الأسر\n٧"
+   },
+   {
+    "href": "AFamilies.dc.html",
+    "text": "الأسر"
+   },
+   {
+    "href": "AProducts.dc.html",
+    "text": "مراجعة المنتجات\n١٢"
+   },
+   {
+    "href": "AOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "ADisputes.dc.html",
+    "text": "النزاعات\n٣"
+   },
+   {
+    "href": "AChatReports.dc.html",
+    "text": "بلاغات الشات\n٢"
+   },
+   {
+    "href": "ATaxonomy.dc.html",
+    "text": "الأقسام والمدن"
+   },
+   {
+    "href": "ABanners.dc.html",
+    "text": "بانرات الرئيسية"
+   },
+   {
+    "href": "ACommission.dc.html",
+    "text": "العمولات والضريبة"
+   },
+   {
+    "href": "APayouts.dc.html",
+    "text": "السحوبات\n٥"
+   },
+   {
+    "href": "AFinance.dc.html",
+    "text": "المالية والتسويات"
+   },
+   {
+    "href": "APayments.dc.html",
+    "text": "بوابة الدفع"
+   },
+   {
+    "href": "AWebhooks.dc.html",
+    "text": "سجل ويب هوك الدفع"
+   },
+   {
+    "href": "ATemplates.dc.html",
+    "text": "قوالب الإشعارات"
+   },
+   {
+    "href": "ARoles.dc.html",
+    "text": "المستخدمين والأدوار"
+   },
+   {
+    "href": "AAudit.dc.html",
+    "text": "سجل التدقيق"
+   },
+   {
+    "href": "ABuyers.dc.html",
+    "text": "المشترون وطلبات البيانات"
+   },
+   {
+    "href": "ACampaigns.dc.html",
+    "text": "الحملات والكوبونات"
+   },
+   {
+    "href": "ASupport.dc.html",
+    "text": "الدعم\n٦"
+   },
+   {
+    "href": "ASeo.dc.html",
+    "text": "السيو"
+   },
+   {
+    "href": "AMarketing.dc.html",
+    "text": "الإعلانات والتتبع"
+   }
+  ]
+ },
+ "AAudit.dc.html": {
+  "page": "admin",
+  "title": "سجل التدقيق",
+  "links": [
+   {
+    "href": "ADashboard.dc.html",
+    "text": "لوحة المؤشرات"
+   },
+   {
+    "href": "AApplications.dc.html",
+    "text": "طلبات الأسر\n٧"
+   },
+   {
+    "href": "AFamilies.dc.html",
+    "text": "الأسر"
+   },
+   {
+    "href": "AProducts.dc.html",
+    "text": "مراجعة المنتجات\n١٢"
+   },
+   {
+    "href": "AOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "ADisputes.dc.html",
+    "text": "النزاعات\n٣"
+   },
+   {
+    "href": "AChatReports.dc.html",
+    "text": "بلاغات الشات\n٢"
+   },
+   {
+    "href": "ATaxonomy.dc.html",
+    "text": "الأقسام والمدن"
+   },
+   {
+    "href": "ABanners.dc.html",
+    "text": "بانرات الرئيسية"
+   },
+   {
+    "href": "ACommission.dc.html",
+    "text": "العمولات والضريبة"
+   },
+   {
+    "href": "APayouts.dc.html",
+    "text": "السحوبات\n٥"
+   },
+   {
+    "href": "AFinance.dc.html",
+    "text": "المالية والتسويات"
+   },
+   {
+    "href": "APayments.dc.html",
+    "text": "بوابة الدفع"
+   },
+   {
+    "href": "AWebhooks.dc.html",
+    "text": "سجل ويب هوك الدفع"
+   },
+   {
+    "href": "ATemplates.dc.html",
+    "text": "قوالب الإشعارات"
+   },
+   {
+    "href": "ARoles.dc.html",
+    "text": "المستخدمين والأدوار"
+   },
+   {
+    "href": "AAudit.dc.html",
+    "text": "سجل التدقيق"
+   },
+   {
+    "href": "ABuyers.dc.html",
+    "text": "المشترون وطلبات البيانات"
+   },
+   {
+    "href": "ACampaigns.dc.html",
+    "text": "الحملات والكوبونات"
+   },
+   {
+    "href": "ASupport.dc.html",
+    "text": "الدعم\n٦"
+   },
+   {
+    "href": "ASeo.dc.html",
+    "text": "السيو"
+   },
+   {
+    "href": "AMarketing.dc.html",
+    "text": "الإعلانات والتتبع"
+   }
+  ]
+ },
+ "Welcome.dc.html": {
+  "page": "buyer",
+  "title": "أول فتح: أهلًا بك",
+  "links": [
+   {
+    "href": "Main.dc.html",
+    "text": "ابدأ التسوق"
+   },
+   {
+    "href": "LoginPassword.dc.html",
+    "text": "عندي حساب"
+   }
+  ]
+ },
+ "Guarantee.dc.html": {
+  "page": "buyer",
+  "title": "ضمان نَوْل",
+  "links": [
+   {
+    "href": "Product.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "سياسة الاسترجاع كاملة"
+   },
+   {
+    "href": "Main.dc.html",
+    "text": "تسوّق بأمان"
+   }
+  ]
+ },
+ "ChatMenu.dc.html": {
+  "page": "buyer",
+  "title": "خيارات المحادثة والبلاغ",
+  "links": [
+   {
+    "href": "FamilyStore.dc.html",
+    "text": "زيارة صفحة الأسرة"
+   },
+   {
+    "href": "CustomRequest.dc.html",
+    "text": "اطلب طلبًا خاصًا"
+   },
+   {
+    "href": "ChatMenu.dc.html",
+    "text": "كتم الإشعارات لهذه المحادثة"
+   },
+   {
+    "href": "ChatMenu.dc.html",
+    "text": "بلّغ عن المحادثة"
+   }
+  ]
+ },
+ "CustomRequest.dc.html": {
+  "page": "buyer",
+  "title": "طلب خاص من الأسرة",
+  "links": [
+   {
+    "href": "Chat.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "Chat.dc.html",
+    "text": "أرسل الطلب لأم فهد"
+   }
+  ]
+ },
+ "OrderPlaced.dc.html": {
+  "page": "buyer",
+  "title": "تم الطلب",
+  "links": [
+   {
+    "href": "InstallApp.dc.html",
+    "text": "تابع طلبك لحظة بلحظة\nثبّت نَوْل على شاشتك الرئيسية"
+   },
+   {
+    "href": "Tracking.dc.html",
+    "text": "تتبّع الطلب"
+   },
+   {
+    "href": "Main.dc.html",
+    "text": "كمّل التسوق"
+   }
+  ]
+ },
+ "Orders.dc.html": {
+  "page": "buyer",
+  "title": "طلباتي",
+  "links": [
+   {
+    "href": "Account.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "Tracking.dc.html",
+    "text": "تتبّع"
+   },
+   {
+    "href": "Chat.dc.html",
+    "text": "راسل الأسرة"
+   },
+   {
+    "href": "Tracking.dc.html",
+    "text": "تتبّع"
+   },
+   {
+    "href": "CancelOrder.dc.html",
+    "text": "إلغاء"
+   },
+   {
+    "href": "WriteReview.dc.html",
+    "text": "قيّم"
+   },
+   {
+    "href": "RepeatOrder.dc.html",
+    "text": "كرّره كل أسبوع"
+   },
+   {
+    "href": "Main.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "Category.dc.html",
+    "text": "الأقسام"
+   },
+   {
+    "href": "Cart.dc.html",
+    "text": "السلة"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "Account.dc.html",
+    "text": "حسابي"
+   }
+  ]
+ },
+ "CancelOrder.dc.html": {
+  "page": "buyer",
+  "title": "إلغاء جزء من الطلب",
+  "links": [
+   {
+    "href": "Orders.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "Tracking.dc.html",
+    "text": "تراجع"
+   },
+   {
+    "href": "Orders.dc.html",
+    "text": "ألغِ هذا الجزء"
+   }
+  ]
+ },
+ "LoginPassword.dc.html": {
+  "page": "buyer",
+  "title": "الدخول بكلمة السر (مع خطأ)",
+  "links": [
+   {
+    "href": "Main.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "ForgotPassword.dc.html",
+    "text": "نسيت كلمة السر؟"
+   },
+   {
+    "href": "Login.dc.html",
+    "text": "ادخل برمز يوصلك على الجوال"
+   },
+   {
+    "href": "Login.dc.html",
+    "text": "ابدأ من هنا"
+   }
+  ]
+ },
+ "ForgotPassword.dc.html": {
+  "page": "buyer",
+  "title": "استعادة كلمة السر",
+  "links": [
+   {
+    "href": "LoginPassword.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "Login.dc.html",
+    "text": "غيّر الرقم"
+   }
+  ]
+ },
+ "AddAddress.dc.html": {
+  "page": "buyer",
+  "title": "إضافة عنوان (مع خطأ)",
+  "links": [
+   {
+    "href": "Addresses.dc.html",
+    "text": "رجوع"
+   }
+  ]
+ },
+ "DeleteAccount.dc.html": {
+  "page": "buyer",
+  "title": "حذف الحساب",
+  "links": [
+   {
+    "href": "Account.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "Account.dc.html",
+    "text": "تراجع"
+   }
+  ]
+ },
+ "NoResults.dc.html": {
+  "page": "buyer",
+  "title": "لا نتائج بحث",
+  "links": [
+   {
+    "href": "Main.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "CustomRequest.dc.html",
+    "text": "ما لقيته؟ اطلبه خاص\nأرسل فكرتك لأسر الحلويات في الرياض، ويوص"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "أسرة موثّقة\nمعمول تمر بالسمن\nأم فهد · الرياض\n٩٥ ر.س"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "كوكيز بيتي ٢٠ حبة\nمطبخ ريم · الرياض\n١١٠ ر.س"
+   },
+   {
+    "href": "Main.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "Category.dc.html",
+    "text": "الأقسام"
+   },
+   {
+    "href": "Cart.dc.html",
+    "text": "السلة"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "Account.dc.html",
+    "text": "حسابي"
+   }
+  ]
+ },
+ "ServerError.dc.html": {
+  "page": "buyer",
+  "title": "خطأ في الخادم",
+  "links": [
+   {
+    "href": "Main.dc.html",
+    "text": "أعد المحاولة"
+   }
+  ]
+ },
+ "Maintenance.dc.html": {
+  "page": "buyer",
+  "title": "صيانة",
+  "links": [
+   {
+    "href": "Main.dc.html",
+    "text": "حدّث الصفحة"
+   }
+  ]
+ },
+ "Help.dc.html": {
+  "page": "buyer",
+  "title": "المساعدة",
+  "links": [
+   {
+    "href": "Account.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "Orders.dc.html",
+    "text": "طلبي\nالتتبع والإلغاء"
+   },
+   {
+    "href": "Guarantee.dc.html",
+    "text": "الدفع والضمان\nالاسترجاع والبلاغات"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الشحن\nالمدن والمدة"
+   },
+   {
+    "href": "Account.dc.html",
+    "text": "حسابي\nالدخول والبيانات"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "كلّم فريق نَوْل"
+   },
+   {
+    "href": "Main.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "Category.dc.html",
+    "text": "الأقسام"
+   },
+   {
+    "href": "Cart.dc.html",
+    "text": "السلة"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "Account.dc.html",
+    "text": "حسابي"
+   }
+  ]
+ },
+ "DCategory.dc.html": {
+  "page": "buyer",
+  "title": "القسم (كمبيوتر)",
+  "links": [
+   {
+    "href": "DHome.dc.html",
+    "text": ""
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "أكل وحلويات"
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "تطريز"
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "عطور وبخور"
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "عبايات"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "٢"
+   },
+   {
+    "href": "Notifications.dc.html",
+    "text": "٣"
+   },
+   {
+    "href": "DCart.dc.html",
+    "text": "٣"
+   },
+   {
+    "href": "DAccount.dc.html",
+    "text": "حسابي"
+   },
+   {
+    "href": "DHome.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "DCity.dc.html",
+    "text": "معمول بيتي في الرياض"
+   },
+   {
+    "href": "CustomRequest.dc.html",
+    "text": "اطلبه خاص"
+   },
+   {
+    "href": "DProduct.dc.html",
+    "text": "أسرة موثّقة\nمعمول تمر بالسمن\nمطبخ أم فهد · الرياض\n٩٥ ر.س\nيصل"
+   },
+   {
+    "href": "DProduct.dc.html",
+    "text": "أسرة موثّقة\nبقلاوة بالفستق\nبيت الجوهرة · بريدة\n٨٥ ر.س"
+   },
+   {
+    "href": "DProduct.dc.html",
+    "text": "كنافة عش بالفستق\nمطبخ ريم · الرياض\n١٢٠ ر.س\nيصل الثلاثاء"
+   },
+   {
+    "href": "DProduct.dc.html",
+    "text": "كوكيز بيتي ٢٠ حبة\nمطبخ ريم · الرياض\n١١٠ ر.س"
+   },
+   {
+    "href": "DProduct.dc.html",
+    "text": "أسرة موثّقة\nعلبة هدية: تمر وقهوة\nبيت الجوهرة · بريدة\n١٨٠ ر.س"
+   },
+   {
+    "href": "DProduct.dc.html",
+    "text": "عجينة سمبوسة جاهزة\nأم سلطان · الرياض\n٤٥ ر.س"
+   },
+   {
+    "href": "DProduct.dc.html",
+    "text": "أسرة موثّقة\nمعمول العيد ٥٠ حبة\nمطبخ أم فهد · الرياض\n٢١٠ ر.س"
+   },
+   {
+    "href": "DProduct.dc.html",
+    "text": "خبز بر بيتي\nأم سلطان · الرياض\n٢٥ ر.س\nيصل غدًا"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الاسترجاع"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الشحن"
+   },
+   {
+    "href": "Help.dc.html",
+    "text": "الأسئلة الشائعة"
+   },
+   {
+    "href": "Guarantee.dc.html",
+    "text": "ضمان نَوْل"
+   },
+   {
+    "href": "Join.dc.html",
+    "text": "انضمي لنَوْل"
+   },
+   {
+    "href": "Join.dc.html",
+    "text": "حاسبة الأرباح"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الشروط"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الخصوصية"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "تواصل معنا"
+   }
+  ]
+ },
+ "DCart.dc.html": {
+  "page": "buyer",
+  "title": "السلة (كمبيوتر)",
+  "links": [
+   {
+    "href": "DHome.dc.html",
+    "text": ""
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "أكل وحلويات"
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "تطريز"
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "عطور وبخور"
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "عبايات"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "٢"
+   },
+   {
+    "href": "Notifications.dc.html",
+    "text": "٣"
+   },
+   {
+    "href": "DCart.dc.html",
+    "text": "٣"
+   },
+   {
+    "href": "DAccount.dc.html",
+    "text": "حسابي"
+   },
+   {
+    "href": "Chat.dc.html",
+    "text": "راسل الأسرة"
+   },
+   {
+    "href": "DProduct.dc.html",
+    "text": "معمول تمر بالسمن"
+   },
+   {
+    "href": "Chat.dc.html",
+    "text": "راسل الأسرة"
+   },
+   {
+    "href": "DProduct.dc.html",
+    "text": "مبخرة فخار منقوشة"
+   },
+   {
+    "href": "DCheckout.dc.html",
+    "text": "إتمام الطلب"
+   },
+   {
+    "href": "Guarantee.dc.html",
+    "text": "دفعتك محفوظة عند نَوْل حتى تستلم."
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الاسترجاع"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الشحن"
+   },
+   {
+    "href": "Help.dc.html",
+    "text": "الأسئلة الشائعة"
+   },
+   {
+    "href": "Guarantee.dc.html",
+    "text": "ضمان نَوْل"
+   },
+   {
+    "href": "Join.dc.html",
+    "text": "انضمي لنَوْل"
+   },
+   {
+    "href": "Join.dc.html",
+    "text": "حاسبة الأرباح"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الشروط"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الخصوصية"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "تواصل معنا"
+   }
+  ]
+ },
+ "DCheckout.dc.html": {
+  "page": "buyer",
+  "title": "الدفع (كمبيوتر)",
+  "links": [
+   {
+    "href": "DHome.dc.html",
+    "text": ""
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "أكل وحلويات"
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "تطريز"
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "عطور وبخور"
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "عبايات"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "٢"
+   },
+   {
+    "href": "Notifications.dc.html",
+    "text": "٣"
+   },
+   {
+    "href": "DCart.dc.html",
+    "text": "٣"
+   },
+   {
+    "href": "DAccount.dc.html",
+    "text": "حسابي"
+   },
+   {
+    "href": "DCart.dc.html",
+    "text": "السلة"
+   },
+   {
+    "href": "PaymentPending.dc.html",
+    "text": "تابي · ٤ دفعات\ntabby"
+   },
+   {
+    "href": "PaymentPending.dc.html",
+    "text": "تمارا\ntamara"
+   },
+   {
+    "href": "OrderPlaced.dc.html",
+    "text": "ادفع ٣٨٥ ر.س بـ Apple Pay"
+   },
+   {
+    "href": "Guarantee.dc.html",
+    "text": "ضمان نَوْل: لا يصل المبلغ للأسرة إلا بعد ما تستلم."
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الشروط"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "سياسة الاسترجاع"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الاسترجاع"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الشحن"
+   },
+   {
+    "href": "Help.dc.html",
+    "text": "الأسئلة الشائعة"
+   },
+   {
+    "href": "Guarantee.dc.html",
+    "text": "ضمان نَوْل"
+   },
+   {
+    "href": "Join.dc.html",
+    "text": "انضمي لنَوْل"
+   },
+   {
+    "href": "Join.dc.html",
+    "text": "حاسبة الأرباح"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الشروط"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الخصوصية"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "تواصل معنا"
+   }
+  ]
+ },
+ "DAccount.dc.html": {
+  "page": "buyer",
+  "title": "طلباتي (كمبيوتر)",
+  "links": [
+   {
+    "href": "DHome.dc.html",
+    "text": ""
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "أكل وحلويات"
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "تطريز"
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "عطور وبخور"
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "عبايات"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "٢"
+   },
+   {
+    "href": "Notifications.dc.html",
+    "text": "٣"
+   },
+   {
+    "href": "DCart.dc.html",
+    "text": "٣"
+   },
+   {
+    "href": "DAccount.dc.html",
+    "text": "حسابي"
+   },
+   {
+    "href": "DAccount.dc.html",
+    "text": "طلباتي"
+   },
+   {
+    "href": "Favorites.dc.html",
+    "text": "المفضلة"
+   },
+   {
+    "href": "Addresses.dc.html",
+    "text": "العناوين"
+   },
+   {
+    "href": "NotifSettings.dc.html",
+    "text": "الإشعارات"
+   },
+   {
+    "href": "Help.dc.html",
+    "text": "المساعدة"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الخصوصية وبياناتي"
+   },
+   {
+    "href": "DeleteAccount.dc.html",
+    "text": "حذف الحساب"
+   },
+   {
+    "href": "Tracking.dc.html",
+    "text": "تتبّع"
+   },
+   {
+    "href": "Chat.dc.html",
+    "text": "راسل"
+   },
+   {
+    "href": "Tracking.dc.html",
+    "text": "تتبّع"
+   },
+   {
+    "href": "CancelOrder.dc.html",
+    "text": "إلغاء"
+   },
+   {
+    "href": "WriteReview.dc.html",
+    "text": "قيّم"
+   },
+   {
+    "href": "DCart.dc.html",
+    "text": "اطلبه مرة ثانية"
+   },
+   {
+    "href": "ReportProblem.dc.html",
+    "text": "بلّغ عن مشكلة"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الاسترجاع"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الشحن"
+   },
+   {
+    "href": "Help.dc.html",
+    "text": "الأسئلة الشائعة"
+   },
+   {
+    "href": "Guarantee.dc.html",
+    "text": "ضمان نَوْل"
+   },
+   {
+    "href": "Join.dc.html",
+    "text": "انضمي لنَوْل"
+   },
+   {
+    "href": "Join.dc.html",
+    "text": "حاسبة الأرباح"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الشروط"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الخصوصية"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "تواصل معنا"
+   }
+  ]
+ },
+ "VReg1.dc.html": {
+  "page": "vendor",
+  "title": "التسجيل ١: الحساب",
+  "links": [
+   {
+    "href": "Join.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "شروط البيع في نَوْل"
+   },
+   {
+    "href": "Register.dc.html",
+    "text": "التالي: المتجر"
+   }
+  ]
+ },
+ "VReg3.dc.html": {
+  "page": "vendor",
+  "title": "التسجيل ٣: الحساب البنكي",
+  "links": [
+   {
+    "href": "Register.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "Join.dc.html",
+    "text": "أكملي لاحقًا، نحفظ ما كتبتِه"
+   },
+   {
+    "href": "Register.dc.html",
+    "text": "السابق"
+   },
+   {
+    "href": "VReg4.dc.html",
+    "text": "التالي: المراجعة"
+   }
+  ]
+ },
+ "VReg4.dc.html": {
+  "page": "vendor",
+  "title": "التسجيل ٤: المراجعة والإرسال",
+  "links": [
+   {
+    "href": "VReg3.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "VReg1.dc.html",
+    "text": "تعديل"
+   },
+   {
+    "href": "Register.dc.html",
+    "text": "تعديل"
+   },
+   {
+    "href": "Register.dc.html",
+    "text": "تعديل"
+   },
+   {
+    "href": "Register.dc.html",
+    "text": "تعديل"
+   },
+   {
+    "href": "VReg3.dc.html",
+    "text": "تعديل"
+   },
+   {
+    "href": "Review.dc.html",
+    "text": "أرسلي طلبي للمراجعة"
+   }
+  ]
+ },
+ "VBank.dc.html": {
+  "page": "vendor",
+  "title": "تغيير الحساب البنكي برمز",
+  "links": [
+   {
+    "href": "VSettings.dc.html",
+    "text": "رجوع"
+   }
+  ]
+ },
+ "VCancels.dc.html": {
+  "page": "vendor",
+  "title": "طلبات الإلغاء والاسترجاع",
+  "links": [
+   {
+    "href": "VOrders.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "VDispute.dc.html",
+    "text": "افتحي البلاغ"
+   },
+   {
+    "href": "VChat.dc.html",
+    "text": "راسلي المشترية"
+   },
+   {
+    "href": "VHome.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "VOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "VProducts.dc.html",
+    "text": "المنتجات"
+   },
+   {
+    "href": "VMessages.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "Wallet.dc.html",
+    "text": "المحفظة"
+   }
+  ]
+ },
+ "VChat.dc.html": {
+  "page": "vendor",
+  "title": "محادثة الأسرة والعروض",
+  "links": [
+   {
+    "href": "VMessages.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "ChatMenu.dc.html",
+    "text": "خيارات"
+   },
+   {
+    "href": "VOffer.dc.html",
+    "text": "عرض خاص"
+   }
+  ]
+ },
+ "VOffer.dc.html": {
+  "page": "vendor",
+  "title": "إرسال عرض خاص",
+  "links": [
+   {
+    "href": "VChat.dc.html",
+    "text": "إغلاق"
+   },
+   {
+    "href": "VChat.dc.html",
+    "text": "أرسلي العرض"
+   }
+  ]
+ },
+ "AFamilies.dc.html": {
+  "page": "admin",
+  "title": "الأسر",
+  "links": [
+   {
+    "href": "ADashboard.dc.html",
+    "text": "لوحة المؤشرات"
+   },
+   {
+    "href": "AApplications.dc.html",
+    "text": "طلبات الأسر\n٧"
+   },
+   {
+    "href": "AFamilies.dc.html",
+    "text": "الأسر"
+   },
+   {
+    "href": "AProducts.dc.html",
+    "text": "مراجعة المنتجات\n١٢"
+   },
+   {
+    "href": "AOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "ADisputes.dc.html",
+    "text": "النزاعات\n٣"
+   },
+   {
+    "href": "AChatReports.dc.html",
+    "text": "بلاغات الشات\n٢"
+   },
+   {
+    "href": "ATaxonomy.dc.html",
+    "text": "الأقسام والمدن"
+   },
+   {
+    "href": "ABanners.dc.html",
+    "text": "بانرات الرئيسية"
+   },
+   {
+    "href": "ACommission.dc.html",
+    "text": "العمولات والضريبة"
+   },
+   {
+    "href": "APayouts.dc.html",
+    "text": "السحوبات\n٥"
+   },
+   {
+    "href": "AFinance.dc.html",
+    "text": "المالية والتسويات"
+   },
+   {
+    "href": "APayments.dc.html",
+    "text": "بوابة الدفع"
+   },
+   {
+    "href": "AWebhooks.dc.html",
+    "text": "سجل ويب هوك الدفع"
+   },
+   {
+    "href": "ATemplates.dc.html",
+    "text": "قوالب الإشعارات"
+   },
+   {
+    "href": "ARoles.dc.html",
+    "text": "المستخدمين والأدوار"
+   },
+   {
+    "href": "AAudit.dc.html",
+    "text": "سجل التدقيق"
+   },
+   {
+    "href": "ABuyers.dc.html",
+    "text": "المشترون وطلبات البيانات"
+   },
+   {
+    "href": "ACampaigns.dc.html",
+    "text": "الحملات والكوبونات"
+   },
+   {
+    "href": "ASupport.dc.html",
+    "text": "الدعم\n٦"
+   },
+   {
+    "href": "ASeo.dc.html",
+    "text": "السيو"
+   },
+   {
+    "href": "AMarketing.dc.html",
+    "text": "الإعلانات والتتبع"
+   }
+  ]
+ },
+ "AOrders.dc.html": {
+  "page": "admin",
+  "title": "الطلبات",
+  "links": [
+   {
+    "href": "ADashboard.dc.html",
+    "text": "لوحة المؤشرات"
+   },
+   {
+    "href": "AApplications.dc.html",
+    "text": "طلبات الأسر\n٧"
+   },
+   {
+    "href": "AFamilies.dc.html",
+    "text": "الأسر"
+   },
+   {
+    "href": "AProducts.dc.html",
+    "text": "مراجعة المنتجات\n١٢"
+   },
+   {
+    "href": "AOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "ADisputes.dc.html",
+    "text": "النزاعات\n٣"
+   },
+   {
+    "href": "AChatReports.dc.html",
+    "text": "بلاغات الشات\n٢"
+   },
+   {
+    "href": "ATaxonomy.dc.html",
+    "text": "الأقسام والمدن"
+   },
+   {
+    "href": "ABanners.dc.html",
+    "text": "بانرات الرئيسية"
+   },
+   {
+    "href": "ACommission.dc.html",
+    "text": "العمولات والضريبة"
+   },
+   {
+    "href": "APayouts.dc.html",
+    "text": "السحوبات\n٥"
+   },
+   {
+    "href": "AFinance.dc.html",
+    "text": "المالية والتسويات"
+   },
+   {
+    "href": "APayments.dc.html",
+    "text": "بوابة الدفع"
+   },
+   {
+    "href": "AWebhooks.dc.html",
+    "text": "سجل ويب هوك الدفع"
+   },
+   {
+    "href": "ATemplates.dc.html",
+    "text": "قوالب الإشعارات"
+   },
+   {
+    "href": "ARoles.dc.html",
+    "text": "المستخدمين والأدوار"
+   },
+   {
+    "href": "AAudit.dc.html",
+    "text": "سجل التدقيق"
+   },
+   {
+    "href": "ABuyers.dc.html",
+    "text": "المشترون وطلبات البيانات"
+   },
+   {
+    "href": "ACampaigns.dc.html",
+    "text": "الحملات والكوبونات"
+   },
+   {
+    "href": "ASupport.dc.html",
+    "text": "الدعم\n٦"
+   },
+   {
+    "href": "ASeo.dc.html",
+    "text": "السيو"
+   },
+   {
+    "href": "AMarketing.dc.html",
+    "text": "الإعلانات والتتبع"
+   }
+  ]
+ },
+ "ATaxonomy.dc.html": {
+  "page": "admin",
+  "title": "الأقسام والمدن",
+  "links": [
+   {
+    "href": "ADashboard.dc.html",
+    "text": "لوحة المؤشرات"
+   },
+   {
+    "href": "AApplications.dc.html",
+    "text": "طلبات الأسر\n٧"
+   },
+   {
+    "href": "AFamilies.dc.html",
+    "text": "الأسر"
+   },
+   {
+    "href": "AProducts.dc.html",
+    "text": "مراجعة المنتجات\n١٢"
+   },
+   {
+    "href": "AOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "ADisputes.dc.html",
+    "text": "النزاعات\n٣"
+   },
+   {
+    "href": "AChatReports.dc.html",
+    "text": "بلاغات الشات\n٢"
+   },
+   {
+    "href": "ATaxonomy.dc.html",
+    "text": "الأقسام والمدن"
+   },
+   {
+    "href": "ABanners.dc.html",
+    "text": "بانرات الرئيسية"
+   },
+   {
+    "href": "ACommission.dc.html",
+    "text": "العمولات والضريبة"
+   },
+   {
+    "href": "APayouts.dc.html",
+    "text": "السحوبات\n٥"
+   },
+   {
+    "href": "AFinance.dc.html",
+    "text": "المالية والتسويات"
+   },
+   {
+    "href": "APayments.dc.html",
+    "text": "بوابة الدفع"
+   },
+   {
+    "href": "AWebhooks.dc.html",
+    "text": "سجل ويب هوك الدفع"
+   },
+   {
+    "href": "ATemplates.dc.html",
+    "text": "قوالب الإشعارات"
+   },
+   {
+    "href": "ARoles.dc.html",
+    "text": "المستخدمين والأدوار"
+   },
+   {
+    "href": "AAudit.dc.html",
+    "text": "سجل التدقيق"
+   },
+   {
+    "href": "ABuyers.dc.html",
+    "text": "المشترون وطلبات البيانات"
+   },
+   {
+    "href": "ACampaigns.dc.html",
+    "text": "الحملات والكوبونات"
+   },
+   {
+    "href": "ASupport.dc.html",
+    "text": "الدعم\n٦"
+   },
+   {
+    "href": "ASeo.dc.html",
+    "text": "السيو"
+   },
+   {
+    "href": "AMarketing.dc.html",
+    "text": "الإعلانات والتتبع"
+   }
+  ]
+ },
+ "ABanners.dc.html": {
+  "page": "admin",
+  "title": "بانرات الرئيسية",
+  "links": [
+   {
+    "href": "ADashboard.dc.html",
+    "text": "لوحة المؤشرات"
+   },
+   {
+    "href": "AApplications.dc.html",
+    "text": "طلبات الأسر\n٧"
+   },
+   {
+    "href": "AFamilies.dc.html",
+    "text": "الأسر"
+   },
+   {
+    "href": "AProducts.dc.html",
+    "text": "مراجعة المنتجات\n١٢"
+   },
+   {
+    "href": "AOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "ADisputes.dc.html",
+    "text": "النزاعات\n٣"
+   },
+   {
+    "href": "AChatReports.dc.html",
+    "text": "بلاغات الشات\n٢"
+   },
+   {
+    "href": "ATaxonomy.dc.html",
+    "text": "الأقسام والمدن"
+   },
+   {
+    "href": "ABanners.dc.html",
+    "text": "بانرات الرئيسية"
+   },
+   {
+    "href": "ACommission.dc.html",
+    "text": "العمولات والضريبة"
+   },
+   {
+    "href": "APayouts.dc.html",
+    "text": "السحوبات\n٥"
+   },
+   {
+    "href": "AFinance.dc.html",
+    "text": "المالية والتسويات"
+   },
+   {
+    "href": "APayments.dc.html",
+    "text": "بوابة الدفع"
+   },
+   {
+    "href": "AWebhooks.dc.html",
+    "text": "سجل ويب هوك الدفع"
+   },
+   {
+    "href": "ATemplates.dc.html",
+    "text": "قوالب الإشعارات"
+   },
+   {
+    "href": "ARoles.dc.html",
+    "text": "المستخدمين والأدوار"
+   },
+   {
+    "href": "AAudit.dc.html",
+    "text": "سجل التدقيق"
+   },
+   {
+    "href": "ABuyers.dc.html",
+    "text": "المشترون وطلبات البيانات"
+   },
+   {
+    "href": "ACampaigns.dc.html",
+    "text": "الحملات والكوبونات"
+   },
+   {
+    "href": "ASupport.dc.html",
+    "text": "الدعم\n٦"
+   },
+   {
+    "href": "ASeo.dc.html",
+    "text": "السيو"
+   },
+   {
+    "href": "AMarketing.dc.html",
+    "text": "الإعلانات والتتبع"
+   }
+  ]
+ },
+ "APayments.dc.html": {
+  "page": "admin",
+  "title": "إعدادات بوابة الدفع",
+  "links": [
+   {
+    "href": "ADashboard.dc.html",
+    "text": "لوحة المؤشرات"
+   },
+   {
+    "href": "AApplications.dc.html",
+    "text": "طلبات الأسر\n٧"
+   },
+   {
+    "href": "AFamilies.dc.html",
+    "text": "الأسر"
+   },
+   {
+    "href": "AProducts.dc.html",
+    "text": "مراجعة المنتجات\n١٢"
+   },
+   {
+    "href": "AOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "ADisputes.dc.html",
+    "text": "النزاعات\n٣"
+   },
+   {
+    "href": "AChatReports.dc.html",
+    "text": "بلاغات الشات\n٢"
+   },
+   {
+    "href": "ATaxonomy.dc.html",
+    "text": "الأقسام والمدن"
+   },
+   {
+    "href": "ABanners.dc.html",
+    "text": "بانرات الرئيسية"
+   },
+   {
+    "href": "ACommission.dc.html",
+    "text": "العمولات والضريبة"
+   },
+   {
+    "href": "APayouts.dc.html",
+    "text": "السحوبات\n٥"
+   },
+   {
+    "href": "AFinance.dc.html",
+    "text": "المالية والتسويات"
+   },
+   {
+    "href": "APayments.dc.html",
+    "text": "بوابة الدفع"
+   },
+   {
+    "href": "AWebhooks.dc.html",
+    "text": "سجل ويب هوك الدفع"
+   },
+   {
+    "href": "ATemplates.dc.html",
+    "text": "قوالب الإشعارات"
+   },
+   {
+    "href": "ARoles.dc.html",
+    "text": "المستخدمين والأدوار"
+   },
+   {
+    "href": "AAudit.dc.html",
+    "text": "سجل التدقيق"
+   },
+   {
+    "href": "ABuyers.dc.html",
+    "text": "المشترون وطلبات البيانات"
+   },
+   {
+    "href": "ACampaigns.dc.html",
+    "text": "الحملات والكوبونات"
+   },
+   {
+    "href": "ASupport.dc.html",
+    "text": "الدعم\n٦"
+   },
+   {
+    "href": "ASeo.dc.html",
+    "text": "السيو"
+   },
+   {
+    "href": "AMarketing.dc.html",
+    "text": "الإعلانات والتتبع"
+   },
+   {
+    "href": "AWebhooks.dc.html",
+    "text": "٠ · افتح السجل"
+   }
+  ]
+ },
+ "States.dc.html": {
+  "page": "kit",
+  "title": "الحالات والتفاعل",
+  "links": [
+   {
+    "href": "Cart.dc.html",
+    "text": "اعرض السلة"
+   }
+  ]
+ },
+ "ProductSoldOut.dc.html": {
+  "page": "buyer",
+  "title": "نفدت الكمية + بلّغني",
+  "links": [
+   {
+    "href": "FamilyStore.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "مشاركة"
+   },
+   {
+    "href": "FamilyStore.dc.html",
+    "text": "مطبخ ريم · الرياض"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "كنافة عش بالفستق\nمطبخ ريم\n١٢٠ ر.س"
+   },
+   {
+    "href": "Product.dc.html",
+    "text": "بقلاوة بالفستق\nمطبخ ريم\n٨٥ ر.س"
+   }
+  ]
+ },
+ "ProductPreorder.dc.html": {
+  "page": "buyer",
+  "title": "طلب مسبق + سعر الكمية + التقسيط",
+  "links": [
+   {
+    "href": "Main.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "Favorites.dc.html",
+    "text": "أضف للمفضلة"
+   },
+   {
+    "href": "FamilyStore.dc.html",
+    "text": "مطبخ أم فهد · الرياض"
+   },
+   {
+    "href": "Guarantee.dc.html",
+    "text": "تدفع الآن، والمبلغ محفوظ عند نَوْل حتى تستلم. لو تأخر الشحن "
+   },
+   {
+    "href": "Cart.dc.html",
+    "text": "اطلب مسبقًا"
+   }
+  ]
+ },
+ "RepeatOrder.dc.html": {
+  "page": "buyer",
+  "title": "كرّر الطلب (تذكير)",
+  "links": [
+   {
+    "href": "Orders.dc.html",
+    "text": "إغلاق"
+   },
+   {
+    "href": "Orders.dc.html",
+    "text": "فعّل التذكير"
+   }
+  ]
+ },
+ "PaymentPending.dc.html": {
+  "page": "buyer",
+  "title": "بانتظار تأكيد الدفع",
+  "links": [
+   {
+    "href": "Orders.dc.html",
+    "text": "اذهب إلى طلباتي"
+   }
+  ]
+ },
+ "IntegrationStates.dc.html": {
+  "page": "kit",
+  "title": "حالات تعطل الخدمات الخارجية",
+  "links": [
+   {
+    "href": "Chat.dc.html",
+    "text": "راسل الأسرة"
+   }
+  ]
+ },
+ "VCoupons.dc.html": {
+  "page": "vendor",
+  "title": "أكواد الخصم",
+  "links": [
+   {
+    "href": "VSettings.dc.html",
+    "text": "رجوع"
+   }
+  ]
+ },
+ "VBulk.dc.html": {
+  "page": "vendor",
+  "title": "إضافة منتجات من ملف",
+  "links": [
+   {
+    "href": "VProducts.dc.html",
+    "text": "رجوع"
+   }
+  ]
+ },
+ "VPrint.dc.html": {
+  "page": "vendor",
+  "title": "طباعة ورقة التغليف والملصق",
+  "links": [
+   {
+    "href": "VOrder.dc.html",
+    "text": "رجوع"
+   }
+  ]
+ },
+ "VInvoices.dc.html": {
+  "page": "vendor",
+  "title": "الفواتير والمستندات",
+  "links": [
+   {
+    "href": "Wallet.dc.html",
+    "text": "رجوع"
+   },
+   {
+    "href": "VHome.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "VOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "VProducts.dc.html",
+    "text": "المنتجات"
+   },
+   {
+    "href": "VMessages.dc.html",
+    "text": "الرسائل"
+   },
+   {
+    "href": "Wallet.dc.html",
+    "text": "المحفظة"
+   }
+  ]
+ },
+ "VStoreProfile.dc.html": {
+  "page": "vendor",
+  "title": "بيانات المتجر وقصته",
+  "links": [
+   {
+    "href": "VSettings.dc.html",
+    "text": "رجوع"
+   }
+  ]
+ },
+ "AFinance.dc.html": {
+  "page": "admin",
+  "title": "المالية والتسويات",
+  "links": [
+   {
+    "href": "ADashboard.dc.html",
+    "text": "لوحة المؤشرات"
+   },
+   {
+    "href": "AApplications.dc.html",
+    "text": "طلبات الأسر\n٧"
+   },
+   {
+    "href": "AFamilies.dc.html",
+    "text": "الأسر"
+   },
+   {
+    "href": "AProducts.dc.html",
+    "text": "مراجعة المنتجات\n١٢"
+   },
+   {
+    "href": "AOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "ADisputes.dc.html",
+    "text": "النزاعات\n٣"
+   },
+   {
+    "href": "AChatReports.dc.html",
+    "text": "بلاغات الشات\n٢"
+   },
+   {
+    "href": "ATaxonomy.dc.html",
+    "text": "الأقسام والمدن"
+   },
+   {
+    "href": "ABanners.dc.html",
+    "text": "بانرات الرئيسية"
+   },
+   {
+    "href": "ACommission.dc.html",
+    "text": "العمولات والضريبة"
+   },
+   {
+    "href": "APayouts.dc.html",
+    "text": "السحوبات\n٥"
+   },
+   {
+    "href": "AFinance.dc.html",
+    "text": "المالية والتسويات"
+   },
+   {
+    "href": "APayments.dc.html",
+    "text": "بوابة الدفع"
+   },
+   {
+    "href": "AWebhooks.dc.html",
+    "text": "سجل ويب هوك الدفع"
+   },
+   {
+    "href": "ATemplates.dc.html",
+    "text": "قوالب الإشعارات"
+   },
+   {
+    "href": "ARoles.dc.html",
+    "text": "المستخدمين والأدوار"
+   },
+   {
+    "href": "AAudit.dc.html",
+    "text": "سجل التدقيق"
+   },
+   {
+    "href": "ABuyers.dc.html",
+    "text": "المشترون وطلبات البيانات"
+   },
+   {
+    "href": "ACampaigns.dc.html",
+    "text": "الحملات والكوبونات"
+   },
+   {
+    "href": "ASupport.dc.html",
+    "text": "الدعم\n٦"
+   },
+   {
+    "href": "ASeo.dc.html",
+    "text": "السيو"
+   },
+   {
+    "href": "AMarketing.dc.html",
+    "text": "الإعلانات والتتبع"
+   }
+  ]
+ },
+ "ABuyers.dc.html": {
+  "page": "admin",
+  "title": "المشترون وطلبات البيانات",
+  "links": [
+   {
+    "href": "ADashboard.dc.html",
+    "text": "لوحة المؤشرات"
+   },
+   {
+    "href": "AApplications.dc.html",
+    "text": "طلبات الأسر\n٧"
+   },
+   {
+    "href": "AFamilies.dc.html",
+    "text": "الأسر"
+   },
+   {
+    "href": "AProducts.dc.html",
+    "text": "مراجعة المنتجات\n١٢"
+   },
+   {
+    "href": "AOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "ADisputes.dc.html",
+    "text": "النزاعات\n٣"
+   },
+   {
+    "href": "AChatReports.dc.html",
+    "text": "بلاغات الشات\n٢"
+   },
+   {
+    "href": "ATaxonomy.dc.html",
+    "text": "الأقسام والمدن"
+   },
+   {
+    "href": "ABanners.dc.html",
+    "text": "بانرات الرئيسية"
+   },
+   {
+    "href": "ACommission.dc.html",
+    "text": "العمولات والضريبة"
+   },
+   {
+    "href": "APayouts.dc.html",
+    "text": "السحوبات\n٥"
+   },
+   {
+    "href": "AFinance.dc.html",
+    "text": "المالية والتسويات"
+   },
+   {
+    "href": "APayments.dc.html",
+    "text": "بوابة الدفع"
+   },
+   {
+    "href": "AWebhooks.dc.html",
+    "text": "سجل ويب هوك الدفع"
+   },
+   {
+    "href": "ATemplates.dc.html",
+    "text": "قوالب الإشعارات"
+   },
+   {
+    "href": "ARoles.dc.html",
+    "text": "المستخدمين والأدوار"
+   },
+   {
+    "href": "AAudit.dc.html",
+    "text": "سجل التدقيق"
+   },
+   {
+    "href": "ABuyers.dc.html",
+    "text": "المشترون وطلبات البيانات"
+   },
+   {
+    "href": "ACampaigns.dc.html",
+    "text": "الحملات والكوبونات"
+   },
+   {
+    "href": "ASupport.dc.html",
+    "text": "الدعم\n٦"
+   },
+   {
+    "href": "ASeo.dc.html",
+    "text": "السيو"
+   },
+   {
+    "href": "AMarketing.dc.html",
+    "text": "الإعلانات والتتبع"
+   }
+  ]
+ },
+ "ACampaigns.dc.html": {
+  "page": "admin",
+  "title": "الحملات والكوبونات",
+  "links": [
+   {
+    "href": "ADashboard.dc.html",
+    "text": "لوحة المؤشرات"
+   },
+   {
+    "href": "AApplications.dc.html",
+    "text": "طلبات الأسر\n٧"
+   },
+   {
+    "href": "AFamilies.dc.html",
+    "text": "الأسر"
+   },
+   {
+    "href": "AProducts.dc.html",
+    "text": "مراجعة المنتجات\n١٢"
+   },
+   {
+    "href": "AOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "ADisputes.dc.html",
+    "text": "النزاعات\n٣"
+   },
+   {
+    "href": "AChatReports.dc.html",
+    "text": "بلاغات الشات\n٢"
+   },
+   {
+    "href": "ATaxonomy.dc.html",
+    "text": "الأقسام والمدن"
+   },
+   {
+    "href": "ABanners.dc.html",
+    "text": "بانرات الرئيسية"
+   },
+   {
+    "href": "ACommission.dc.html",
+    "text": "العمولات والضريبة"
+   },
+   {
+    "href": "APayouts.dc.html",
+    "text": "السحوبات\n٥"
+   },
+   {
+    "href": "AFinance.dc.html",
+    "text": "المالية والتسويات"
+   },
+   {
+    "href": "APayments.dc.html",
+    "text": "بوابة الدفع"
+   },
+   {
+    "href": "AWebhooks.dc.html",
+    "text": "سجل ويب هوك الدفع"
+   },
+   {
+    "href": "ATemplates.dc.html",
+    "text": "قوالب الإشعارات"
+   },
+   {
+    "href": "ARoles.dc.html",
+    "text": "المستخدمين والأدوار"
+   },
+   {
+    "href": "AAudit.dc.html",
+    "text": "سجل التدقيق"
+   },
+   {
+    "href": "ABuyers.dc.html",
+    "text": "المشترون وطلبات البيانات"
+   },
+   {
+    "href": "ACampaigns.dc.html",
+    "text": "الحملات والكوبونات"
+   },
+   {
+    "href": "ASupport.dc.html",
+    "text": "الدعم\n٦"
+   },
+   {
+    "href": "ASeo.dc.html",
+    "text": "السيو"
+   },
+   {
+    "href": "AMarketing.dc.html",
+    "text": "الإعلانات والتتبع"
+   }
+  ]
+ },
+ "ASupport.dc.html": {
+  "page": "admin",
+  "title": "صندوق الدعم",
+  "links": [
+   {
+    "href": "ADashboard.dc.html",
+    "text": "لوحة المؤشرات"
+   },
+   {
+    "href": "AApplications.dc.html",
+    "text": "طلبات الأسر\n٧"
+   },
+   {
+    "href": "AFamilies.dc.html",
+    "text": "الأسر"
+   },
+   {
+    "href": "AProducts.dc.html",
+    "text": "مراجعة المنتجات\n١٢"
+   },
+   {
+    "href": "AOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "ADisputes.dc.html",
+    "text": "النزاعات\n٣"
+   },
+   {
+    "href": "AChatReports.dc.html",
+    "text": "بلاغات الشات\n٢"
+   },
+   {
+    "href": "ATaxonomy.dc.html",
+    "text": "الأقسام والمدن"
+   },
+   {
+    "href": "ABanners.dc.html",
+    "text": "بانرات الرئيسية"
+   },
+   {
+    "href": "ACommission.dc.html",
+    "text": "العمولات والضريبة"
+   },
+   {
+    "href": "APayouts.dc.html",
+    "text": "السحوبات\n٥"
+   },
+   {
+    "href": "AFinance.dc.html",
+    "text": "المالية والتسويات"
+   },
+   {
+    "href": "APayments.dc.html",
+    "text": "بوابة الدفع"
+   },
+   {
+    "href": "AWebhooks.dc.html",
+    "text": "سجل ويب هوك الدفع"
+   },
+   {
+    "href": "ATemplates.dc.html",
+    "text": "قوالب الإشعارات"
+   },
+   {
+    "href": "ARoles.dc.html",
+    "text": "المستخدمين والأدوار"
+   },
+   {
+    "href": "AAudit.dc.html",
+    "text": "سجل التدقيق"
+   },
+   {
+    "href": "ABuyers.dc.html",
+    "text": "المشترون وطلبات البيانات"
+   },
+   {
+    "href": "ACampaigns.dc.html",
+    "text": "الحملات والكوبونات"
+   },
+   {
+    "href": "ASupport.dc.html",
+    "text": "الدعم\n٦"
+   },
+   {
+    "href": "ASeo.dc.html",
+    "text": "السيو"
+   },
+   {
+    "href": "AMarketing.dc.html",
+    "text": "الإعلانات والتتبع"
+   }
+  ]
+ },
+ "DCity.dc.html": {
+  "page": "buyer",
+  "title": "صفحة مدينة (سيو وإعلانات)",
+  "links": [
+   {
+    "href": "DHome.dc.html",
+    "text": ""
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "أكل وحلويات"
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "تطريز"
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "عطور وبخور"
+   },
+   {
+    "href": "DCategory.dc.html",
+    "text": "عبايات"
+   },
+   {
+    "href": "Messages.dc.html",
+    "text": "٢"
+   },
+   {
+    "href": "Notifications.dc.html",
+    "text": "٣"
+   },
+   {
+    "href": "DCart.dc.html",
+    "text": "٣"
+   },
+   {
+    "href": "DAccount.dc.html",
+    "text": "حسابي"
+   },
+   {
+    "href": "DHome.dc.html",
+    "text": "الرئيسية"
+   },
+   {
+    "href": "CustomRequest.dc.html",
+    "text": "اطلب علبة خاصة لمناسبتك"
+   },
+   {
+    "href": "DProduct.dc.html",
+    "text": "معمول تمر بالسمن\nمطبخ أم فهد\n٩٥ ر.س\nيصل الثلاثاء"
+   },
+   {
+    "href": "DProduct.dc.html",
+    "text": "معمول فستق ١٢ حبة\nمطبخ ريم\n٦٥ ر.س"
+   },
+   {
+    "href": "DProduct.dc.html",
+    "text": "معمول العيد ٥٠ حبة\nمطبخ أم فهد\n٢١٠ ر.س\nطلب مسبق"
+   },
+   {
+    "href": "DProduct.dc.html",
+    "text": "كليجا بالتمر\nأم سلطان\n٤٥ ر.س"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الاسترجاع"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الشحن"
+   },
+   {
+    "href": "Help.dc.html",
+    "text": "الأسئلة الشائعة"
+   },
+   {
+    "href": "Guarantee.dc.html",
+    "text": "ضمان نَوْل"
+   },
+   {
+    "href": "Join.dc.html",
+    "text": "انضمي لنَوْل"
+   },
+   {
+    "href": "Join.dc.html",
+    "text": "حاسبة الأرباح"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الشروط"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "الخصوصية"
+   },
+   {
+    "href": "Policy.dc.html",
+    "text": "تواصل معنا"
+   }
+  ]
+ },
+ "ASeo.dc.html": {
+  "page": "admin",
+  "title": "السيو",
+  "links": [
+   {
+    "href": "ADashboard.dc.html",
+    "text": "لوحة المؤشرات"
+   },
+   {
+    "href": "AApplications.dc.html",
+    "text": "طلبات الأسر\n٧"
+   },
+   {
+    "href": "AFamilies.dc.html",
+    "text": "الأسر"
+   },
+   {
+    "href": "AProducts.dc.html",
+    "text": "مراجعة المنتجات\n١٢"
+   },
+   {
+    "href": "AOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "ADisputes.dc.html",
+    "text": "النزاعات\n٣"
+   },
+   {
+    "href": "AChatReports.dc.html",
+    "text": "بلاغات الشات\n٢"
+   },
+   {
+    "href": "ATaxonomy.dc.html",
+    "text": "الأقسام والمدن"
+   },
+   {
+    "href": "ABanners.dc.html",
+    "text": "بانرات الرئيسية"
+   },
+   {
+    "href": "ACommission.dc.html",
+    "text": "العمولات والضريبة"
+   },
+   {
+    "href": "APayouts.dc.html",
+    "text": "السحوبات\n٥"
+   },
+   {
+    "href": "AFinance.dc.html",
+    "text": "المالية والتسويات"
+   },
+   {
+    "href": "APayments.dc.html",
+    "text": "بوابة الدفع"
+   },
+   {
+    "href": "AWebhooks.dc.html",
+    "text": "سجل ويب هوك الدفع"
+   },
+   {
+    "href": "ATemplates.dc.html",
+    "text": "قوالب الإشعارات"
+   },
+   {
+    "href": "ARoles.dc.html",
+    "text": "المستخدمين والأدوار"
+   },
+   {
+    "href": "AAudit.dc.html",
+    "text": "سجل التدقيق"
+   },
+   {
+    "href": "ABuyers.dc.html",
+    "text": "المشترون وطلبات البيانات"
+   },
+   {
+    "href": "ACampaigns.dc.html",
+    "text": "الحملات والكوبونات"
+   },
+   {
+    "href": "ASupport.dc.html",
+    "text": "الدعم\n٦"
+   },
+   {
+    "href": "ASeo.dc.html",
+    "text": "السيو"
+   },
+   {
+    "href": "AMarketing.dc.html",
+    "text": "الإعلانات والتتبع"
+   }
+  ]
+ },
+ "AMarketing.dc.html": {
+  "page": "admin",
+  "title": "الإعلانات والتتبع",
+  "links": [
+   {
+    "href": "ADashboard.dc.html",
+    "text": "لوحة المؤشرات"
+   },
+   {
+    "href": "AApplications.dc.html",
+    "text": "طلبات الأسر\n٧"
+   },
+   {
+    "href": "AFamilies.dc.html",
+    "text": "الأسر"
+   },
+   {
+    "href": "AProducts.dc.html",
+    "text": "مراجعة المنتجات\n١٢"
+   },
+   {
+    "href": "AOrders.dc.html",
+    "text": "الطلبات"
+   },
+   {
+    "href": "ADisputes.dc.html",
+    "text": "النزاعات\n٣"
+   },
+   {
+    "href": "AChatReports.dc.html",
+    "text": "بلاغات الشات\n٢"
+   },
+   {
+    "href": "ATaxonomy.dc.html",
+    "text": "الأقسام والمدن"
+   },
+   {
+    "href": "ABanners.dc.html",
+    "text": "بانرات الرئيسية"
+   },
+   {
+    "href": "ACommission.dc.html",
+    "text": "العمولات والضريبة"
+   },
+   {
+    "href": "APayouts.dc.html",
+    "text": "السحوبات\n٥"
+   },
+   {
+    "href": "AFinance.dc.html",
+    "text": "المالية والتسويات"
+   },
+   {
+    "href": "APayments.dc.html",
+    "text": "بوابة الدفع"
+   },
+   {
+    "href": "AWebhooks.dc.html",
+    "text": "سجل ويب هوك الدفع"
+   },
+   {
+    "href": "ATemplates.dc.html",
+    "text": "قوالب الإشعارات"
+   },
+   {
+    "href": "ARoles.dc.html",
+    "text": "المستخدمين والأدوار"
+   },
+   {
+    "href": "AAudit.dc.html",
+    "text": "سجل التدقيق"
+   },
+   {
+    "href": "ABuyers.dc.html",
+    "text": "المشترون وطلبات البيانات"
+   },
+   {
+    "href": "ACampaigns.dc.html",
+    "text": "الحملات والكوبونات"
+   },
+   {
+    "href": "ASupport.dc.html",
+    "text": "الدعم\n٦"
+   },
+   {
+    "href": "ASeo.dc.html",
+    "text": "السيو"
+   },
+   {
+    "href": "AMarketing.dc.html",
+    "text": "الإعلانات والتتبع"
+   }
+  ]
+ }
+}
