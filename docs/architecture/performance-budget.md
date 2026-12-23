@@ -31,7 +31,29 @@ Rules behind the numbers:
 - **JavaScript:** Interactivity API and small view scripts only; no jQuery, no React bundle on the storefront. Scripts load per block and per page.
 - **Fonts:** two families (IBM Plex Sans Arabic 400/500/600, Reem Kufi 600 for display only), self-hosted WOFF2, Arabic and Latin subsets split with `unicode-range`, `font-display: swap`, the body font preloaded. Total ≤ 110 KB.
 - **Images:** WebP (AVIF where the server supports it), `srcset` with 360, 540, 720 and 1080 px widths; product card ≤ 40 KB at 2×, main product photo ≤ 120 KB; `fetchpriority="high"` on the LCP image, `loading="lazy"` for the rest. Vendors upload from phones, so the server re-encodes and resizes every upload.
-- **Third parties:** only the payment gateway SDK on checkout. No chat widgets, tag managers or social embeds.
+- **Third parties:** a short, fixed list (section 2a). No chat widgets, tag managers or social embeds.
+
+## 2a. Third-party scripts (fixed list)
+
+Updated after ADR 0019 (Tabby and Tamara) and [ads.md](../ads.md). Any script not on this list fails review. The same domains are the only extra ones allowed in the Content Security Policy (threat model A4).
+
+| Script | Domain | Pages | Loads when | Budget (JS, compressed) |
+|---|---|---|---|---|
+| Payment gateway form (Moyasar; Tap as fallback) | gateway domain set at onboarding | Checkout payment step only | On the payment step | counted in "gateway SDK" |
+| Tabby promo and card | `checkout.tabby.sa` (Saudi merchants) | Product, cart, checkout | After the page is idle; the box keeps its height so nothing shifts | ≤ 30 KB |
+| Tamara widget | `cdn.tamara.co` | Product, cart, checkout | `defer`, after the page is idle; the box keeps its height | ≤ 30 KB |
+| Meta pixel | `connect.facebook.net` | Storefront pages only | Only after ads consent (the visitor turns on "Ads" in the cookie banner), then when idle | ≤ 40 KB together for all four ad tags |
+| Snap pixel | `sc-static.net` | Storefront pages only | Same | (in the 40 KB above) |
+| TikTok pixel | `analytics.tiktok.com` | Storefront pages only | Same | (in the 40 KB above) |
+| Google tag | `www.googletagmanager.com` | Storefront pages only | Same | (in the 40 KB above) |
+
+Rules:
+
+- **No tag manager.** The four ad tags load through Nawl's own small loader (≤ 2 KB) after consent. A tag manager would add weight and need a looser security policy.
+- **Ad tags never load** on the checkout payment step, sign-in, account, the family dashboard or admin. Payment pages keep only the gateway and instalment scripts, with an inventory of every script on them.
+- **Purchase is counted from the server** (Conversions API, Events API, Measurement Protocol), so browser tags can be slow or blocked without losing sales data.
+- Instalment widgets show only when the price is inside the provider's limits; if their script fails, the product page still works and the checkout still lists the method from the server.
+- Lighthouse CI runs each budgeted page twice: with the default (no consent) and with ads consent on. Both must stay inside the page totals in section 2, plus the third-party budget above.
 
 ## 3. Server budgets (95th percentile)
 

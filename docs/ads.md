@@ -51,7 +51,7 @@ Cost per `purchase` per channel and city, return on ad spend, share of buyers wh
 ## 8. Build checklist
 
 - [ ] Consent manager with separate statistics and ads switches; nothing loads before consent.
-- [ ] Browser tags for the four platforms through one tag manager.
+- [ ] Browser tags for the four platforms through Nawl's own small loader after consent; no tag manager, never on payment, account, dashboard or admin pages (performance budget 2a).
 - [ ] Server-side `purchase`, `sign_up_family`, `family_approved` with event ids for de-duplication.
 - [ ] Hashing of phone and email; no other personal data.
 - [ ] UTM link builder in admin; UTM stored on the order for reporting.

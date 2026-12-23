@@ -64,7 +64,7 @@ Every arrow that crosses a boundary is validated on the receiving side. Nothing 
 | A1 | Spoofing | OTP brute force on a phone number | H | 4-digit code expires in 5 min, 5 tries per code, 5 sends per number per hour, per-IP limit; lock and alert on spikes | Integration test: 6th try rejected, new code needed |
 | A2 | Spoofing | SMS/WhatsApp pumping (attacker triggers paid OTP messages to premium numbers) | M | Send OTP only to allowed country codes (+966 at launch), CAPTCHA after 3 sends per IP, daily cost alarm | Unit test on country allow-list |
 | A3 | Spoofing | Account enumeration from login or reset messages | L | Same message whether the number exists or not | Snapshot test of responses |
-| A4 | Elevation | Session theft via XSS | H | All output escaped, CSP header (`default-src 'self'` + gateway domains), `HttpOnly` + `Secure` + `SameSite=Lax` cookies | PHPCS escaping sniffs; CSP checked in E2E |
+| A4 | Elevation | Session theft via XSS | H | All output escaped, CSP header (`default-src 'self'` + only the third-party domains in performance budget 2a; ad domains only on storefront pages), `HttpOnly` + `Secure` + `SameSite=Lax` cookies | PHPCS escaping sniffs; CSP checked in E2E |
 | A5 | Elevation | Admin takeover | H | 2FA required for administrator, shop manager and moderator roles; admin on a separate URL allow-list optional; login attempt limit | Manual check in final checklist |
 
 ### 2. Vendor onboarding and documents
@@ -78,6 +78,7 @@ Every arrow that crosses a boundary is validated on the receiving side. Nothing 
 | V5 | Info disclosure | Documents kept forever | M | Delete documents 90 days after approval or rejection, keep only the decision and a hash (retention setting) | Scheduled job test |
 | V6 | Spoofing / fraud | Payout account in a "relative's" name used to launder money or take over a store | H | First-degree relatives only, family-record proof, manual check before the first payout, 72-hour hold on any change, alert to the owner's phone (ADR 0015) | Integration test: relative account without approved proof → payouts blocked |
 | V7 | Elevation | A helper account withdraws money or changes the bank account | H | Helper role has no wallet, payout or bank capabilities; owner-only capability checks on those routes; every helper action logged with the helper's id | Capability tests per route |
+| V8 | Spoofing | Forged or expired health certificate or food licence for a family that sells food | H | Number and expiry typed by the family and checked by a reviewer against the issuing portal (Balady in Saudi Arabia); food products hidden the day a document expires; reminders 30 and 7 days before; every check logged (ADR 0018) | Test: expired document hides food products; review decision logged |
 
 ### 3. Products and content
 
@@ -86,6 +87,7 @@ Every arrow that crosses a boundary is validated on the receiving side. Nothing 
 | P1 | Elevation (IDOR) | Vendor edits or deletes another vendor's product via REST | H | `permission_callback` checks capability **and** `post_author`/vendor owner on every write **(task 4)** | Integration test with two vendors |
 | P2 | Tampering | Stored XSS in product title/description shown to buyers | H | `wp_kses_post()` on save, escaping on output, products go through moderation before first publish | Payload fixtures rendered → no script |
 | P3 | Tampering | Banned items (medicines, alcohol, counterfeit) | M | Category allow-list, keyword flags for moderation, report button | Moderation queue test |
+| P4 | Tampering | Food label (ingredients, allergens, dates) left empty or changed after review | M | Food products cannot be published without label fields; a change to them sends the product back to review | Test: publish blocked without label; edit triggers review |
 
 ### 4. Cart, checkout and payments
 
@@ -98,6 +100,7 @@ Every arrow that crosses a boundary is validated on the receiving side. Nothing 
 | C5 | Denial | Card testing (bots try stolen cards) | M | Rate limit checkout per IP and per account, gateway's 3-D Secure, CAPTCHA after failures | Load test with failures |
 | C6 | Tampering / abuse | Coupon guessing, stacking or reuse beyond its limit | M | One code per cart, server-side limits and expiry, rate limit on `/cart/coupon`, codes at least 3 characters with per-account use count | Tests: stacked, expired, over-limit codes refused |
 | C7 | Info disclosure | Pickup point reveals a family's home address | M | Buyers see the district before payment; exact place sent in chat after payment; families told to choose a public spot; address never in search results | Test: unpaid buyer cannot read the pickup location |
+| C8 | Tampering | Instalment (Tabby or Tamara) payment marked paid from the browser redirect, or a refund sent twice | H | Order paid only after the server fetches the payment from the provider and its amount and currency match; capture and refund calls carry an idempotency key; partial refunds use the same ledger rules (ADR 0019) | Integration test with provider sandbox replies; replayed refund rejected |
 
 ### 5. Inbound payment webhooks
 
@@ -110,6 +113,7 @@ The gateways do not sign webhooks the same way. Moyasar puts a **shared secret t
 | W3 | Denial | Flood of webhook requests | M | Nginx rate limit on the route, body size limit 64 KB, answer 200 fast and process in a job | k6 test 50 req/s |
 | W4 | Repudiation | No record of what the gateway sent | M | Store raw body (minus secret), headers, verification result and processing result for 90 days | Log viewer in admin (screen designed) |
 | W5 | Info disclosure | Webhook secret in logs or repo | H | Secret only in environment; masked before the body is logged; rotation procedure documented | Grep check in CI for key patterns |
+| W6 | Spoofing | Forged Tabby or Tamara notification | H | Treated like W1: the notification only triggers a server fetch of the payment; Tamara's notification token is verified; unknown payment ids ignored and logged | Test: forged body with a valid order id does not change the order |
 
 ### 6. Order split, ledger and payouts
 
@@ -142,6 +146,8 @@ The gateways do not sign webhooks the same way. Moyasar puts a **shared secret t
 | N2 | Spoofing | Phishing that imitates Nawl messages | M | Messages never contain login links with tokens; links go to the app; WhatsApp Business verified sender | Copy review |
 | N3 | Denial | Failed provider blocks the checkout | M | Notifications are queued jobs with 3 retries; checkout never waits on them | Test with provider down |
 | N4 | Repudiation | Marketing sent without consent | M | Marketing toggles default off; consent stored with time; transactional and marketing separated | Settings test |
+| N5 | Info disclosure | Personal data sent to ad platforms (pixels or server events) | H | Nothing loads or is sent before "Ads" consent; server events carry only hashed phone or email (SHA-256), order value and event id; no names, addresses, chat or family data; ad tags absent from payment, account, dashboard and admin pages (ads.md, performance budget 2a) | E2E: no request to ad domains before consent; payload snapshot test |
+| N6 | Denial / abuse | Stock alerts and repeat reminders used to spam a phone number | M | Alerts only for signed-in buyers, one per product, at most 3 alert messages a day per buyer, stop link in every message; reminders never charge (ADR 0016) | Test: limits enforced; unsubscribe stops messages |
 
 ### 9. Admin, REST API and platform
 
@@ -153,6 +159,7 @@ The gateways do not sign webhooks the same way. Moyasar puts a **shared secret t
 | R4 | Supply chain | Vulnerable third-party plugin | H | Minimal plugins (WooCommerce, Redis cache, 2FA), weekly update window, vulnerability feed check | Final checklist |
 | R5 | Denial | Bot traffic on search and category pages | M | Page cache for anonymous pages, rate limit on search REST, WAF rules | Load test |
 | R6 | Info disclosure | Backups leaked | H | Encrypted backups, stored in-Kingdom (see multi-country.md), restore tested monthly | Restore drill |
+| R7 | Info disclosure | Private pages or personal data indexed by search engines | M | `noindex` on account, cart, checkout, chat, dashboard, admin and search with filters; no personal data in URLs; sitemap lists only public products, families, categories and city pages (seo.md) | `scripts/check_seo.py`; crawl of staging finds no private URL |
 
 ## Compliance notes (Saudi Arabia)
 

@@ -14,6 +14,9 @@ Every external service Nawl talks to, what it is for, what data leaves Nawl, wha
 | 8 | Couriers (families ship themselves; optional courier links later) | Tracking numbers | Tracking number | Courier refuses a parcel → repack and resend, deliver yourself, or cancel with a full refund; stale tracking → Nawl asks the family, steps in after 24 h | 8 |
 | 9 | Object storage and image processing | Product photos, chat images, voice notes, dispute videos | Files (EXIF stripped, re-encoded) | Uploads retry; chat shows "not sent" with resend | 21 |
 | 10 | Error tracking and uptime monitoring | Alerts on failures | Stack traces without personal data | — | 1 |
+| 11 | Ad platforms: Meta, Snapchat, TikTok, Google (ads.md) | Measure campaigns: browser tags after consent, `purchase`, `sign_up_family`, `family_approved` from the server | After consent only: event name, event id, value, product ids, hashed phone or email | Events queued and retried by Action Scheduler; a platform outage never blocks checkout; admin shows event health | 44 |
+| 12 | Consent manager (Nawl's own banner) | Statistics and Ads switches, off by default; consent stored with time and version | Nothing leaves Nawl; the choice is kept in a first-party cookie and, for signed-in users, on the account | If the banner fails to load, nothing optional loads (fails closed) | 44 |
+| 13 | Hijri calendar (Umm al-Qura), computed on the server | Show Hijri dates next to Gregorian for Ramadan and Eid pre-orders | Nothing | A wrong table would show wrong Hijri dates; a test checks known dates | 46 |
 
 ## Rules for every integration
 
