@@ -3,6 +3,8 @@
 - **Status:** Proposed: confirm during gateway onboarding
 - **Date:** 2026-12-22
 
+Options and the questions to settle it: [decisions-needed.md](../../decisions-needed.md).
+
 ## Context
 
 Holding buyers' money and paying families ourselves may be a regulated payment activity. Moyasar offers a platform product: sub-merchant onboarding, split payments at checkout and payouts to banks. Other gateways have similar products.

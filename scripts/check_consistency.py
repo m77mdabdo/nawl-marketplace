@@ -155,6 +155,17 @@ except ImportError:
 v8 = re.search(r"^\| V8 \|(.*)$", threat, re.M).group(1)
 check("G7 threat model reminder matches ADR 0018 (30 days)", "30 days" in v8 and "30 and 7" not in v8)
 
+# G9 open decisions: every Proposed ADR points to the decision page, and the page covers it
+import glob
+dn = read("docs/decisions-needed.md")
+for f in sorted(glob.glob(os.path.join(ROOT, "docs/architecture/adr/0*.md"))):
+    txt = open(f, encoding="utf-8").read()
+    num = os.path.basename(f)[:4]
+    if "**Status:** Proposed" in txt:
+        check(f"G9 ADR {num} (proposed) links decisions-needed.md", "decisions-needed.md" in txt)
+        check(f"G9 decisions-needed.md covers ADR {num}", f"ADR {num}" in dn)
+check("G9 Hostinger is not offered as production", "staging with fake data only" in dn)
+
 fails = [r for r in results if not r[1]]
 for name, ok, detail in results:
     print(("PASS " if ok else "FAIL ") + name + (f"  ({detail})" if detail and not ok else ""))

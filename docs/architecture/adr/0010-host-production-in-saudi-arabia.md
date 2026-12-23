@@ -3,6 +3,8 @@
 - **Status:** Proposed: provider to be chosen
 - **Date:** 2026-12-22
 
+Options and the questions to settle it: [decisions-needed.md](../../decisions-needed.md).
+
 ## Context
 
 Most users are in Saudi Arabia; latency matters for the budget. The PDPL restricts transfers of personal data outside the Kingdom, and SDAIA's October 2026 draft amendments propose a storage-in-Kingdom rule.
