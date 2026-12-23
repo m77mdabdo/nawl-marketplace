@@ -19,7 +19,7 @@ It is built on **WordPress + WooCommerce** with a custom plugin (`nawl-core`) an
 | 2 | Visual identity and logo | ✅ Done | [brand/](brand/) |
 | 3 | User journeys | ✅ Done (launch decisions set) | [docs/user-journeys.md](docs/user-journeys.md) |
 | 4 | Sitemap, wireframes, UI screens | ✅ Done | [docs/sitemap.md](docs/sitemap.md), [docs/ui-screens.md](docs/ui-screens.md), [docs/review.md](docs/review.md) |
-| 5 | Threat model, performance budget, ADRs, multi-country architecture | ✅ Done (2 ADRs proposed) | [docs/architecture/](docs/architecture/) |
+| 5 | Threat model, performance budget, ADRs, multi-country architecture | ✅ Done (2 decisions wait for quotes: [decisions-needed.md](docs/decisions-needed.md)) | [docs/architecture/](docs/architecture/) |
 | 6 | Final review checklist | 🔄 Next | docs/checklist.md |
 | 7 | Build: plugin + theme, tests, CI | ⏳ | src/ |
 
@@ -29,12 +29,15 @@ It is built on **WordPress + WooCommerce** with a custom plugin (`nawl-core`) an
 - **Marketplace core:** vendor stores, parent/child order split per vendor (Action Scheduler), commissions and VAT, an append-only ledger in integer minor units with a currency (ADR 0003), payouts with row locking.
 - **App:** installable Progressive Web App (ADR 0013), no native app at launch.
 - **Custom orders:** buyers request made-to-order work in the chat; families answer with a priced offer that is paid through the normal checkout (ADR 0014).
-- **Integrations:** payment gateway, one instalment provider, SMS and WhatsApp, National Address, ZATCA e-invoicing; each with a drawn failure state ([docs/architecture/integrations.md](docs/architecture/integrations.md)).
+- **Integrations:** payment gateway, Tabby and Tamara instalments (ADR 0019), SMS and WhatsApp, National Address, ZATCA e-invoicing, ad platforms after consent; each with a drawn failure state ([docs/architecture/integrations.md](docs/architecture/integrations.md)).
 - **Buyer protection:** the "Nawl Guarantee": money is held until the buyer confirms receipt plus a 48-hour report window.
 - **Platform services:** in-app buyer–vendor chat, one notification service (in-app, email, WhatsApp), and idempotent payment webhooks verified per provider, with the payment always re-fetched from the gateway (ADR 0005).
+- **Commission:** 15% of the product price (shipping excluded) plus VAT on the commission (ADR 0017).
+- **Food safety:** families selling food upload their country's documents with expiry dates; food products hide on the expiry day (ADR 0018).
+- **Growth:** SEO rules and city landing pages ([docs/seo.md](docs/seo.md)); ads measured from the server, nothing loads before consent ([docs/ads.md](docs/ads.md)).
 - **Launch decisions:** mada, Apple Pay and cards through one Saudi gateway; families ship themselves; vendor applications decided within 48 hours.
 - **Security:** roles and capabilities with ownership checks on every action, nonces, sanitised input and escaped output, prepared SQL, rate limiting.
-- **Quality:** PHPCS (WordPress standards), PHPStan, PHPUnit, Playwright end-to-end tests, GitHub Actions.
+- **Quality:** PHPCS (WordPress standards), PHPStan, PHPUnit, Playwright end-to-end tests. Today, [GitHub Actions](.github/workflows/design-checks.yml) runs 10 design checks on every push: consistency across documents, design copy and dates, commission arithmetic, contrast, dashboards, SEO, ads, estimate, OpenAPI and links.
 - **Scope:** Arab world, multi-country and multi-currency ready, launching in one country first.
 
 Full details: [docs/system-design.md](docs/system-design.md).
@@ -66,6 +69,7 @@ docs/
   simulated-test-100.md  rule-based run with 100 fictional businesses (script: scripts/sim100.py)
   ads.md               ads readiness: events, server-side conversions, consent, UTM, creative rules
   estimate.md          hours, phases and cost of the build at Saudi market rates
+  decisions-needed.md  options for the two open decisions: hosting in Saudi Arabia and payouts
   seo.md               SEO rules, templates, structured data, build checklist
   dashboard-audit.md   task-based audit of the family and admin dashboards
   simulated-test-10000.md rule-based run with 10,000 businesses (script: scripts/sim10000.py)
@@ -75,7 +79,9 @@ docs/
   brand-strategy.md    audience, positioning, personality, voice, messaging
 design/
   screens/             rendered wireframes and UI screens
+  canvas-project/      source of every screen (HTML artboards and canvas.json)
 scripts/
+  check_consistency.py cross-document checks: third parties, threats, sitemap, data model, API, journeys, open decisions
   contrast.py          WCAG contrast check for the colour pairs used in the screens
   sim100.py            generates and checks the 100 fictional businesses
   sim1000.py           1,000 businesses with integration failure events

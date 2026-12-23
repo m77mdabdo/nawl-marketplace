@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>نَوْل · الحالات والتفاعل</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="/_blob/8d020201046b35ab153a43267bb096e8">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&amp;family=Reem+Kufi:wght@600&amp;display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="scr" style="width: 1280px; height: 2060px">
+
+<div style="padding: 40px; display: flex; flex-direction: column; gap: 24px">
+<div><h1 class="h1">الحالات والتفاعل</h1><p class="m" style="margin: 0">كل شاشة تمر بهذه الحالات. المبرمج يبني المكوّن مرة ويستخدمه في كل مكان.</p></div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: start">
+<section class="card col" style="gap: 12px"><div><h2 class="h3">التحميل: هيكل المحتوى</h2><p class="xs m" style="margin: 0; font-weight: 400">بدل الدوّارة. نفس مقاس المحتوى الحقيقي حتى لا تقفز الصفحة (CLS). الحركة تتوقف مع «تقليل الحركة».</p></div><div style="position: relative; height: 330px; border: 1px solid var(--border); border-radius: 16px; overflow: hidden; background: var(--wool)"><div style="padding: 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px" aria-busy="true" aria-label="جاري التحميل"><div class="col" style="gap: 8px"><div class="sk" style="aspect-ratio: 4 / 5"></div><div class="sk" style="height: 14px; width: 80%"></div><div class="sk" style="height: 12px; width: 50%"></div><div class="sk" style="height: 16px; width: 35%"></div></div><div class="col" style="gap: 8px"><div class="sk" style="aspect-ratio: 4 / 5"></div><div class="sk" style="height: 14px; width: 80%"></div><div class="sk" style="height: 12px; width: 50%"></div><div class="sk" style="height: 16px; width: 35%"></div></div></div></div></section>
+<section class="card col" style="gap: 12px"><div><h2 class="h3">التحميل في المحادثة</h2><p class="xs m" style="margin: 0; font-weight: 400">هيكل الفقاعات، ونقاط «تكتب الآن» عند الطرف الآخر.</p></div><div style="position: relative; height: 330px; border: 1px solid var(--border); border-radius: 16px; overflow: hidden; background: var(--wool)"><div style="padding: 14px; display: flex; flex-direction: column; gap: 10px" aria-busy="true"><div class="sk" style="height: 40px; width: 70%; align-self: flex-start; border-radius: 12px"></div><div class="sk" style="height: 56px; width: 60%; align-self: flex-end; border-radius: 12px"></div><div class="sk" style="height: 40px; width: 55%; align-self: flex-start; border-radius: 12px"></div><div class="typing"><i></i><i></i><i></i></div></div></div></section>
+<section class="card col" style="gap: 12px"><div><h2 class="h3">رسائل التأكيد</h2><p class="xs m" style="margin: 0; font-weight: 400">Toast قصير بعد العملية، مع «تراجع» متى أمكن.</p></div><div class="col" style="gap: 10px">
+<div class="toast" role="status"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width: 22px; height: 22px"><path d="M5 12l5 5 9-10"/></svg><span class="f1">أُضيف إلى السلة</span><a href="Cart.dc.html">اعرض السلة</a></div>
+<div class="toast" role="status"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width: 22px; height: 22px"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg><span class="f1">حفظناه في المفضلة</span><button>تراجع</button></div>
+<div class="toast" role="status"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width: 22px; height: 22px"><path d="M5 12l5 5 9-10"/></svg><span class="f1">أُرسل العرض لنوف</span></div>
+<div class="toast bad" role="alert"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width: 22px; height: 22px"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16v1"/></svg><span class="f1">ما وصلت الرسالة. تحقق من الاتصال.</span><button>أعد الإرسال</button></div>
+<span class="xs m">تظهر أسفل الشاشة فوق شريط التنقل، ٤ ثوانٍ، و٨ ثوانٍ إن كان فيها زر. لا تُستخدم للأخطاء التي تمنع إكمال العملية.</span></div></section>
+<section class="card col" style="gap: 12px"><div><h2 class="h3">الأزرار</h2><p class="xs m" style="margin: 0; font-weight: 400">عادي، تركيز، جاري، معطّل.</p></div><div class="col" style="gap: 10px">
+<div class="row" style="gap: 8px; flex-wrap: wrap"><button class="btn p">عادي</button><button class="btn p focus">تركيز بالكيبورد</button><button class="btn p busy" aria-busy="true"><span class="spin" aria-hidden="true"></span>جاري الدفع…</button><button class="btn p" disabled aria-disabled="true" style="opacity: .45">معطّل</button></div>
+<div class="row" style="gap: 8px; flex-wrap: wrap"><button class="btn">ثانوي</button><button class="btn focus">ثانوي مركّز</button><button class="btn d">حذف</button><button class="btn g">نصّي</button></div>
+<span class="xs m">زر الدفع يتحول إلى «جاري الدفع…» ويُقفل حتى يرد الخادم، فلا يُرسل الطلب مرتين. الحد الأدنى للمس ٤٤×٤٤.</span></div></section>
+<section class="card col" style="gap: 12px"><div><h2 class="h3">الحقول</h2><p class="xs m" style="margin: 0; font-weight: 400">عادي، تركيز، خطأ، صحيح.</p></div><div class="col" style="gap: 12px">
+<div class="fld"><label>رقم الجوال</label><input aria-label="رقم الجوال" value="٠٥٠ ١٢٣ ٤٤٤٤" placeholder="" type="tel"><span class="h">نرسل عليه رمز التحقق.</span></div>
+<div class="fld"><label>الاسم</label><input aria-label="الاسم" value="نورة" class="focus" style="border-color: var(--nila)"><span class="h">حالة التركيز: إطار أزرق ٣ بكسل</span></div>
+<div class="fld err"><label>الآيبان</label><input aria-label="الآيبان" value="SA03 8000" placeholder="" aria-invalid="true"><span class="e" role="alert"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width: 18px; height: 18px"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16v1"/></svg>الرقم ناقص. الآيبان السعودي ٢٤ خانة ويبدأ بـ SA.</span></div>
+<div class="fld ok"><label>العنوان الوطني</label><input aria-label="العنوان الوطني" value="RRRD2929" placeholder=""></div>
+<span class="xs m">الخطأ يظهر بعد مغادرة الحقل أو عند الإرسال، مع أيقونة ونص (لا نعتمد على اللون وحده)، ويُربط بالحقل عبر aria-describedby. عند الإرسال ينتقل التركيز لأول حقل فيه خطأ.</span></div></section>
+<section class="card col" style="gap: 12px"><div><h2 class="h3">نافذة «متأكد؟»</h2><p class="xs m" style="margin: 0; font-weight: 400">فقط للحذف والإلغاء وما لا يُتراجع عنه. الزر الآمن أولًا، والتركيز يبدأ عليه، وEsc يغلق.</p></div><div style="position: relative; height: 300px; border: 1px solid var(--border); border-radius: 16px; overflow: hidden; background: var(--wool)"><div style="padding: 14px" aria-hidden="true"><div class="sk" style="height: 70px"></div></div><div class="scrim"></div>
+<div class="dlg" role="alertdialog" aria-labelledby="dx" style="inset-inline: 16px"><h3 id="dx" class="h3">تحذف المنتج من السلة؟</h3><p class="sm m" style="margin: 0">معمول تمر بالسمن · ٢ علبة</p>
+<div class="row" style="gap: 8px"><button class="btn f1">تراجع</button><button class="btn f1" style="background: var(--bad); border-color: var(--bad); color: #fff">احذف</button></div></div></div></section>
+<section class="card col" style="gap: 12px"><div><h2 class="h3">الورقة السفلية</h2><p class="xs m" style="margin: 0; font-weight: 400">للخيارات السريعة. تُغلق بالسحب أو بالضغط خارجها.</p></div><div style="position: relative; height: 300px; border: 1px solid var(--border); border-radius: 16px; overflow: hidden; background: var(--wool)"><div class="scrim"></div><div class="sheet" role="dialog" aria-label="مشاركة"><b>شارك المنتج</b><div class="row" style="gap: 8px"><button class="btn s f1">واتساب</button><button class="btn s f1">انسخ الرابط</button></div></div></div></section>
+<section class="card col" style="gap: 12px"><div><h2 class="h3">بلا اتصال</h2><p class="xs m" style="margin: 0; font-weight: 400">شريط أعلى الشاشة من الـ Service Worker، يختفي عند رجوع الاتصال.</p></div><div class="col" style="gap: 10px"><div class="row" style="gap: 8px; background: var(--ink); color: var(--wool); padding: 10px 14px; border-radius: 10px; font-size: 14px"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width: 20px; height: 20px"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16v1"/></svg><span class="f1">أنت بلا اتصال. نعرض آخر نسخة محفوظة.</span></div>
+<div class="row" style="gap: 8px; background: #E3EBDB; color: var(--ok); padding: 10px 14px; border-radius: 10px; font-size: 14px"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width: 20px; height: 20px"><path d="M5 12l5 5 9-10"/></svg><span class="f1">رجع الاتصال</span></div></div></section>
+<section class="card col" style="gap: 12px"><div><h2 class="h3">التباين</h2><p class="xs m" style="margin: 0; font-weight: 400">فحص نسب ألوان النص المستخدمة.</p></div><table class="tbl"><thead><tr><th>النص</th><th>على</th><th>النسبة</th><th>المعيار</th></tr></thead><tbody>
+<tr><td style="color: var(--ink)">حبر #2B2622</td><td>صوف #F6F1E7</td><td>١٣٫٣:١</td><td><span class="bd ok">AAA</span></td></tr>
+<tr><td style="color: var(--muted)">ثانوي #6B6158</td><td>صوف #F6F1E7</td><td>٥٫٤:١</td><td><span class="bd ok">AA</span></td></tr>
+<tr><td><span class="bd" style="background: var(--fuwwa); color: #fff">أبيض</span></td><td>فوّة #9E4F36</td><td>٥٫٨:١</td><td><span class="bd ok">AA</span></td></tr>
+<tr><td><span class="bd" style="background: var(--olive); color: #fff">أبيض</span></td><td>زيتي #5E6546</td><td>٦٫١:١</td><td><span class="bd ok">AA</span></td></tr>
+<tr><td style="color: var(--bad)">خطأ #A3322A</td><td>سطح #FFFDF8</td><td>٦٫٨:١</td><td><span class="bd ok">AA</span></td></tr>
+<tr><td>أبيض على الصور</td><td>تدرّج داكن ٧٥٪ فأكثر</td><td>٩٫٦:١</td><td><span class="bd ok">AA</span></td></tr></tbody></table>
+<span class="xs m">محسوبة بأداة فحص التباين في المستودع (scripts/contrast.py). النص فوق الصور دائمًا فوق طبقة تدرّج داكنة، لا مباشرة على الصورة.</span></section>
+</div>
+<section class="card col" style="gap: 12px"><div><h2 class="h3">حالات فارغة</h2><p class="xs m" style="margin: 0; font-weight: 400">كل قائمة فارغة لها جملة تشرح، وخطوة تالية.</p></div><div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px">
+<div class="card col" style="align-items: center; text-align: center; gap: 6px"><span style="width: 56px; height: 56px; border-radius: 28px; background: var(--sand); color: var(--muted); display: flex; align-items: center; justify-content: center; flex: none"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width: 26px; height: 26px"><path d="M4 5h16v11H9l-5 4z"/></svg></span><b class="sm">لا رسائل بعد</b><span class="xs m">اسأل أي أسرة من صفحة المنتج.</span></div>
+<div class="card col" style="align-items: center; text-align: center; gap: 6px"><span style="width: 56px; height: 56px; border-radius: 28px; background: var(--sand); color: var(--muted); display: flex; align-items: center; justify-content: center; flex: none"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width: 26px; height: 26px"><path d="M4 8l8-4 8 4v8l-8 4-8-4z"/><path d="M4 8l8 4 8-4M12 12v8"/></svg></span><b class="sm">لا طلبات</b><span class="xs m">أول طلب لك يظهر هنا.</span></div>
+<div class="card col" style="align-items: center; text-align: center; gap: 6px"><span style="width: 56px; height: 56px; border-radius: 28px; background: var(--sand); color: var(--muted); display: flex; align-items: center; justify-content: center; flex: none"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width: 26px; height: 26px"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></svg></span><b class="sm">كل شي مقروء</b><span class="xs m">نخبرك أول ما يتحرك طلبك.</span></div></div></section>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2060}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>نَوْل · حالات الربط مع الخدمات</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="/_blob/8d020201046b35ab153a43267bb096e8">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&amp;family=Reem+Kufi:wght@600&amp;display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="scr" style="width: 1280px; height: 1060px">
+
+<div style="padding: 40px; display: flex; flex-direction: column; gap: 24px">
+<div><h1 class="h1">عندما تتعطل خدمة خارجية</h1><p class="m" style="margin: 0">كل ربط مع خدمة خارجية له حالة فشل مرسومة وبديل. التفاصيل في docs/architecture/integrations.md.</p></div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: start">
+<section class="card col" style="gap: 12px"><div><h2 class="h3">رمز التحقق لم يصل</h2><p class="xs m" style="margin: 0; font-weight: 400">مزود الرسائل النصية متأخر أو الرقم لا يستقبل.</p></div><div class="col" style="gap: 10px"><div class="otp" role="group" aria-label="رمز التحقق"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+<span class="sm" style="text-align: center">ما وصلك الرمز؟</span><div class="row" style="gap: 8px"><button class="btn s f1"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width: 18px; height: 18px"><path d="M4 5h16v11H9l-5 4z"/></svg>أرسله واتساب</button><button class="btn s f1"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width: 18px; height: 18px"><path d="M7 3h10v18H7z"/><path d="M11 18h2"/></svg>اتصال صوتي</button></div><span class="xs m" style="text-align: center">إعادة الإرسال متاحة بعد ٠:٤٥ · حد أقصى ٥ مرات في الساعة</span></div></section>
+<section class="card col" style="gap: 12px"><div><h2 class="h3">رفض التقسيط</h2><p class="xs m" style="margin: 0; font-weight: 400">تابي أو تمارا تقرر الموافقة؛ نعرض البدائل بدون لوم.</p></div><div class="card col" style="gap: 8px; border-color: var(--bad)"><b class="sm row" style="gap: 6px"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width: 18px; height: 18px; color: var(--bad)"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16v1"/></svg>ما وافقت تابي هذه المرة</b><span class="xs m">القرار منهم ولا نعرف سببه. سلتك محفوظة.</span><div class="row" style="gap: 8px"><button class="btn s p f1">ادفع بـ Apple Pay</button><button class="btn s f1">جرّب تمارا</button></div></div></section>
+<section class="card col" style="gap: 12px"><div><h2 class="h3">بوابة الدفع متعطلة جزئيًا</h2><p class="xs m" style="margin: 0; font-weight: 400">نخفي الطريقة المتعطلة فقط، ونبقي الباقي.</p></div><div class="note row" style="gap: 8px; background: #F3E6CC"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width: 20px; height: 20px"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16v1"/></svg><span class="sm f1">الدفع بالبطاقات متوقف مؤقتًا عند البوابة. Apple Pay ومدى يعملان. سلتك محفوظة.</span></div></section>
+<section class="card col" style="gap: 12px"><div><h2 class="h3">التحقق من العنوان الوطني متوقف</h2><p class="xs m" style="margin: 0; font-weight: 400">لا نمنع الطلب؛ نقبل العنوان يدويًا ونتحقق لاحقًا.</p></div><div class="col" style="gap: 8px"><div class="fld err"><label>العنوان الوطني المختصر</label><input aria-label="العنوان الوطني المختصر" value="RRRD2929" placeholder="" aria-invalid="true"><span class="e" role="alert"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width: 18px; height: 18px"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16v1"/></svg>ما قدرنا نتحقق منه الآن. اكتب العنوان بيدك وسنتحقق منه لاحقًا.</span></div><button class="btn s" style="align-self: flex-start">اكتب العنوان يدويًا</button></div></section>
+<section class="card col" style="gap: 12px"><div><h2 class="h3">واتساب لم يُسلَّم</h2><p class="xs m" style="margin: 0; font-weight: 400">قناة بديلة تلقائية للإشعارات المهمة.</p></div><div class="col" style="gap: 8px"><div class="li" style="gap: 10px"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width: 20px; height: 20px"><path d="M4 5h16v11H9l-5 4z"/></svg><span class="f1 sm">واتساب: لم يُسلَّم</span><span class="bd ba">فشل</span></div><div class="li" style="gap: 10px; border: 0"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width: 20px; height: 20px"><path d="M7 3h10v18H7z"/><path d="M11 18h2"/></svg><span class="f1 sm">رسالة نصية بديلة</span><span class="bd ok">وصلت</span></div><span class="xs m">كل إشعار مهم له قناة بديلة. الفشل يظهر في سجل الإشعارات للإدارة.</span></div></section>
+<section class="card col" style="gap: 12px"><div><h2 class="h3">الشحنة لا تتحرك</h2><p class="xs m" style="margin: 0; font-weight: 400">الأسر تشحن بنفسها؛ نراقب رقم الشحنة إن وُجد.</p></div><div class="card col" style="gap: 8px"><b class="sm">رقم الشحنة لا يتحدث منذ ٣ أيام</b><span class="xs m">نسأل الأسرة تلقائيًا، وإن لم ترد خلال ٢٤ ساعة يفتح فريق نَوْل بلاغًا. مبلغك محفوظ.</span><a class="btn s" href="Chat.dc.html" style="align-self: flex-start">راسل الأسرة</a></div></section><section class="card col" style="gap: 12px"><div><h2 class="h3">شركة الشحن رفضت الشحنة</h2><p class="xs m" style="margin: 0; font-weight: 400">خيارات واضحة للأسرة بدل أن يضيع الطلب.</p></div><div class="card col" style="gap: 8px"><b class="sm">شركة الشحن رفضت الشحنة</b><span class="xs m">السبب كما وصلنا: سوائل بدون ملصق. اختاري:</span>
+<button class="btn s w">أعيدي التغليف وأرسليها لشركة أخرى</button><button class="btn s w">وصّليها بنفسك (نفس المدينة)</button><button class="btn s g w" style="color: var(--bad)">ألغي الطلب ويرجع المبلغ كاملًا للمشتري</button></div></section><section class="card col" style="gap: 12px"><div><h2 class="h3">فاتورة العمولة لم تُعتمد</h2><p class="xs m" style="margin: 0; font-weight: 400">الفوترة الإلكترونية (المرحلة الثانية) عبر منصة فاتورة.</p></div><div class="col" style="gap: 8px"><div class="li" style="gap: 10px"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width: 20px; height: 20px"><path d="M4 8l8-4 8 4v8l-8 4-8-4z"/><path d="M4 8l8 4 8-4M12 12v8"/></svg><span class="f1 sm">فاتورة عمولة #C-٢٠٤١</span><span class="bd wa">بانتظار الاعتماد</span></div>
+<span class="xs m">رُفضت من منصة فاتورة: الرقم الضريبي غير صحيح. أُعيدت للطابور بعد التصحيح. السحب للأسرة لا يتوقف؛ الفاتورة فقط تتأخر.</span></div></section><section class="card col" style="gap: 12px"><div><h2 class="h3">استرجاع طلب مقسّط</h2><p class="xs m" style="margin: 0; font-weight: 400">الاسترجاع يمر عبر تابي أو تمارا.</p></div><div class="card col" style="gap: 6px"><b class="sm">استرجاع طلب مقسّط</b><span class="xs m">نرسل الاسترجاع لتابي أو تمارا فورًا، وهو يلغي الدفعات القادمة ويرجع ما دُفع. نعرض للمشتري: «يصلك حسب تابي» أو «حسب تمارا».</span></div></section></div></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1060}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

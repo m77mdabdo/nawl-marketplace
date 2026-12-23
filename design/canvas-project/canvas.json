@@ -1,0 +1,1204 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-21T15:10:00Z"
+ },
+ "title": "Nawl screens",
+ "launch": {
+  "view": "canvas",
+  "page": "buyer"
+ },
+ "pages": [
+  {
+   "id": "wf",
+   "name": "Wireframes"
+  },
+  {
+   "id": "buyer",
+   "name": "المشتري"
+  },
+  {
+   "id": "vendor",
+   "name": "لوحة الأسرة"
+  },
+  {
+   "id": "admin",
+   "name": "إدارة نَوْل"
+  },
+  {
+   "id": "kit",
+   "name": "المكونات"
+  }
+ ],
+ "boards": {
+  "WfHome.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "wf",
+   "title": "Wireframe · الرئيسية"
+  },
+  "WfProduct.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "wf",
+   "title": "Wireframe · المنتج"
+  },
+  "WfCart.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "wf",
+   "title": "Wireframe · السلة"
+  },
+  "WfCheckout.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "wf",
+   "title": "Wireframe · الدفع"
+  },
+  "WfChat.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "wf",
+   "title": "Wireframe · المحادثة"
+  },
+  "WfRegister.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "wf",
+   "title": "Wireframe · تسجيل الأسرة"
+  },
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 2140,
+   "page": "buyer",
+   "title": "الرئيسية"
+  },
+  "Category.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 1180,
+   "page": "buyer",
+   "title": "القسم والفلاتر"
+  },
+  "Product.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 1640,
+   "page": "buyer",
+   "title": "صفحة المنتج"
+  },
+  "Cart.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 1000,
+   "page": "buyer",
+   "title": "السلة"
+  },
+  "Checkout.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 1950,
+   "page": "buyer",
+   "title": "الدفع في صفحة واحدة"
+  },
+  "PayFailed.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "buyer",
+   "title": "الدفع لم يكتمل"
+  },
+  "Tracking.dc.html": {
+   "x": 2820,
+   "y": 0,
+   "w": 390,
+   "h": 1080,
+   "page": "buyer",
+   "title": "تتبع الطلب"
+  },
+  "Messages.dc.html": {
+   "x": 0,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "page": "buyer",
+   "title": "الرسائل"
+  },
+  "Chat.dc.html": {
+   "x": 470,
+   "y": 2400,
+   "w": 390,
+   "h": 1420,
+   "page": "buyer",
+   "title": "المحادثة والعرض الخاص"
+  },
+  "Notifications.dc.html": {
+   "x": 940,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "page": "buyer",
+   "title": "الإشعارات"
+  },
+  "NotifSettings.dc.html": {
+   "x": 1410,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "page": "buyer",
+   "title": "إعدادات الإشعارات"
+  },
+  "Login.dc.html": {
+   "x": 1880,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "page": "buyer",
+   "title": "الدخول برمز التحقق"
+  },
+  "Account.dc.html": {
+   "x": 2350,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "page": "buyer",
+   "title": "حسابي"
+  },
+  "EmptyCart.dc.html": {
+   "x": 2820,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "page": "buyer",
+   "title": "سلة فارغة"
+  },
+  "NotFound.dc.html": {
+   "x": 3290,
+   "y": 2400,
+   "w": 390,
+   "h": 844,
+   "page": "buyer",
+   "title": "404"
+  },
+  "Join.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 1360,
+   "page": "vendor",
+   "title": "انضمي لنَوْل"
+  },
+  "Register.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 1150,
+   "page": "vendor",
+   "title": "التسجيل بالخطوات"
+  },
+  "Review.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "vendor",
+   "title": "حالة المراجعة"
+  },
+  "VHome.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 1130,
+   "page": "vendor",
+   "title": "الرئيسية وقائمة البداية"
+  },
+  "VProduct.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 2210,
+   "page": "vendor",
+   "title": "إضافة منتج"
+  },
+  "VOrder.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 1060,
+   "page": "vendor",
+   "title": "تفاصيل الطلب"
+  },
+  "Wallet.dc.html": {
+   "x": 2820,
+   "y": 0,
+   "w": 390,
+   "h": 1000,
+   "page": "vendor",
+   "title": "المحفظة"
+  },
+  "VSettings.dc.html": {
+   "x": 3290,
+   "y": 0,
+   "w": 390,
+   "h": 1890,
+   "page": "vendor",
+   "title": "الإعدادات ووضع الإجازة"
+  },
+  "AApplications.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "page": "admin",
+   "title": "مراجعة طلبات الأسر",
+   "expand": "fill"
+  },
+  "AChatReports.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "page": "admin",
+   "title": "بلاغات الشات",
+   "expand": "fill"
+  },
+  "AWebhooks.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "page": "admin",
+   "title": "سجل ويب هوك الدفع",
+   "expand": "fill"
+  },
+  "Kit.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1280,
+   "h": 1960,
+   "page": "kit",
+   "title": "مكونات نَوْل والنصوص"
+  },
+  "FamilyStore.dc.html": {
+   "x": 0,
+   "y": 4140,
+   "w": 390,
+   "h": 1300,
+   "page": "buyer",
+   "title": "صفحة الأسرة"
+  },
+  "Search.dc.html": {
+   "x": 470,
+   "y": 4140,
+   "w": 390,
+   "h": 1100,
+   "page": "buyer",
+   "title": "نتائج البحث"
+  },
+  "Filters.dc.html": {
+   "x": 940,
+   "y": 4140,
+   "w": 390,
+   "h": 844,
+   "page": "buyer",
+   "title": "الفلاتر"
+  },
+  "Favorites.dc.html": {
+   "x": 1410,
+   "y": 4140,
+   "w": 390,
+   "h": 960,
+   "page": "buyer",
+   "title": "المفضلة"
+  },
+  "Addresses.dc.html": {
+   "x": 1880,
+   "y": 4140,
+   "w": 390,
+   "h": 844,
+   "page": "buyer",
+   "title": "العناوين"
+  },
+  "WriteReview.dc.html": {
+   "x": 2350,
+   "y": 4140,
+   "w": 390,
+   "h": 844,
+   "page": "buyer",
+   "title": "كتابة تقييم"
+  },
+  "ReportProblem.dc.html": {
+   "x": 2820,
+   "y": 4140,
+   "w": 390,
+   "h": 1000,
+   "page": "buyer",
+   "title": "فيه مشكلة"
+  },
+  "DisputeCase.dc.html": {
+   "x": 3290,
+   "y": 4140,
+   "w": 390,
+   "h": 900,
+   "page": "buyer",
+   "title": "متابعة البلاغ"
+  },
+  "Policy.dc.html": {
+   "x": 3760,
+   "y": 4140,
+   "w": 390,
+   "h": 960,
+   "page": "buyer",
+   "title": "صفحة سياسة"
+  },
+  "Cookies.dc.html": {
+   "x": 4230,
+   "y": 4140,
+   "w": 390,
+   "h": 844,
+   "page": "buyer",
+   "title": "موافقة الكوكيز"
+  },
+  "InstallApp.dc.html": {
+   "x": 4700,
+   "y": 4140,
+   "w": 390,
+   "h": 844,
+   "page": "buyer",
+   "title": "ثبّت التطبيق (PWA)"
+  },
+  "Offline.dc.html": {
+   "x": 5170,
+   "y": 4140,
+   "w": 390,
+   "h": 844,
+   "page": "buyer",
+   "title": "بلا اتصال"
+  },
+  "DHome.dc.html": {
+   "x": 0,
+   "y": 5740,
+   "w": 1440,
+   "h": 1600,
+   "page": "buyer",
+   "title": "الرئيسية (كمبيوتر)",
+   "expand": "fill"
+  },
+  "DProduct.dc.html": {
+   "x": 1520,
+   "y": 5740,
+   "w": 1440,
+   "h": 1200,
+   "page": "buyer",
+   "title": "المنتج (كمبيوتر)",
+   "expand": "fill"
+  },
+  "VOrders.dc.html": {
+   "x": 0,
+   "y": 2520,
+   "w": 390,
+   "h": 844,
+   "page": "vendor",
+   "title": "قائمة الطلبات"
+  },
+  "VProducts.dc.html": {
+   "x": 470,
+   "y": 2520,
+   "w": 390,
+   "h": 844,
+   "page": "vendor",
+   "title": "قائمة المنتجات"
+  },
+  "VReviews.dc.html": {
+   "x": 940,
+   "y": 2520,
+   "w": 390,
+   "h": 844,
+   "page": "vendor",
+   "title": "التقييمات والرد"
+  },
+  "VReports.dc.html": {
+   "x": 1410,
+   "y": 2520,
+   "w": 390,
+   "h": 920,
+   "page": "vendor",
+   "title": "التقارير"
+  },
+  "VMessages.dc.html": {
+   "x": 1880,
+   "y": 2520,
+   "w": 390,
+   "h": 844,
+   "page": "vendor",
+   "title": "رسائل الأسرة"
+  },
+  "VDispute.dc.html": {
+   "x": 2350,
+   "y": 2520,
+   "w": 390,
+   "h": 1000,
+   "page": "vendor",
+   "title": "الرد على بلاغ"
+  },
+  "ADashboard.dc.html": {
+   "x": 0,
+   "y": 1200,
+   "w": 1440,
+   "h": 900,
+   "page": "admin",
+   "title": "لوحة المؤشرات",
+   "expand": "fill"
+  },
+  "AProducts.dc.html": {
+   "x": 1520,
+   "y": 1200,
+   "w": 1440,
+   "h": 900,
+   "page": "admin",
+   "title": "مراجعة المنتجات",
+   "expand": "fill"
+  },
+  "ADisputes.dc.html": {
+   "x": 3040,
+   "y": 1200,
+   "w": 1440,
+   "h": 900,
+   "page": "admin",
+   "title": "النزاعات",
+   "expand": "fill"
+  },
+  "APayouts.dc.html": {
+   "x": 4560,
+   "y": 1200,
+   "w": 1440,
+   "h": 900,
+   "page": "admin",
+   "title": "السحوبات",
+   "expand": "fill"
+  },
+  "ACommission.dc.html": {
+   "x": 0,
+   "y": 2400,
+   "w": 1440,
+   "h": 900,
+   "page": "admin",
+   "title": "العمولات والضريبة",
+   "expand": "fill"
+  },
+  "ATemplates.dc.html": {
+   "x": 1520,
+   "y": 2400,
+   "w": 1440,
+   "h": 900,
+   "page": "admin",
+   "title": "قوالب الإشعارات",
+   "expand": "fill"
+  },
+  "ARoles.dc.html": {
+   "x": 3040,
+   "y": 2400,
+   "w": 1440,
+   "h": 900,
+   "page": "admin",
+   "title": "المستخدمين والأدوار",
+   "expand": "fill"
+  },
+  "AAudit.dc.html": {
+   "x": 4560,
+   "y": 2400,
+   "w": 1440,
+   "h": 900,
+   "page": "admin",
+   "title": "سجل التدقيق",
+   "expand": "fill"
+  },
+  "Welcome.dc.html": {
+   "x": 0,
+   "y": 7980,
+   "w": 390,
+   "page": "buyer",
+   "title": "أول فتح: أهلًا بك",
+   "h": 880
+  },
+  "Guarantee.dc.html": {
+   "x": 470,
+   "y": 7980,
+   "w": 390,
+   "page": "buyer",
+   "title": "ضمان نَوْل",
+   "h": 1480
+  },
+  "ChatMenu.dc.html": {
+   "x": 1410,
+   "y": 7980,
+   "w": 390,
+   "page": "buyer",
+   "title": "خيارات المحادثة والبلاغ",
+   "h": 844
+  },
+  "CustomRequest.dc.html": {
+   "x": 1880,
+   "y": 7980,
+   "w": 390,
+   "page": "buyer",
+   "title": "طلب خاص من الأسرة",
+   "h": 980
+  },
+  "OrderPlaced.dc.html": {
+   "x": 2350,
+   "y": 7980,
+   "w": 390,
+   "page": "buyer",
+   "title": "تم الطلب",
+   "h": 860
+  },
+  "Orders.dc.html": {
+   "x": 2820,
+   "y": 7980,
+   "w": 390,
+   "page": "buyer",
+   "title": "طلباتي",
+   "h": 860
+  },
+  "CancelOrder.dc.html": {
+   "x": 3290,
+   "y": 7980,
+   "w": 390,
+   "page": "buyer",
+   "title": "إلغاء جزء من الطلب",
+   "h": 844
+  },
+  "LoginPassword.dc.html": {
+   "x": 0,
+   "y": 10220,
+   "w": 390,
+   "page": "buyer",
+   "title": "الدخول بكلمة السر (مع خطأ)",
+   "h": 844
+  },
+  "ForgotPassword.dc.html": {
+   "x": 470,
+   "y": 10220,
+   "w": 390,
+   "page": "buyer",
+   "title": "استعادة كلمة السر",
+   "h": 844
+  },
+  "AddAddress.dc.html": {
+   "x": 940,
+   "y": 10220,
+   "w": 390,
+   "page": "buyer",
+   "title": "إضافة عنوان (مع خطأ)",
+   "h": 1260
+  },
+  "DeleteAccount.dc.html": {
+   "x": 1410,
+   "y": 10220,
+   "w": 390,
+   "page": "buyer",
+   "title": "حذف الحساب",
+   "h": 844
+  },
+  "NoResults.dc.html": {
+   "x": 1880,
+   "y": 10220,
+   "w": 390,
+   "page": "buyer",
+   "title": "لا نتائج بحث",
+   "h": 930
+  },
+  "ServerError.dc.html": {
+   "x": 2350,
+   "y": 10220,
+   "w": 390,
+   "page": "buyer",
+   "title": "خطأ في الخادم",
+   "h": 844
+  },
+  "Maintenance.dc.html": {
+   "x": 2820,
+   "y": 10220,
+   "w": 390,
+   "page": "buyer",
+   "title": "صيانة",
+   "h": 844
+  },
+  "Help.dc.html": {
+   "x": 3290,
+   "y": 10220,
+   "w": 390,
+   "page": "buyer",
+   "title": "المساعدة",
+   "h": 940
+  },
+  "DCategory.dc.html": {
+   "x": 3040,
+   "y": 5740,
+   "w": 1440,
+   "page": "buyer",
+   "title": "القسم (كمبيوتر)",
+   "expand": "fill",
+   "h": 1540
+  },
+  "DCart.dc.html": {
+   "x": 4560,
+   "y": 5740,
+   "w": 1440,
+   "page": "buyer",
+   "title": "السلة (كمبيوتر)",
+   "expand": "fill",
+   "h": 1100
+  },
+  "DCheckout.dc.html": {
+   "x": 6080,
+   "y": 5740,
+   "w": 1440,
+   "page": "buyer",
+   "title": "الدفع (كمبيوتر)",
+   "expand": "fill",
+   "h": 1120
+  },
+  "DAccount.dc.html": {
+   "x": 7600,
+   "y": 5740,
+   "w": 1440,
+   "page": "buyer",
+   "title": "طلباتي (كمبيوتر)",
+   "expand": "fill",
+   "h": 940
+  },
+  "VReg1.dc.html": {
+   "x": 0,
+   "y": 3980,
+   "w": 390,
+   "page": "vendor",
+   "title": "التسجيل ١: الحساب",
+   "h": 880
+  },
+  "VReg3.dc.html": {
+   "x": 470,
+   "y": 3980,
+   "w": 390,
+   "page": "vendor",
+   "title": "التسجيل ٣: الحساب البنكي",
+   "h": 960
+  },
+  "VReg4.dc.html": {
+   "x": 940,
+   "y": 3980,
+   "w": 390,
+   "page": "vendor",
+   "title": "التسجيل ٤: المراجعة والإرسال",
+   "h": 880
+  },
+  "VBank.dc.html": {
+   "x": 1410,
+   "y": 3980,
+   "w": 390,
+   "page": "vendor",
+   "title": "تغيير الحساب البنكي برمز",
+   "h": 844
+  },
+  "VCancels.dc.html": {
+   "x": 1880,
+   "y": 3980,
+   "w": 390,
+   "page": "vendor",
+   "title": "طلبات الإلغاء والاسترجاع",
+   "h": 844
+  },
+  "VChat.dc.html": {
+   "x": 2350,
+   "y": 3980,
+   "w": 390,
+   "page": "vendor",
+   "title": "محادثة الأسرة والعروض",
+   "h": 980
+  },
+  "VOffer.dc.html": {
+   "x": 2820,
+   "y": 3980,
+   "w": 390,
+   "page": "vendor",
+   "title": "إرسال عرض خاص",
+   "h": 1000
+  },
+  "AFamilies.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "page": "admin",
+   "title": "الأسر",
+   "expand": "fill",
+   "h": 900
+  },
+  "AOrders.dc.html": {
+   "x": 0,
+   "y": 3600,
+   "w": 1440,
+   "page": "admin",
+   "title": "الطلبات",
+   "expand": "fill",
+   "h": 900
+  },
+  "ATaxonomy.dc.html": {
+   "x": 1520,
+   "y": 3600,
+   "w": 1440,
+   "page": "admin",
+   "title": "الأقسام والمدن",
+   "expand": "fill",
+   "h": 900
+  },
+  "ABanners.dc.html": {
+   "x": 3040,
+   "y": 3600,
+   "w": 1440,
+   "page": "admin",
+   "title": "بانرات الرئيسية",
+   "expand": "fill",
+   "h": 900
+  },
+  "APayments.dc.html": {
+   "x": 4560,
+   "y": 3600,
+   "w": 1440,
+   "page": "admin",
+   "title": "إعدادات بوابة الدفع",
+   "expand": "fill",
+   "h": 900
+  },
+  "States.dc.html": {
+   "x": 1360,
+   "y": 0,
+   "w": 1280,
+   "page": "kit",
+   "title": "الحالات والتفاعل",
+   "h": 2060
+  },
+  "ProductSoldOut.dc.html": {
+   "x": 0,
+   "y": 11780,
+   "w": 390,
+   "h": 1190,
+   "page": "buyer",
+   "title": "نفدت الكمية + بلّغني"
+  },
+  "ProductPreorder.dc.html": {
+   "x": 470,
+   "y": 11780,
+   "w": 390,
+   "h": 1120,
+   "page": "buyer",
+   "title": "طلب مسبق + سعر الكمية + التقسيط"
+  },
+  "RepeatOrder.dc.html": {
+   "x": 940,
+   "y": 11780,
+   "w": 390,
+   "h": 844,
+   "page": "buyer",
+   "title": "كرّر الطلب (تذكير)"
+  },
+  "PaymentPending.dc.html": {
+   "x": 1410,
+   "y": 11780,
+   "w": 390,
+   "h": 844,
+   "page": "buyer",
+   "title": "بانتظار تأكيد الدفع"
+  },
+  "IntegrationStates.dc.html": {
+   "x": 2720,
+   "y": 0,
+   "w": 1280,
+   "h": 1060,
+   "page": "kit",
+   "title": "حالات تعطل الخدمات الخارجية"
+  },
+  "VCoupons.dc.html": {
+   "x": 3290,
+   "y": 3980,
+   "w": 390,
+   "h": 940,
+   "page": "vendor",
+   "title": "أكواد الخصم"
+  },
+  "VBulk.dc.html": {
+   "x": 3760,
+   "y": 3980,
+   "w": 390,
+   "h": 844,
+   "page": "vendor",
+   "title": "إضافة منتجات من ملف"
+  },
+  "VPrint.dc.html": {
+   "x": 4230,
+   "y": 3980,
+   "w": 390,
+   "h": 844,
+   "page": "vendor",
+   "title": "طباعة ورقة التغليف والملصق"
+  },
+  "VInvoices.dc.html": {
+   "x": 4700,
+   "y": 3980,
+   "w": 390,
+   "h": 930,
+   "page": "vendor",
+   "title": "الفواتير والمستندات"
+  },
+  "VStoreProfile.dc.html": {
+   "x": 5170,
+   "y": 3980,
+   "w": 390,
+   "h": 1090,
+   "page": "vendor",
+   "title": "بيانات المتجر وقصته"
+  },
+  "AFinance.dc.html": {
+   "x": 0,
+   "y": 4800,
+   "w": 1440,
+   "h": 900,
+   "page": "admin",
+   "title": "المالية والتسويات",
+   "expand": "fill"
+  },
+  "ABuyers.dc.html": {
+   "x": 1520,
+   "y": 4800,
+   "w": 1440,
+   "h": 900,
+   "page": "admin",
+   "title": "المشترون وطلبات البيانات",
+   "expand": "fill"
+  },
+  "ACampaigns.dc.html": {
+   "x": 3040,
+   "y": 4800,
+   "w": 1440,
+   "h": 900,
+   "page": "admin",
+   "title": "الحملات والكوبونات",
+   "expand": "fill"
+  },
+  "ASupport.dc.html": {
+   "x": 4560,
+   "y": 4800,
+   "w": 1440,
+   "h": 900,
+   "page": "admin",
+   "title": "صندوق الدعم",
+   "expand": "fill"
+  },
+  "DCity.dc.html": {
+   "x": 9120,
+   "y": 5740,
+   "w": 1440,
+   "h": 1600,
+   "page": "buyer",
+   "title": "صفحة مدينة (سيو وإعلانات)",
+   "expand": "fill"
+  },
+  "ASeo.dc.html": {
+   "x": 6080,
+   "y": 4800,
+   "w": 1440,
+   "h": 900,
+   "page": "admin",
+   "title": "السيو",
+   "expand": "fill"
+  },
+  "AMarketing.dc.html": {
+   "x": 7600,
+   "y": 4800,
+   "w": 1440,
+   "h": 900,
+   "page": "admin",
+   "title": "الإعلانات والتتبع",
+   "expand": "fill"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Category.dc.html",
+  "Product.dc.html",
+  "Cart.dc.html",
+  "Checkout.dc.html",
+  "PayFailed.dc.html",
+  "Tracking.dc.html",
+  "Messages.dc.html",
+  "Chat.dc.html",
+  "Notifications.dc.html",
+  "NotifSettings.dc.html",
+  "Login.dc.html",
+  "Account.dc.html",
+  "EmptyCart.dc.html",
+  "NotFound.dc.html",
+  "WfHome.dc.html",
+  "WfProduct.dc.html",
+  "WfCart.dc.html",
+  "WfCheckout.dc.html",
+  "WfChat.dc.html",
+  "WfRegister.dc.html",
+  "Join.dc.html",
+  "Register.dc.html",
+  "Review.dc.html",
+  "VHome.dc.html",
+  "VProduct.dc.html",
+  "VOrder.dc.html",
+  "Wallet.dc.html",
+  "VSettings.dc.html",
+  "AApplications.dc.html",
+  "AChatReports.dc.html",
+  "AWebhooks.dc.html",
+  "Kit.dc.html",
+  "FamilyStore.dc.html",
+  "Search.dc.html",
+  "Filters.dc.html",
+  "Favorites.dc.html",
+  "Addresses.dc.html",
+  "WriteReview.dc.html",
+  "ReportProblem.dc.html",
+  "DisputeCase.dc.html",
+  "Policy.dc.html",
+  "Cookies.dc.html",
+  "InstallApp.dc.html",
+  "Offline.dc.html",
+  "DHome.dc.html",
+  "DProduct.dc.html",
+  "VOrders.dc.html",
+  "VProducts.dc.html",
+  "VReviews.dc.html",
+  "VReports.dc.html",
+  "VMessages.dc.html",
+  "VDispute.dc.html",
+  "ADashboard.dc.html",
+  "AProducts.dc.html",
+  "ADisputes.dc.html",
+  "APayouts.dc.html",
+  "ACommission.dc.html",
+  "ATemplates.dc.html",
+  "ARoles.dc.html",
+  "AAudit.dc.html",
+  "Welcome.dc.html",
+  "Guarantee.dc.html",
+  "ChatMenu.dc.html",
+  "CustomRequest.dc.html",
+  "OrderPlaced.dc.html",
+  "Orders.dc.html",
+  "CancelOrder.dc.html",
+  "LoginPassword.dc.html",
+  "ForgotPassword.dc.html",
+  "AddAddress.dc.html",
+  "DeleteAccount.dc.html",
+  "NoResults.dc.html",
+  "ServerError.dc.html",
+  "Maintenance.dc.html",
+  "Help.dc.html",
+  "DCategory.dc.html",
+  "DCart.dc.html",
+  "DCheckout.dc.html",
+  "DAccount.dc.html",
+  "VReg1.dc.html",
+  "VReg3.dc.html",
+  "VReg4.dc.html",
+  "VBank.dc.html",
+  "VCancels.dc.html",
+  "VChat.dc.html",
+  "VOffer.dc.html",
+  "AFamilies.dc.html",
+  "AOrders.dc.html",
+  "ATaxonomy.dc.html",
+  "ABanners.dc.html",
+  "APayments.dc.html",
+  "States.dc.html",
+  "ProductSoldOut.dc.html",
+  "ProductPreorder.dc.html",
+  "RepeatOrder.dc.html",
+  "PaymentPending.dc.html",
+  "IntegrationStates.dc.html",
+  "VCoupons.dc.html",
+  "VBulk.dc.html",
+  "VPrint.dc.html",
+  "VInvoices.dc.html",
+  "VStoreProfile.dc.html",
+  "AFinance.dc.html",
+  "ABuyers.dc.html",
+  "ACampaigns.dc.html",
+  "ASupport.dc.html",
+  "DCity.dc.html",
+  "ASeo.dc.html",
+  "AMarketing.dc.html"
+ ],
+ "notes": {
+  "t1": {
+   "x": 0,
+   "y": -300,
+   "text": "رحلة الشراء: من الرئيسية حتى التتبع",
+   "kind": "title1",
+   "maxW": 3210,
+   "page": "buyer"
+  },
+  "t2": {
+   "x": 0,
+   "y": 2200,
+   "text": "الرسائل والإشعارات والحساب والحالات",
+   "kind": "title1",
+   "maxW": 3680,
+   "page": "buyer"
+  },
+  "t3": {
+   "x": 0,
+   "y": -300,
+   "text": "Wireframes: ترتيب المحتوى قبل الألوان",
+   "kind": "title1",
+   "maxW": 2740,
+   "page": "wf"
+  },
+  "t4": {
+   "x": 0,
+   "y": -300,
+   "text": "لوحة الأسرة من الموبايل",
+   "kind": "title1",
+   "maxW": 3680,
+   "page": "vendor"
+  },
+  "t5": {
+   "x": 0,
+   "y": -300,
+   "text": "إدارة نَوْل (كمبيوتر)",
+   "kind": "title1",
+   "maxW": 5920,
+   "page": "admin"
+  },
+  "t6": {
+   "x": 0,
+   "y": 3880,
+   "text": "المتجر والحساب والاسترجاع والتطبيق",
+   "kind": "title1",
+   "maxW": 5560,
+   "page": "buyer"
+  },
+  "t7": {
+   "x": 0,
+   "y": 5480,
+   "text": "المتجر على الكمبيوتر",
+   "kind": "title1",
+   "maxW": 10560,
+   "page": "buyer"
+  },
+  "t8": {
+   "x": 0,
+   "y": 2290,
+   "text": "الطلبات والمنتجات والتقييمات والبلاغات",
+   "kind": "title1",
+   "maxW": 2740,
+   "page": "vendor"
+  },
+  "photos": {
+   "x": 3300,
+   "y": 0,
+   "w": 320,
+   "text": "الصور من Unsplash (ترخيص مجاني) وللعرض فقط، ومعدّلة الألوان على ألوان نَوْل. في الإطلاق تحل محلها صور منتجات الأسر الحقيقية. أسماء المصورين في design/photo-credits.md على GitHub.",
+   "fill": "orange",
+   "page": "buyer"
+  },
+  "t9": {
+   "x": 0,
+   "y": 7720,
+   "text": "رحلة سهلة وآمنة: أول فتح، الضمان، الطلب الخاص، تم الطلب، طلباتي",
+   "kind": "title1",
+   "maxW": 3680,
+   "page": "buyer"
+  },
+  "t10": {
+   "x": 0,
+   "y": 9960,
+   "text": "الدخول والعناوين والحساب وحالات الخطأ والمساعدة",
+   "kind": "title1",
+   "maxW": 3680,
+   "page": "buyer"
+  },
+  "t11": {
+   "x": 0,
+   "y": 3720,
+   "text": "التسجيل كاملًا، الحساب البنكي، الإلغاء، والعرض الخاص في المحادثة",
+   "kind": "title1",
+   "maxW": 5600,
+   "page": "vendor"
+  },
+  "t12": {
+   "x": 0,
+   "y": 3340,
+   "text": "الطلبات والأقسام والبانرات وبوابة الدفع",
+   "kind": "title1",
+   "maxW": 5920,
+   "page": "admin"
+  },
+  "t13": {
+   "x": 1360,
+   "y": -300,
+   "text": "الحالات: التحميل، التأكيد، الأخطاء، النوافذ، التباين",
+   "kind": "title1",
+   "maxW": 1280,
+   "page": "kit"
+  },
+  "journey": {
+   "x": 3820,
+   "y": 7980,
+   "w": 340,
+   "text": "الرحلة المقترحة للعرض: أول فتح ← الرئيسية ← المنتج (ضمان + اطلبه خاص) ← المحادثة (عرض خاص) ← اقبل وادفع ← الدفع في صفحة واحدة ← تم الطلب ← طلباتي ← التتبع. كل زر في الشاشات يفتح الشاشة التالية.",
+   "fill": "green",
+   "page": "buyer"
+  },
+  "t14": {
+   "x": 0,
+   "y": 11520,
+   "text": "بعد اختبار ١٠٠ شركة: نفاد الكمية، الطلب المسبق، التكرار، تأكيد الدفع",
+   "kind": "title1",
+   "maxW": 1800,
+   "page": "buyer"
+  },
+  "t15": {
+   "x": 0,
+   "y": 4540,
+   "text": "المالية، المشترون، الحملات، الدعم، السيو، الإعلانات",
+   "kind": "title1",
+   "maxW": 9040,
+   "page": "admin"
+  }
+ },
+ "designSystems": [
+  {
+   "title": "Nawl",
+   "namespace": "nawl",
+   "artifact": "https://claude.ai/artifact/8EGuXC7R5tWScoaFUWyV8t",
+   "version": null,
+   "copiedAt": "2026-12-21T15:10:00Z"
+  }
+ ]
+}

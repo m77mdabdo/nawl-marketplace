@@ -10,7 +10,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CANVAS = sys.argv[1] if len(sys.argv) > 1 else None
+CANVAS = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "design", "canvas-project")
 
 
 def read(rel):
@@ -165,6 +165,16 @@ for f in sorted(glob.glob(os.path.join(ROOT, "docs/architecture/adr/0*.md"))):
         check(f"G9 ADR {num} (proposed) links decisions-needed.md", "decisions-needed.md" in txt)
         check(f"G9 decisions-needed.md covers ADR {num}", f"ADR {num}" in dn)
 check("G9 Hostinger is not offered as production", "staging with fake data only" in dn)
+
+# G8 README and CI agree with the decisions
+readme = read("README.md")
+check("G8 README no longer says one instalment provider", "one instalment provider" not in readme)
+for w in ["Tabby", "Tamara", "15%", "ADR 0018", "decisions-needed.md", "design-checks.yml"]:
+    check(f"G8 README mentions {w}", w in readme)
+wf = read(".github/workflows/design-checks.yml")
+for sc in sorted(os.listdir(os.path.join(ROOT, "scripts"))):
+    if sc.endswith(".py") and not sc.startswith("sim"):
+        check(f"G8 CI runs {sc}", f"scripts/{sc}" in wf)
 
 fails = [r for r in results if not r[1]]
 for name, ok, detail in results:

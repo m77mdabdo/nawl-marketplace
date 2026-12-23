@@ -1,0 +1,64 @@
+name: Design checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install check dependencies
+        run: pip install pyyaml==6.0.2 openapi-spec-validator==0.7.1 hijridate==2.5.0
+
+      - name: Cross-document consistency
+        run: python scripts/check_consistency.py design/canvas-project
+
+      - name: Design copy, links, dates
+        run: python scripts/check_design.py design/canvas-project
+
+      - name: Commission and VAT arithmetic
+        run: python scripts/check_commission.py
+
+      - name: Colour contrast
+        run: python scripts/contrast.py
+
+      - name: Dashboard task audit
+        run: python scripts/audit_dashboards.py design/canvas-project
+
+      - name: SEO rules
+        run: python scripts/check_seo.py design/canvas-project
+
+      - name: Ads and consent rules
+        run: python scripts/check_ads.py design/canvas-project
+
+      - name: Estimate adds up
+        run: python scripts/estimate.py
+
+      - name: OpenAPI spec is valid
+        run: |
+          python -c "import yaml; from openapi_spec_validator import validate; validate(yaml.safe_load(open('docs/api/openapi.yaml'))); print('OpenAPI valid')"
+
+      - name: Internal links resolve
+        run: |
+          python - <<'EOF'
+          import glob, os, re, sys
+          bad = []
+          for f in glob.glob("**/*.md", recursive=True):
+              for link in re.findall(r"\]\(([^)#\s]+)", open(f, encoding="utf-8").read()):
+                  if not link.startswith(("http://", "https://", "mailto:")) and not os.path.exists(os.path.normpath(os.path.join(os.path.dirname(f), link))):
+                      bad.append((f, link))
+          print("broken links:", bad)
+          sys.exit(1 if bad else 0)
+          EOF
