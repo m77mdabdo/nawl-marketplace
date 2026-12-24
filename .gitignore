@@ -8,3 +8,14 @@ qa/package*.json
 qa/site-opt/
 qa/site/
 vendor/
+
+# Code
+plugins/nawl-core/languages/*.mo
+.phpunit.result.cache
+.phpunit.cache/
+debug.log
+.dev-check.log
+.week1-code.tgz
+.wp-tests/
+.vendor.tgz
+.fix1.tgz

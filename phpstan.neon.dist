@@ -1,0 +1,11 @@
+parameters:
+    level: 6
+    paths:
+        - plugins/nawl-core/nawl-core.php
+        - plugins/nawl-core/uninstall.php
+        - plugins/nawl-core/includes
+        - plugins/nawl-core/src
+    scanFiles:
+        - vendor/php-stubs/woocommerce-stubs/woocommerce-stubs.php
+    bootstrapFiles:
+        - plugins/nawl-core/tests/phpstan-constants.php

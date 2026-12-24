@@ -1,0 +1,22 @@
+{
+  "name": "nawl-marketplace",
+  "private": true,
+  "description": "Nawl local environment and PHP checks run inside wp-env.",
+  "license": "GPL-2.0-or-later",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "env:start": "wp-env start",
+    "env:stop": "wp-env stop",
+    "env:clean": "wp-env clean all",
+    "composer": "wp-env run tests-cli --env-cwd=wp-content/nawl-repo composer",
+    "lint:php": "npm run composer -- lint",
+    "analyse:php": "npm run composer -- analyse",
+    "test:php": "npm run composer -- test",
+    "pot": "wp-env run cli --env-cwd=wp-content/nawl-repo wp i18n make-pot plugins/nawl-core plugins/nawl-core/languages/nawl-core.pot --domain=nawl-core --exclude=tests"
+  },
+  "devDependencies": {
+    "@wordpress/env": "^12.4.1"
+  }
+}
