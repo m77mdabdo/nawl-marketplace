@@ -21,7 +21,7 @@ It is built on **WordPress + WooCommerce** with a custom plugin (`nawl-core`) an
 | 4 | Sitemap, wireframes, UI screens | ✅ Done | [docs/sitemap.md](docs/sitemap.md), [docs/ui-screens.md](docs/ui-screens.md), [docs/review.md](docs/review.md) |
 | 5 | Threat model, performance budget, ADRs, multi-country architecture | ✅ Done (2 decisions wait for quotes: [decisions-needed.md](docs/decisions-needed.md)) | [docs/architecture/](docs/architecture/) |
 | 6 | Final review checklist | ✅ Done: ready to build in sandbox | [docs/checklist.md](docs/checklist.md) |
-| 7 | Build: plugin + theme, tests, CI | 🔄 Next | src/ |
+| 7 | Build: plugin + theme, tests, CI | 🔄 In progress: tasks 1, 2, 3, 27 done | [plugins/nawl-core/](plugins/nawl-core/) |
 
 ## Architecture at a glance
 
@@ -56,6 +56,21 @@ Full details: [docs/system-design.md](docs/system-design.md).
   <img src="brand/logo-pack/3-logo-with-bag/png/nawl-bag-on-beige-512w.png" width="260" alt="Nawl shopping bag">
 </p>
 
+## Run the code locally
+
+Two ways, same tests:
+
+- **XAMPP, no Docker** (used on the main development Mac): start MySQL and Apache in XAMPP, then
+
+  ```bash
+  bash scripts/dev/xampp-check.sh
+  ```
+
+  It builds a WordPress + WooCommerce site in `htdocs/nawl-dev` (database `nawl_dev`, http://localhost/nawl-dev/), links `plugins/nawl-core` into it, fetches the WordPress test library and runs PHPCS, PHPStan, unit and integration tests (database `nawl_tests`). Output goes to `.dev-check.log`. Needs `php`, `composer`, `wp` and `git`.
+- **wp-env (Docker)**, as in CI: `npm ci && npx wp-env start`, then `npm run test:php`, `npm run lint:php`, `npm run analyse:php`.
+
+Composer scripts: `composer lint`, `composer analyse`, `composer test:unit`, `composer test:integration` (needs `WP_TESTS_DIR`).
+
 ## Repository structure
 
 ```
@@ -80,11 +95,14 @@ docs/
   architecture/        threat model, performance budget, multi-country plan, integrations, ADRs
   api/                 OpenAPI 3.1 spec for nawl/v1
   brand-strategy.md    audience, positioning, personality, voice, messaging
+plugins/
+  nawl-core/           marketplace plugin: schema, money, roles and ownership (PSR-4 in src/, tests in tests/)
 design/
   screens/             rendered wireframes and UI screens
   canvas-project/      source of every screen (HTML artboards and canvas.json)
 qa/                    browser test suite for the prototype: journeys, accessibility, RTL, widths, links, performance
 scripts/
+  dev/                 local check scripts: xampp-check.sh (no Docker) and week1-check.sh (wp-env)
   check_consistency.py cross-document checks: third parties, threats, sitemap, data model, API, journeys, open decisions
   contrast.py          WCAG contrast check for the colour pairs used in the screens
   sim100.py            generates and checks the 100 fictional businesses

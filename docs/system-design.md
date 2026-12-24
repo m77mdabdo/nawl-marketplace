@@ -440,9 +440,9 @@ Nothing is called done until its tests run green in CI and the output is shown; 
 
 | # | Task | Priority | Status | Depends on | Week |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Repo, wp-env, tooling and CI | P0 | Not started | — | 1 |
-| 2 | `nawl-core` bootstrap and DB schema v1 | P0 | Not started | 1 | 1 |
-| 3 | Roles and capabilities | P0 | Not started | 2 | 1 |
+| 1 | Repo, wp-env, tooling and CI | P0 | Done | — | 1 |
+| 2 | `nawl-core` bootstrap and DB schema v1 | P0 | Done | 1 | 1 |
+| 3 | Roles and capabilities | P0 | Done | 2 | 1 |
 | 4 | Block theme skeleton, tokens, RTL | P0 | Not started | 1 | 1 |
 | 5 | Vendor application and approval | P0 | Not started | 3 | 2 |
 | 6 | Store page and vendors directory | P0 | Not started | 4, 5 | 2 |
@@ -466,7 +466,7 @@ Nothing is called done until its tests run green in CI and the output is shown; 
 | 24 | Journey features: delivers-to-city filter, report a problem, follow and reorder, earnings calculator | P1 | Not started | 6, 9, 20 | 5 |
 | 25 | PWA: web app manifest, service worker, install prompt, offline page | P1 | Not started | 4 | 5 |
 | 26 | Web push notifications for the installed app | P2 | Not started | 20, 25 | 7 |
-| 27 | Money in integer minor units with currency (ADR 0003) | P0 | Not started | 2 | 1 |
+| 27 | Money in integer minor units with currency (ADR 0003) | P0 | Done | 2 | 1 |
 | 28 | Country configuration module (ADR 0011) | P1 | Not started | 2 | 2 |
 | 29 | Security hardening: staff 2FA, OTP limits, IBAN-change payout hold | P0 | Not started | 3, 13 | 5 |
 | 30 | Audit log for money, roles and moderation | P0 | Not started | 2 | 2 |

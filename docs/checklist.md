@@ -29,9 +29,9 @@ Status: **Done** (evidence linked) · **Planned** (backlog task that does it) ·
 | # | Item | Status | Evidence |
 |---|---|---|---|
 | B1 | Backlog ordered, each task with goal, files, requirements, acceptance criteria, tests and dependencies | Done | [system-design.md](system-design.md) (task backlog) |
-| B2 | First week: tasks 1 (repo, wp-env, CI), 2 (plugin bootstrap, schema v1), 3 (roles), 4 (theme, tokens, RTL), 27 (money in minor units) | Planned | tasks 1, 2, 3, 4, 27 |
-| B3 | Local environment: `wp-env` with WooCommerce, seeder `wp nawl seed` | Planned | task 1, task 19 |
-| B4 | Code standards: PHPCS with WordPress-Extra, PHPStan level 6, PHPUnit, Playwright | Planned | task 1 |
+| B2 | First week: tasks 1 (repo, wp-env, CI), 2 (plugin bootstrap, schema v1), 3 (roles), 4 (theme, tokens, RTL), 27 (money in minor units) | Tasks 1, 2, 3, 27 done; task 4 next | tasks 1, 2, 3, 4, 27 |
+| B3 | Local environment: `wp-env` with WooCommerce (CI) and XAMPP without Docker (`scripts/dev/xampp-check.sh`); seeder `wp nawl seed` still to come | Partly done | task 1 done, task 19 |
+| B4 | Code standards: PHPCS with WordPress-Extra, PHPStan level 6, PHPUnit; Playwright still to come | Done for PHP | task 1, `.github/workflows/ci.yml` |
 | B5 | Money tests first: split, commission, ledger, parallel payouts | Planned | tasks 9, 10, 13, 27 |
 | B6 | Payment, Tabby and Tamara in sandbox only until contracts are signed | Planned | tasks 15, 22, 37 |
 | B7 | Definition of done (below) agreed | Done | this page |
@@ -42,7 +42,7 @@ Status: **Done** (evidence linked) · **Planned** (backlog task that does it) ·
 
 | # | Item | Status | Evidence or next step |
 |---|---|---|---|
-| C1 | **GitHub access renewed**, so local commits can be pushed | Owner | reconnect GitHub in Claude's connectors |
+| C1 | GitHub access: commits pushed from the owner's Mac | Done | github.com/m77mdabdo/nawl-marketplace |
 | C2 | Production hosting in a Saudi region | Owner | [decisions-needed.md](decisions-needed.md) §1, ADR 0010 |
 | C3 | Moyasar platform contract: families as sub-merchants, payouts held until receipt | Owner | [decisions-needed.md](decisions-needed.md) §2, ADR 0004 |
 | C4 | Tabby and Tamara merchant accounts | Owner | [ADR 0019](architecture/adr/0019-tabby-and-tamara.md) |
