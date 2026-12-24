@@ -1,0 +1,42 @@
+# Copyright (C) 2026 Mohamed Abdo
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-24T12:09:45+00:00\n"
+"Project-Id-Version: Nawl Core 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nawl-core\n"
+"X-Domain: nawl-core\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: nawl-core.php:3
+msgid "Nawl Core"
+msgstr ""
+
+#. Description of the plugin
+#: nawl-core.php:4
+msgid "Marketplace logic for Nawl: families, their stores, orders, commission and payouts."
+msgstr ""
+
+#. Author of the plugin
+#: nawl-core.php:9
+msgid "Mohamed Abdo"
+msgstr ""
+
+#: src/Auth/Roles.php:71
+msgid "Family (vendor)"
+msgstr ""
+
+#: src/Auth/Roles.php:72
+msgid "Marketplace moderator"
+msgstr ""
+
+#: src/Plugin.php:94
+msgid "Nawl Core needs WooCommerce. Install and activate WooCommerce to run the marketplace."
+msgstr ""
