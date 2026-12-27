@@ -19,3 +19,11 @@ debug.log
 .wp-tests/
 .vendor.tgz
 .fix1.tgz
+.theme1.tgz
+.nawl-week1.bundle
+.sums.txt
+.wp-server.log
+.wp-server.pid
+.fix2.tgz
+.fix3.tgz
+.fix4.tgz
