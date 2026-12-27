@@ -29,7 +29,7 @@ Status: **Done** (evidence linked) · **Planned** (backlog task that does it) ·
 | # | Item | Status | Evidence |
 |---|---|---|---|
 | B1 | Backlog ordered, each task with goal, files, requirements, acceptance criteria, tests and dependencies | Done | [system-design.md](system-design.md) (task backlog) |
-| B2 | First week: tasks 1 (repo, wp-env, CI), 2 (plugin bootstrap, schema v1), 3 (roles), 4 (theme, tokens, RTL), 27 (money in minor units) | Tasks 1, 2, 3, 27 done; task 4 next | tasks 1, 2, 3, 4, 27 |
+| B2 | First week: tasks 1 (repo, wp-env, CI), 2 (plugin bootstrap, schema v1), 3 (roles), 4 (theme, tokens, RTL), 27 (money in minor units) | Done: tasks 1, 2, 3, 4, 27 | tasks 1, 2, 3, 4, 27 |
 | B3 | Local environment: `wp-env` with WooCommerce (CI) and XAMPP without Docker (`scripts/dev/xampp-check.sh`); seeder `wp nawl seed` still to come | Partly done | task 1 done, task 19 |
 | B4 | Code standards: PHPCS with WordPress-Extra, PHPStan level 6, PHPUnit; Playwright still to come | Done for PHP | task 1, `.github/workflows/ci.yml` |
 | B5 | Money tests first: split, commission, ledger, parallel payouts | Planned | tasks 9, 10, 13, 27 |
