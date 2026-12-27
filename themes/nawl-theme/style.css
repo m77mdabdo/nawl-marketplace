@@ -1,0 +1,149 @@
+/*
+Theme Name: Nawl
+Theme URI: https://github.com/m77mdabdo/nawl-marketplace
+Author: Mohamed Abdo
+Description: Block theme for Nawl, the marketplace of home-based productive families. Arabic first, right to left, with English.
+Requires at least: 6.6
+Tested up to: 7.2
+Requires PHP: 8.2
+Version: 0.1.0
+License: GPL-2.0-or-later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: nawl-theme
+Tags: e-commerce, rtl-language-support, block-patterns, full-site-editing
+*/
+
+/* Logical properties only, so the same rules serve RTL and LTR. */
+
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+	outline: 2px solid var(--wp--preset--color--focus);
+	outline-offset: 2px;
+}
+
+:where(.wp-element-button, .wp-block-button__link, button, input[type="submit"]) {
+	min-block-size: var(--wp--custom--tap-target);
+}
+
+/* Header */
+.nawl-header {
+	border-block-end: 1px solid var(--wp--preset--color--border);
+}
+.nawl-header__row {
+	min-block-size: 72px;
+	align-items: center;
+}
+.nawl-header .wp-block-navigation__responsive-container-open {
+	min-block-size: var(--wp--custom--tap-target);
+	min-inline-size: var(--wp--custom--tap-target);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.nawl-header .wp-block-search {
+	flex: 1 1 18rem;
+	max-inline-size: 28rem;
+}
+.nawl-header .wp-block-search__inside-wrapper {
+	border: 1px solid var(--wp--preset--color--border-strong);
+	border-radius: var(--wp--custom--radius--md);
+	background: var(--wp--preset--color--surface);
+	padding: 0;
+}
+.nawl-header .wp-block-search__input {
+	border: 0;
+	background: transparent;
+	min-block-size: var(--wp--custom--tap-target);
+	padding-inline: var(--wp--preset--spacing--3);
+}
+.nawl-header .wp-block-search__button {
+	background: transparent;
+	color: var(--wp--preset--color--ink);
+	margin: 0;
+}
+.nawl-header .wp-block-navigation a {
+	text-decoration: none;
+	color: var(--wp--preset--color--ink);
+}
+.nawl-header .wp-block-navigation a:hover {
+	color: var(--wp--preset--color--fuwwa);
+}
+.nawl-logo img {
+	display: block;
+	block-size: 40px;
+	inline-size: 40px;
+}
+@media (max-width: 781px) {
+	.nawl-header .wp-block-search {
+		order: 10;
+		flex-basis: 100%;
+		max-inline-size: none;
+	}
+}
+
+/* Hero */
+.nawl-hero {
+	border-radius: var(--wp--custom--radius--lg);
+	overflow: hidden;
+}
+.nawl-hero .wp-block-cover__inner-container {
+	inline-size: 100%;
+}
+.nawl-hero__content {
+	max-inline-size: 36rem;
+	margin-inline-end: auto;
+}
+.nawl-hero__content > * {
+	color: var(--wp--preset--color--surface);
+}
+.nawl-hero .is-style-outline .wp-block-button__link {
+	color: var(--wp--preset--color--surface);
+	border: 1px solid var(--wp--preset--color--surface);
+	background: transparent;
+}
+
+/* Product cards */
+.wp-block-woocommerce-product-template .wc-block-components-product-image img,
+.wp-block-woocommerce-product-image img {
+	border-radius: var(--wp--custom--radius--lg);
+	aspect-ratio: 4 / 5;
+	object-fit: cover;
+}
+.wp-block-woocommerce-product-template .wp-block-post-title a {
+	color: var(--wp--preset--color--ink);
+	text-decoration: none;
+}
+
+/* Trust cards */
+.nawl-card {
+	border: 1px solid var(--wp--preset--color--border);
+	border-radius: var(--wp--custom--radius--lg);
+}
+.nawl-card p {
+	margin-block-start: var(--wp--preset--spacing--1);
+}
+
+/* Footer on ink */
+.nawl-footer a {
+	color: var(--wp--preset--color--wool);
+}
+.nawl-footer a:hover {
+	color: var(--wp--preset--color--surface);
+}
+.nawl-footer :where(a, button):focus-visible {
+	outline-color: var(--wp--preset--color--wool);
+}
+.nawl-footer ul {
+	list-style: none;
+	padding-inline-start: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}

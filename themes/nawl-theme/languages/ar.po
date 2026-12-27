@@ -1,0 +1,146 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Nawl 0.1.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"X-Domain: nawl-theme\n"
+
+msgid "Nawl"
+msgstr "نَوْل"
+
+msgid "Nawl, home page"
+msgstr "نَوْل، الصفحة الرئيسية"
+
+msgid "Categories"
+msgstr "الأقسام"
+
+msgid "Food and sweets"
+msgstr "أكل وحلويات"
+
+msgid "Embroidery"
+msgstr "تطريز"
+
+msgid "Perfume and incense"
+msgstr "عطور وبخور"
+
+msgid "Abayas"
+msgstr "عبايات"
+
+msgid "Search"
+msgstr "بحث"
+
+msgid "Search for maamoul, embroidery, incense…"
+msgstr "ابحث عن معمول، مطرّزات، بخور…"
+
+msgid "For buyers"
+msgstr "للمشتري"
+
+msgid "Returns"
+msgstr "الاسترجاع"
+
+msgid "Shipping"
+msgstr "الشحن"
+
+msgid "Questions"
+msgstr "الأسئلة الشائعة"
+
+msgid "For families"
+msgstr "للأسر"
+
+msgid "Join Nawl"
+msgstr "انضمي لنَوْل"
+
+msgid "Earnings calculator"
+msgstr "حاسبة الأرباح"
+
+msgid "Terms"
+msgstr "الشروط"
+
+msgid "Privacy"
+msgstr "الخصوصية"
+
+msgid "Contact us"
+msgstr "تواصل معنا"
+
+msgid "Arab homemade craft"
+msgstr "صنعة البيوت العربية"
+
+#. translators: %s: current year.
+#, php-format
+msgid "© %s Nawl"
+msgstr "© %s نَوْل"
+
+msgid "From a home that knows the craft, to yours"
+msgstr "من بيت يعرف الصنعة إلى بيتك"
+
+msgid ""
+"Food and sweets, embroidery and pottery, perfume and incense. Every product "
+"carries the name of the family that made it."
+msgstr "أكل وحلويات، تطريز وفخار، عطور وبخور. كل منتج باسم الأسرة التي صنعته."
+
+msgid "Browse products"
+msgstr "تصفّح المنتجات"
+
+msgid "Open your store"
+msgstr "افتحي متجرك"
+
+msgid "New from the families"
+msgstr "جديد الأسر"
+
+msgid "See all"
+msgstr "الكل"
+
+msgid "New products appear here as soon as families add them."
+msgstr "تظهر المنتجات الجديدة هنا فور إضافتها من الأسر."
+
+msgid "Verified families"
+msgstr "أسر موثّقة"
+
+msgid "We check every family before they can sell."
+msgstr "نراجع كل أسرة قبل أن تبيع."
+
+msgid "Your payment is protected"
+msgstr "دفعك محفوظ"
+
+msgid "The family is paid only after you receive your order."
+msgstr "لا يصل المبلغ للأسرة إلا بعد استلامك."
+
+msgid "Ask the family directly"
+msgstr "اسأل الأسرة مباشرة"
+
+msgid "Chat inside Nawl before and after you buy."
+msgstr "محادثة داخل نَوْل قبل الشراء وبعده."
+
+msgid "Do you make things at home?"
+msgstr "تصنعين في بيتك؟"
+
+msgid ""
+"Open your store on Nawl from your phone. We review your application within "
+"48 hours."
+msgstr "افتحي متجرك في نَوْل من جوالك، ونراجع طلبك خلال ٤٨ ساعة."
+
+msgid "Learn more"
+msgstr "اعرفي أكثر"
+
+msgid "Page not found"
+msgstr "الصفحة غير موجودة"
+
+msgid "The link may be old, or the page has moved."
+msgstr "قد يكون الرابط قديمًا، أو نُقلت الصفحة."
+
+msgid "Back to the home page"
+msgstr "العودة إلى الرئيسية"
+
+msgid "Nothing found. Try another word, such as maamoul or incense."
+msgstr "لا نتائج. جرّب كلمة أخرى، مثل معمول أو بخور."
+
+msgid ""
+"Block theme for Nawl, the marketplace of home-based productive families. "
+"Arabic first, right to left, with English."
+msgstr ""
+"قالب نَوْل، سوق الأسر المنتجة. عربي أولًا، من اليمين إلى اليسار، مع "
+"الإنجليزية."

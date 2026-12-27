@@ -1,0 +1,464 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"useRootPaddingAwareAlignments": true,
+		"layout": {
+			"contentSize": "720px",
+			"wideSize": "1216px"
+		},
+		"color": {
+			"palette": [
+				{
+					"slug": "wool",
+					"name": "Wool",
+					"color": "#F6F1E7"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#FFFDF8"
+				},
+				{
+					"slug": "sand",
+					"name": "Sand",
+					"color": "#E8DECB"
+				},
+				{
+					"slug": "border",
+					"name": "Border",
+					"color": "#D9CDB6"
+				},
+				{
+					"slug": "border-strong",
+					"name": "Border Strong",
+					"color": "#857561"
+				},
+				{
+					"slug": "ink",
+					"name": "Ink",
+					"color": "#2B2622"
+				},
+				{
+					"slug": "ink-muted",
+					"name": "Ink Muted",
+					"color": "#6B6158"
+				},
+				{
+					"slug": "fuwwa",
+					"name": "Fuwwa",
+					"color": "#9E4F36"
+				},
+				{
+					"slug": "fuwwa-strong",
+					"name": "Fuwwa Strong",
+					"color": "#84402B"
+				},
+				{
+					"slug": "on-fuwwa",
+					"name": "On Fuwwa",
+					"color": "#FFFFFF"
+				},
+				{
+					"slug": "olive",
+					"name": "Olive",
+					"color": "#5E6546"
+				},
+				{
+					"slug": "nila",
+					"name": "Nila",
+					"color": "#3A4A68"
+				},
+				{
+					"slug": "success",
+					"name": "Success",
+					"color": "#4A6636"
+				},
+				{
+					"slug": "warning",
+					"name": "Warning",
+					"color": "#8A5E0F"
+				},
+				{
+					"slug": "danger",
+					"name": "Danger",
+					"color": "#A3322A"
+				},
+				{
+					"slug": "focus",
+					"name": "Focus",
+					"color": "#3A4A68"
+				}
+			],
+			"defaultPalette": false,
+			"defaultGradients": false,
+			"defaultDuotone": false,
+			"custom": false,
+			"customGradient": false
+		},
+		"typography": {
+			"fluid": true,
+			"defaultFontSizes": false,
+			"customFontSize": false,
+			"fontSizes": [
+				{
+					"slug": "caption",
+					"name": "Caption",
+					"size": "12px",
+					"fluid": false
+				},
+				{
+					"slug": "small",
+					"name": "Small",
+					"size": "14px",
+					"fluid": false
+				},
+				{
+					"slug": "body",
+					"name": "Body",
+					"size": "16px",
+					"fluid": false
+				},
+				{
+					"slug": "body-lg",
+					"name": "Body Lg",
+					"size": "18px",
+					"fluid": false
+				},
+				{
+					"slug": "heading-3",
+					"name": "Heading 3",
+					"size": "20px",
+					"fluid": false
+				},
+				{
+					"slug": "heading-2",
+					"name": "Heading 2",
+					"size": "24px",
+					"fluid": false
+				},
+				{
+					"slug": "heading-1",
+					"name": "Heading 1",
+					"size": "32px",
+					"fluid": {
+						"min": "26px",
+						"max": "32px"
+					}
+				},
+				{
+					"slug": "display-lg",
+					"name": "Display Lg",
+					"size": "40px",
+					"fluid": {
+						"min": "32px",
+						"max": "40px"
+					}
+				},
+				{
+					"slug": "display-xl",
+					"name": "Display Xl",
+					"size": "56px",
+					"fluid": {
+						"min": "36px",
+						"max": "56px"
+					}
+				}
+			],
+			"fontFamilies": [
+				{
+					"slug": "sans",
+					"name": "IBM Plex Sans Arabic",
+					"fontFamily": "\"IBM Plex Sans Arabic\", system-ui, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "IBM Plex Sans Arabic",
+							"fontStyle": "normal",
+							"fontWeight": "400",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/ibm-plex-sans-arabic-400.woff2"
+							]
+						},
+						{
+							"fontFamily": "IBM Plex Sans Arabic",
+							"fontStyle": "normal",
+							"fontWeight": "500",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/ibm-plex-sans-arabic-500.woff2"
+							]
+						},
+						{
+							"fontFamily": "IBM Plex Sans Arabic",
+							"fontStyle": "normal",
+							"fontWeight": "600",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/ibm-plex-sans-arabic-600.woff2"
+							]
+						}
+					]
+				},
+				{
+					"slug": "display",
+					"name": "Reem Kufi",
+					"fontFamily": "\"Reem Kufi\", \"IBM Plex Sans Arabic\", system-ui, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Reem Kufi",
+							"fontStyle": "normal",
+							"fontWeight": "600",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/reem-kufi-arabic-600-normal.woff2"
+							],
+							"unicodeRange": "U+0020, U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC4, U+10EFC-10EFF, U+1EE00-1EEFF"
+						},
+						{
+							"fontFamily": "Reem Kufi",
+							"fontStyle": "normal",
+							"fontWeight": "600",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/reem-kufi-latin-600-normal.woff2"
+							],
+							"unicodeRange": "U+0021-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+						}
+					]
+				}
+			]
+		},
+		"spacing": {
+			"defaultSpacingSizes": false,
+			"spacingSizes": [
+				{
+					"slug": "1",
+					"name": "space-1",
+					"size": "4px"
+				},
+				{
+					"slug": "2",
+					"name": "space-2",
+					"size": "8px"
+				},
+				{
+					"slug": "3",
+					"name": "space-3",
+					"size": "12px"
+				},
+				{
+					"slug": "4",
+					"name": "space-4",
+					"size": "16px"
+				},
+				{
+					"slug": "5",
+					"name": "space-5",
+					"size": "24px"
+				},
+				{
+					"slug": "6",
+					"name": "space-6",
+					"size": "32px"
+				},
+				{
+					"slug": "7",
+					"name": "space-7",
+					"size": "48px"
+				},
+				{
+					"slug": "8",
+					"name": "space-8",
+					"size": "64px"
+				}
+			],
+			"units": [
+				"px",
+				"rem",
+				"%",
+				"vw",
+				"vh"
+			]
+		},
+		"shadow": {
+			"defaultPresets": false,
+			"presets": [
+				{
+					"slug": "sm",
+					"name": "shadow-sm",
+					"shadow": "0 1px 2px rgba(43,38,34,0.06)"
+				},
+				{
+					"slug": "md",
+					"name": "shadow-md",
+					"shadow": "0 6px 16px rgba(43,38,34,0.10)"
+				}
+			]
+		},
+		"custom": {
+			"radius": {
+				"sm": "4px",
+				"md": "8px",
+				"lg": "12px",
+				"xl": "20px"
+			},
+			"tapTarget": "44px"
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "var(--wp--preset--color--wool)",
+			"text": "var(--wp--preset--color--ink)"
+		},
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--sans)",
+			"fontSize": "var(--wp--preset--font-size--body)",
+			"lineHeight": "1.75"
+		},
+		"spacing": {
+			"blockGap": "var(--wp--preset--spacing--4)",
+			"padding": {
+				"left": "var(--wp--preset--spacing--4)",
+				"right": "var(--wp--preset--spacing--4)",
+				"top": "0",
+				"bottom": "0"
+			}
+		},
+		"elements": {
+			"link": {
+				"color": {
+					"text": "var(--wp--preset--color--nila)"
+				},
+				"typography": {
+					"textDecoration": "underline"
+				},
+				":hover": {
+					"color": {
+						"text": "var(--wp--preset--color--ink)"
+					}
+				}
+			},
+			"heading": {
+				"color": {
+					"text": "var(--wp--preset--color--ink)"
+				},
+				"typography": {
+					"fontWeight": "600",
+					"lineHeight": "1.4"
+				}
+			},
+			"h1": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--heading-1)"
+				}
+			},
+			"h2": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--heading-2)"
+				}
+			},
+			"h3": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--heading-3)"
+				}
+			},
+			"h4": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--body-lg)"
+				}
+			},
+			"button": {
+				"color": {
+					"background": "var(--wp--preset--color--fuwwa)",
+					"text": "var(--wp--preset--color--on-fuwwa)"
+				},
+				"border": {
+					"radius": "var(--wp--custom--radius--md)"
+				},
+				"spacing": {
+					"padding": {
+						"top": "10px",
+						"bottom": "10px",
+						"left": "20px",
+						"right": "20px"
+					}
+				},
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--body)",
+					"fontWeight": "500",
+					"lineHeight": "1.5"
+				},
+				":hover": {
+					"color": {
+						"background": "var(--wp--preset--color--fuwwa-strong)",
+						"text": "var(--wp--preset--color--on-fuwwa)"
+					}
+				},
+				":focus": {
+					"color": {
+						"background": "var(--wp--preset--color--fuwwa-strong)",
+						"text": "var(--wp--preset--color--on-fuwwa)"
+					}
+				}
+			},
+			"caption": {
+				"color": {
+					"text": "var(--wp--preset--color--ink-muted)"
+				},
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--small)"
+				}
+			}
+		},
+		"blocks": {
+			"core/search": {
+				"border": {
+					"radius": "var(--wp--custom--radius--md)"
+				},
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--body)"
+				}
+			},
+			"core/navigation": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--small)",
+					"fontWeight": "500"
+				}
+			},
+			"core/post-title": {
+				"typography": {
+					"fontWeight": "600"
+				}
+			},
+			"core/separator": {
+				"color": {
+					"text": "var(--wp--preset--color--border)"
+				}
+			},
+			"woocommerce/product-price": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--heading-3)",
+					"fontWeight": "600"
+				},
+				"color": {
+					"text": "var(--wp--preset--color--ink)"
+				}
+			}
+		}
+	},
+	"templateParts": [
+		{
+			"name": "header",
+			"title": "Header",
+			"area": "header"
+		},
+		{
+			"name": "footer",
+			"title": "Footer",
+			"area": "footer"
+		}
+	],
+	"customTemplates": []
+}

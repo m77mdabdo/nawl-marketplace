@@ -6,6 +6,9 @@
 		"https://downloads.wordpress.org/plugin/woocommerce.zip",
 		"./plugins/nawl-core"
 	],
+	"themes": [
+		"./themes/nawl-theme"
+	],
 	"mappings": {
 		"wp-content/nawl-repo": "."
 	},

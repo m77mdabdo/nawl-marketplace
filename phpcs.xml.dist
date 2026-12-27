@@ -3,6 +3,7 @@
 	<description>WordPress coding standards for nawl-core and nawl-theme.</description>
 
 	<file>plugins/nawl-core</file>
+	<file>themes/nawl-theme</file>
 
 	<exclude-pattern>*/vendor/*</exclude-pattern>
 	<exclude-pattern>*/node_modules/*</exclude-pattern>
@@ -67,5 +68,4 @@
 		<exclude-pattern>plugins/nawl-core/tests/*</exclude-pattern>
 	</rule>
 
-	<!-- The theme folder joins this list with task 4: <file>themes</file> -->
 </ruleset>
