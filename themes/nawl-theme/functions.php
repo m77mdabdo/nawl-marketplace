@@ -55,6 +55,16 @@ function nawl_theme_styles(): void {
 				'in_footer' => true,
 			)
 		);
+		wp_enqueue_script(
+			'nawl-story',
+			get_theme_file_uri( 'assets/js/story.js' ),
+			array(),
+			nawl_theme_asset_version( 'assets/js/story.js' ),
+			array(
+				'strategy'  => 'defer',
+				'in_footer' => true,
+			)
+		);
 	}
 }
 add_action( 'wp_enqueue_scripts', 'nawl_theme_styles' );

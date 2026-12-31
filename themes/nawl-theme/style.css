@@ -298,53 +298,185 @@ Tags: e-commerce, rtl-language-support, block-patterns, full-site-editing
 	color: var(--wp--preset--color--fuwwa);
 }
 
-/* Full-width colour bands */
-.nawl-band {
+/* How Nawl works: a scroll story. Plain list by default; .is-scrolly (set by story.js
+   when motion is welcome) pins one scene and moves through the chapters on scroll. */
+.nawl-story {
+	counter-reset: nawl-story;
 	margin-block-start: var(--wp--preset--spacing--8);
 	padding-block: var(--wp--preset--spacing--8);
+	background: var(--wp--preset--color--ink);
+	color: var(--wp--preset--color--surface);
+	--nawl-story-edge: max(var(--wp--preset--spacing--4), calc((100vw - 1216px) / 2));
 }
-.nawl-steps {
+.nawl-story__intro,
+.nawl-story__chapters,
+.nawl-story__cta {
+	margin-inline: var(--nawl-story-edge);
+}
+.nawl-story__title {
+	margin: 0;
+	color: var(--wp--preset--color--surface);
+}
+.nawl-story__chapters {
 	display: grid;
-	grid-template-columns: repeat(3, minmax(0, 1fr));
-	gap: var(--wp--preset--spacing--6);
+	gap: var(--wp--preset--spacing--7);
 	list-style: none;
 	padding: 0;
 	margin-block: var(--wp--preset--spacing--6) 0;
-	counter-reset: nawl-step;
 }
-.nawl-steps__item {
-	counter-increment: nawl-step;
-	border-block-start: 1px solid rgba(255, 253, 248, 0.25);
-	padding-block-start: var(--wp--preset--spacing--5);
-}
-.nawl-steps__item::before {
-	content: counter(nawl-step, arabic-indic);
+.nawl-story__chapter {
+	counter-increment: nawl-story;
 	display: grid;
-	place-items: center;
-	inline-size: 48px;
-	block-size: 48px;
-	margin-block-end: var(--wp--preset--spacing--4);
-	border-radius: 50%;
-	background: var(--wp--preset--color--fuwwa);
-	color: var(--wp--preset--color--on-fuwwa);
+	grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+	gap: var(--wp--preset--spacing--6);
+	align-items: center;
+}
+.nawl-story__media {
+	display: block;
+	position: relative;
+	overflow: hidden;
+	border-radius: var(--wp--custom--radius--lg);
+	aspect-ratio: 16 / 10;
+}
+.nawl-story__media img {
+	display: block;
+	inline-size: 100%;
+	block-size: 100%;
+	object-fit: cover;
+}
+.nawl-story__text::before {
+	content: counter(nawl-story, arabic-indic);
+	display: block;
+	margin-block-end: var(--wp--preset--spacing--2);
+	color: var(--wp--preset--color--fuwwa);
 	font-family: var(--wp--preset--font-family--display);
-	font-size: var(--wp--preset--font-size--heading-3);
+	font-size: var(--wp--preset--font-size--display-lg);
+	font-weight: 700;
+	line-height: 1;
 }
-:lang(en) .nawl-steps__item::before {
-	content: counter(nawl-step);
+:lang(en) .nawl-story__text::before {
+	content: counter(nawl-story, decimal-leading-zero);
 }
-.nawl-steps__item h3 {
-	color: var(--wp--preset--color--surface);
-	font-size: var(--wp--preset--font-size--heading-3);
+.nawl-story__heading {
 	margin: 0;
+	color: var(--wp--preset--color--surface);
+	font-family: var(--wp--preset--font-family--display);
+	font-size: var(--wp--preset--font-size--heading-1);
+	font-weight: 700;
+	line-height: 1.5;
 }
-.nawl-steps__item p {
+.nawl-story__text p {
+	margin-block: var(--wp--preset--spacing--3) 0;
 	color: var(--wp--preset--color--sand);
-	margin-block: var(--wp--preset--spacing--2) 0;
+	font-size: var(--wp--preset--font-size--body-lg);
+}
+.nawl-story__progress {
+	display: none;
+}
+.nawl-story__cta {
+	margin-block: var(--wp--preset--spacing--7) 0;
 }
 @media (max-width: 781px) {
-	.nawl-steps {
+	.nawl-story__chapter {
 		grid-template-columns: 1fr;
+		gap: var(--wp--preset--spacing--4);
+	}
+}
+
+/* Pinned scene */
+.nawl-story.is-scrolly {
+	padding-block: 0 var(--wp--preset--spacing--8);
+}
+.nawl-story.is-scrolly .nawl-story__track {
+	block-size: calc(var(--nawl-story-count) * 85svh + 100svh);
+}
+.nawl-story.is-scrolly .nawl-story__stage {
+	position: sticky;
+	inset-block-start: 0;
+	block-size: 100svh;
+	overflow: hidden;
+}
+.nawl-story.is-scrolly .nawl-story__intro {
+	position: absolute;
+	z-index: 2;
+	inset-block-start: var(--wp--preset--spacing--7);
+	inset-inline: var(--nawl-story-edge);
+	margin: 0;
+}
+.nawl-story.is-scrolly .nawl-story__chapters {
+	position: absolute;
+	inset: 0;
+	display: block;
+	margin: 0;
+}
+.nawl-story.is-scrolly .nawl-story__chapter {
+	position: absolute;
+	inset: 0;
+	display: block;
+}
+.nawl-story.is-scrolly .nawl-story__media {
+	position: absolute;
+	inset: 0;
+	border-radius: 0;
+	aspect-ratio: auto;
+	opacity: var(--in, 0);
+}
+.nawl-story.is-scrolly .nawl-story__media img {
+	transform: scale(calc(1.04 + 0.1 * var(--t, 0)));
+	will-change: transform;
+}
+.nawl-story.is-scrolly .nawl-story__media::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background:
+		linear-gradient(to right, rgba(43, 38, 34, 0.94) 0%, rgba(43, 38, 34, 0.78) 38%, rgba(43, 38, 34, 0.2) 75%, rgba(43, 38, 34, 0.05) 100%),
+		linear-gradient(to bottom, rgba(43, 38, 34, 0.7) 0%, rgba(43, 38, 34, 0) 32%);
+}
+[dir="rtl"] .nawl-story.is-scrolly .nawl-story__media::after {
+	background:
+		linear-gradient(to left, rgba(43, 38, 34, 0.94) 0%, rgba(43, 38, 34, 0.78) 38%, rgba(43, 38, 34, 0.2) 75%, rgba(43, 38, 34, 0.05) 100%),
+		linear-gradient(to bottom, rgba(43, 38, 34, 0.7) 0%, rgba(43, 38, 34, 0) 32%);
+}
+.nawl-story.is-scrolly .nawl-story__text {
+	position: absolute;
+	z-index: 1;
+	inset-inline-start: var(--nawl-story-edge);
+	inset-block-end: 16svh;
+	max-inline-size: 32rem;
+	opacity: var(--o, 0);
+	transform: translateY(calc((0.5 - var(--t, 0)) * 48px));
+}
+.nawl-story.is-scrolly .nawl-story__text::before {
+	font-size: var(--wp--preset--font-size--display-xl);
+}
+.nawl-story.is-scrolly .nawl-story__progress {
+	display: block;
+	position: absolute;
+	z-index: 2;
+	inset-block-end: var(--wp--preset--spacing--6);
+	inset-inline: var(--nawl-story-edge);
+	block-size: 2px;
+	background: rgba(255, 253, 248, 0.25);
+}
+.nawl-story__progress span {
+	display: block;
+	block-size: 100%;
+	background: var(--wp--preset--color--surface);
+	transform: scaleX(0);
+	transform-origin: left;
+}
+[dir="rtl"] .nawl-story__progress span {
+	transform-origin: right;
+}
+@media (max-width: 781px) {
+	.nawl-story.is-scrolly .nawl-story__media::after,
+	[dir="rtl"] .nawl-story.is-scrolly .nawl-story__media::after {
+		background: linear-gradient(to top, rgba(43, 38, 34, 0.92) 0%, rgba(43, 38, 34, 0.6) 45%, rgba(43, 38, 34, 0.35) 100%);
+	}
+	.nawl-story.is-scrolly .nawl-story__text {
+		inset-inline-end: var(--nawl-story-edge);
+		inset-block-end: 12svh;
 	}
 }
 

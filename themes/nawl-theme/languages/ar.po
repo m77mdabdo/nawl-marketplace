@@ -136,13 +136,6 @@ msgid "Nothing found. Try another word, such as maamoul or incense."
 msgstr "لا نتائج. جرّب كلمة أخرى، مثل معمول أو بخور."
 
 msgid ""
-"Block theme for Nawl, the marketplace of home-based productive families. "
-"Arabic first, right to left, with English."
-msgstr ""
-"قالب نَوْل، سوق الأسر المنتجة. عربي أولًا، من اليمين إلى اليسار، مع "
-"الإنجليزية."
-
-msgid ""
 "Verified families · Payment held until you receive · Delivery or pickup"
 msgstr "أسر موثّقة · المبلغ محفوظ حتى تستلم · توصيل أو استلام"
 
@@ -161,27 +154,8 @@ msgstr "تسوّق حسب الصنف"
 msgid "Fresh this week"
 msgstr "جديد هذا الأسبوع"
 
-msgid "Three steps"
-msgstr "ثلاث خطوات"
-
 msgid "How Nawl works"
 msgstr "كيف يعمل نَوْل"
-
-msgid "Pick from families near you"
-msgstr "اختر من أسر قريبة منك"
-
-msgid ""
-"Every store shows the family’s city, how long it takes and the delivery fee."
-msgstr "كل متجر يوضّح مدينة الأسرة ومدة التجهيز ورسوم التوصيل."
-
-msgid "Pay safely"
-msgstr "ادفع بأمان"
-
-msgid "Receive it at your door"
-msgstr "استلم من باب بيتك"
-
-msgid "Or pick it up from the family, and ask them anything in the chat."
-msgstr "أو استلمه من الأسرة، واسألها عن أي شيء في المحادثة."
 
 msgid "Page banner"
 msgstr "غلاف الصفحة"
@@ -201,3 +175,49 @@ msgstr[2] "منتجان"
 msgstr[3] "%s منتجات"
 msgstr[4] "%s منتجًا"
 msgstr[5] "%s منتج"
+
+msgid "From the family’s kitchen to your door"
+msgstr "من مطبخ الأسرة إلى بابك"
+
+msgid "Dates from the market, ghee from home"
+msgstr "تمر من السوق، وسمن من البيت"
+
+msgid "Every family picks its own ingredients and lists them on each product."
+msgstr "تختار كل أسرة مكوّناتها بنفسها، وتكتبها في صفحة كل منتج."
+
+msgid "Kneaded by hand"
+msgstr "عجينة تُعجن باليد"
+
+msgid "Every product on Nawl is made by a family in its own home."
+msgstr "كل منتج في نَوْل تصنعه أسرة في بيتها."
+
+msgid "Shaped one by one"
+msgstr "تُشكَّل حبّةً حبّة"
+
+msgid "Ask the family anything in the chat before you order."
+msgstr "اسأل الأسرة عن أي تفصيلة في المحادثة قبل أن تطلب."
+
+msgid "Fresh from the oven"
+msgstr "طازجة من الفرن"
+
+msgid ""
+"Every store shows how long it takes, so you know when your order will be "
+"ready."
+msgstr "كل متجر يوضّح مدة التجهيز، فتعرف متى يجهز طلبك."
+
+msgid "Packed, and at your door"
+msgstr "تُغلَّف وتصل إلى بابك"
+
+msgid ""
+"Pay safely: the family is paid only after you receive. Or pick it up from "
+"the family."
+msgstr ""
+"ادفع بأمان: لا يصل المبلغ للأسرة إلا بعد استلامك. أو استلمه من الأسرة "
+"مباشرة."
+
+msgid ""
+"Block theme for Nawl, the marketplace of home-based productive families. "
+"Arabic first, right to left, with English."
+msgstr ""
+"قالب نَوْل، سوق الأسر المنتجة. عربي أولًا، من اليمين إلى اليسار، مع "
+"الإنجليزية."

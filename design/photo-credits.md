@@ -37,5 +37,6 @@ The live theme (`themes/nawl-theme/assets/`) uses resized copies of the photos a
 | `images/category-abayas.webp`, `images/tile-abayas.webp` | `sewing-hands` |
 | `images/join-band.webp` | `baker-hands` |
 | `images/banner-shop.webp` | `kneading-light` |
+| `images/story-1*.webp` … `images/story-5*.webp` (home scroll story, 1600×1000 and 800×1100 for phones) | `dates-dallah`, `kneading-light`, `baker-hands`, `baklava-tray`, `eid-cookie-boxes` |
 
-The hero video is a placeholder made from stills. Real footage of the families will replace it at launch.
+The hero video and the scroll story are placeholders made from stills. Real footage of the families will replace them at launch: the story takes any picture per chapter, so new photos or frames drop in without code changes.
