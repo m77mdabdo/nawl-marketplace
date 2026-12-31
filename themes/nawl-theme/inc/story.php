@@ -24,9 +24,10 @@ const NAWL_THEME_STORY_FOR_CATEGORY = array(
 );
 
 /**
- * The stories: chapter captions and the film's frame count.
+ * The stories: chapter captions, the film's frame count, and an optional tone
+ * (bright: a lighter shade behind the captions, for a sunny, colourful film).
  *
- * @return array<string, array{eyebrow: string, frames: int, chapters: list<array{0: string, 1: string}>}>
+ * @return array<string, array{tone?: string, eyebrow: string, frames: int, chapters: list<array{0: string, 1: string}>}>
  */
 function nawl_theme_stories(): array {
 	$made_at_home = __( 'Every product on Nawl is made by a family in its own home.', 'nawl-theme' );
@@ -46,14 +47,15 @@ function nawl_theme_stories(): array {
 			),
 		),
 		'sewing' => array(
-			'eyebrow'  => __( 'From the family’s sewing table to your door', 'nawl-theme' ),
+			'tone'     => 'bright',
+			'eyebrow'  => __( 'From the family’s sewing room to your hands', 'nawl-theme' ),
 			'frames'   => 181,
 			'chapters' => array(
-				array( __( 'Fabric and thread, chosen by hand', 'nawl-theme' ), __( 'Every family lists the fabric and thread it uses on each piece.', 'nawl-theme' ) ),
-				array( __( 'Stitch by stitch', 'nawl-theme' ), $made_at_home ),
-				array( __( 'Finished and folded', 'nawl-theme' ), __( 'Ask the family about sizes and changes in the chat before you order.', 'nawl-theme' ) ),
-				array( __( 'Packed with care', 'nawl-theme' ), $timing ),
-				array( __( 'At your door', 'nawl-theme' ), $pay ),
+				array( __( 'Cut to measure', 'nawl-theme' ), __( 'Every family lists the fabric and thread it uses on each piece.', 'nawl-theme' ) ),
+				array( __( 'Sewn with care', 'nawl-theme' ), $made_at_home ),
+				array( __( 'Embroidered by hand', 'nawl-theme' ), __( 'Ask the family about sizes and changes in the chat before you order.', 'nawl-theme' ) ),
+				array( __( 'Wrapped like a gift', 'nawl-theme' ), $timing ),
+				array( __( 'Into your hands', 'nawl-theme' ), $pay ),
 			),
 		),
 	);
@@ -131,7 +133,7 @@ function nawl_theme_render_story( array $attributes = array() ): string {
 
 	ob_start();
 	?>
-	<section class="nawl-story alignfull" aria-labelledby="<?php echo esc_attr( $title ); ?>" style="--nawl-story-count:<?php echo (int) count( $story['chapters'] ); ?>" data-film="<?php echo esc_attr( (string) wp_json_encode( $film ) ); ?>">
+	<section class="<?php echo esc_attr( 'nawl-story alignfull' . ( isset( $story['tone'] ) ? ' nawl-story--' . $story['tone'] : '' ) ); ?>" aria-labelledby="<?php echo esc_attr( $title ); ?>" style="--nawl-story-count:<?php echo (int) count( $story['chapters'] ); ?>" data-film="<?php echo esc_attr( (string) wp_json_encode( $film ) ); ?>">
 		<div class="nawl-story__track">
 			<div class="nawl-story__stage">
 				<header class="nawl-story__intro">

@@ -469,6 +469,21 @@ Tags: e-commerce, rtl-language-support, block-patterns, full-site-editing
 [dir="rtl"] .nawl-story__progress span {
 	transform-origin: right;
 }
+/* Bright films keep their colour: the shade covers only the caption side. */
+.nawl-story--bright.is-scrolly.has-film .nawl-story__chapters {
+	background:
+		linear-gradient(to right, rgba(43, 38, 34, 0.78) 0%, rgba(43, 38, 34, 0.42) 28%, rgba(43, 38, 34, 0) 52%),
+		linear-gradient(to bottom, rgba(43, 38, 34, 0.45) 0%, rgba(43, 38, 34, 0) 22%);
+}
+[dir="rtl"] .nawl-story--bright.is-scrolly.has-film .nawl-story__chapters {
+	background:
+		linear-gradient(to left, rgba(43, 38, 34, 0.78) 0%, rgba(43, 38, 34, 0.42) 28%, rgba(43, 38, 34, 0) 52%),
+		linear-gradient(to bottom, rgba(43, 38, 34, 0.45) 0%, rgba(43, 38, 34, 0) 22%);
+}
+.nawl-story--bright.is-scrolly .nawl-story__text,
+.nawl-story--bright.is-scrolly .nawl-story__intro {
+	text-shadow: 0 1px 12px rgba(43, 38, 34, 0.55);
+}
 /* Film mode: a frame sequence on a canvas replaces the pictures; the same gradient sits on the list. */
 .nawl-story__film {
 	display: none;
@@ -499,7 +514,9 @@ Tags: e-commerce, rtl-language-support, block-patterns, full-site-editing
 		background: linear-gradient(to top, rgba(43, 38, 34, 0.92) 0%, rgba(43, 38, 34, 0.6) 45%, rgba(43, 38, 34, 0.35) 100%);
 	}
 	.nawl-story.is-scrolly.has-film .nawl-story__chapters,
-	[dir="rtl"] .nawl-story.is-scrolly.has-film .nawl-story__chapters {
+	[dir="rtl"] .nawl-story.is-scrolly.has-film .nawl-story__chapters,
+	.nawl-story--bright.is-scrolly.has-film .nawl-story__chapters,
+	[dir="rtl"] .nawl-story--bright.is-scrolly.has-film .nawl-story__chapters {
 		background: linear-gradient(to top, rgba(43, 38, 34, 0.92) 0%, rgba(43, 38, 34, 0.55) 40%, rgba(43, 38, 34, 0.15) 100%);
 	}
 	.nawl-story.is-scrolly .nawl-story__text {
