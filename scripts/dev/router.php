@@ -33,6 +33,12 @@ if ( '/nawl-dev' !== $nawl_path && ! str_starts_with( $nawl_path, '/nawl-dev/' )
 	return true;
 }
 
+// Same rule as uploads/nawl-private/.htaccess on Apache and docs/ops/private-files.md on Nginx.
+if ( str_contains( $nawl_path, '/uploads/nawl-private/' ) ) {
+	http_response_code( 403 );
+	return true;
+}
+
 $nawl_file = $nawl_root . $nawl_path;
 if ( is_file( $nawl_file ) ) {
 	return false;

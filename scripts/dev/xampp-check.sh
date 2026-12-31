@@ -57,7 +57,7 @@ cp "$REPO/scripts/dev/nawl-dev-locale.php" "$SITE/wp-content/mu-plugins/nawl-dev
 step "nawl-theme activate" wpc theme activate nawl-theme
 step "arabic language" bash -c "wp --path='$SITE' language core install ar --activate && wp --path='$SITE' language plugin install woocommerce ar"
 step "store settings" bash -c "wp --path='$SITE' option update blogname 'نَوْل' && wp --path='$SITE' option update blogdescription 'صنعة البيوت العربية' && wp --path='$SITE' option update woocommerce_currency SAR && wp --path='$SITE' option update woocommerce_currency_pos right_space && wp --path='$SITE' option update woocommerce_default_country SA && wp --path='$SITE' option update woocommerce_coming_soon no && wp --path='$SITE' rewrite structure '/%postname%/' && wp --path='$SITE' rewrite flush"
-step "demo content" wpc eval-file "$REPO/scripts/dev/demo-content.php" "$REPO"
+step "demo content" wpc eval-file "$REPO/scripts/dev/demo-content.php" "$REPO" "$REPO/.dev-accounts.txt"
 
 WP_VERSION="$(wpc core version)"
 if [ ! -f "$TESTS_DIR/tests/phpunit/includes/bootstrap.php" ] || [ "$(cat "$TESTS_DIR/.version" 2>/dev/null)" != "$WP_VERSION" ]; then
@@ -107,6 +107,6 @@ step "deactivate" wpc plugin deactivate nawl-core
 step "activate again" bash -c "wp --path='$SITE' plugin activate nawl-core && wp --path='$SITE' plugin is-active nawl-core"
 step "tables after reactivation" wpc db query "SHOW TABLES LIKE '%nawl%'"
 step "roles after reactivation" wpc role list --fields=role
-for path in / /shop/ /product-category/food/ /cart/ /checkout/ /?nawl_lang=en_US /no-such-page/; do step "page $path" curl -s -o /dev/null -w "%{http_code} %{size_download} bytes\n" "$URL$path"; done
+for path in /join/ / /shop/ /product-category/food/ /cart/ /checkout/ /?nawl_lang=en_US /no-such-page/; do step "page $path" curl -s -o /dev/null -w "%{http_code} %{size_download} bytes\n" "$URL$path"; done
 step "debug.log" bash -c "tail -30 '$SITE/wp-content/debug.log' 2>/dev/null || echo 'no debug.log'"
 echo "Done. Log: $REPO/$LOG"

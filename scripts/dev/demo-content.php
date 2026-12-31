@@ -15,7 +15,8 @@ require_once ABSPATH . 'wp-admin/includes/media.php';
 require_once ABSPATH . 'wp-admin/includes/file.php';
 require_once ABSPATH . 'wp-admin/includes/image.php';
 
-$nawl_repo = rtrim( $args[0] ?? '', '/' );
+$nawl_repo     = rtrim( $args[0] ?? '', '/' );
+$nawl_accounts = $args[1] ?? '';
 
 $nawl_cats = array(
 	'food'            => 'أكل وحلويات',
@@ -90,6 +91,52 @@ foreach ( $nawl_page_titles as $nawl_page => $nawl_title ) {
 				'post_title' => $nawl_title,
 			)
 		);
+	}
+}
+
+// The family application page.
+if ( ! get_page_by_path( 'join' ) ) {
+	wp_insert_post(
+		array(
+			'post_type'    => 'page',
+			'post_status'  => 'publish',
+			'post_name'    => 'join',
+			'post_title'   => 'انضمي لنَوْل',
+			'post_content' => '<!-- wp:nawl/vendor-apply /-->',
+		)
+	);
+	WP_CLI::log( 'created: /join/' );
+}
+update_option( 'users_can_register', 1 );
+update_option( 'default_role', 'customer' );
+update_option( 'timezone_string', 'Asia/Riyadh' );
+
+// Two local test accounts. Passwords are random and written only to a git-ignored file on this machine.
+if ( '' !== $nawl_accounts ) {
+	$nawl_lines = array();
+	foreach ( array(
+		'family'    => array( 'family@nawl.test', 'customer', 'أم فهد (تجربة)' ),
+		'moderator' => array( 'moderator@nawl.test', 'nawl_moderator', 'مشرف (تجربة)' ),
+	) as $nawl_login => $nawl_account ) {
+		if ( username_exists( $nawl_login ) ) {
+			continue;
+		}
+		$nawl_password = wp_generate_password( 20, false );
+		wp_insert_user(
+			array(
+				'user_login'   => $nawl_login,
+				'user_email'   => $nawl_account[0],
+				'user_pass'    => $nawl_password,
+				'role'         => $nawl_account[1],
+				'display_name' => $nawl_account[2],
+			)
+		);
+		$nawl_lines[] = "{$nawl_login} {$nawl_password}";
+	}
+	if ( $nawl_lines ) {
+		file_put_contents( $nawl_accounts, implode( "\n", $nawl_lines ) . "\n", FILE_APPEND ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_file_put_contents -- Local dev file.
+		chmod( $nawl_accounts, 0600 ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_chmod -- Local dev file.
+		WP_CLI::log( 'test accounts written to ' . $nawl_accounts );
 	}
 }
 
