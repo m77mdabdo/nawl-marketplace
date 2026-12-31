@@ -23,8 +23,8 @@ $nawl_poster = get_theme_file_uri( 'assets/images/hero-crafts-poster.webp' );
 		<!-- wp:paragraph {"className":"nawl-eyebrow nawl-eyebrow--light"} -->
 		<p class="nawl-eyebrow nawl-eyebrow--light"><?php esc_html_e( 'Arab homemade craft', 'nawl-theme' ); ?></p>
 		<!-- /wp:paragraph -->
-		<!-- wp:heading {"level":1,"fontFamily":"display","fontSize":"display-xl","style":{"typography":{"lineHeight":"1.25"}}} -->
-		<h1 class="wp-block-heading has-display-font-family has-display-xl-font-size" style="line-height:1.25"><?php esc_html_e( 'From a home that knows the craft, to yours', 'nawl-theme' ); ?></h1>
+		<!-- wp:heading {"level":1,"fontFamily":"display","fontSize":"display-xl","style":{"typography":{"lineHeight":"1.4"}}} -->
+		<h1 class="wp-block-heading has-display-font-family has-display-xl-font-size" style="line-height:1.4"><?php esc_html_e( 'From a home that knows the craft, to yours', 'nawl-theme' ); ?></h1>
 		<!-- /wp:heading -->
 		<!-- wp:paragraph {"fontSize":"body-lg"} -->
 		<p class="has-body-lg-font-size"><?php esc_html_e( 'Food and sweets, embroidery and pottery, perfume and incense. Every product carries the name of the family that made it.', 'nawl-theme' ); ?></p>

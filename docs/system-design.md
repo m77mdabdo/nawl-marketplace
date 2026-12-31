@@ -385,7 +385,7 @@ Every route, with the screens that draw it: docs/sitemap.md.
 **Design direction**
 
 - Warm, handmade feel without looking like a template: cream backgrounds, one terracotta accent, deep green-black text, real photos of products, generous spacing.
-- Arabic-first type: IBM Plex Sans Arabic for the interface, Reem Kufi for display headings, Montserrat only in the wordmark; English falls back to IBM Plex Sans.
+- Arabic-first type: IBM Plex Sans Arabic for the interface, Noto Naskh Arabic Bold for display and page headings, Montserrat only in the wordmark; English falls back to IBM Plex Sans.
 - Logical CSS properties only (`margin-inline-start`, `padding-inline`) so RTL and LTR need no separate stylesheet.
 - Mobile-first dashboard: bottom tab bar on phones, big touch targets (min 44 px), order status changed in one tap.
 - Motion respects `prefers-reduced-motion`; contrast meets WCAG AA.

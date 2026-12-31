@@ -48,7 +48,7 @@ Full details: [docs/system-design.md](docs/system-design.md).
 |---|---|
 | Name | نَوْل / Nawl. A traditional loom: many hands, one fabric. |
 | Colours | Brown `#302117`, beige `#F3E4C8`, terracotta `#9E4F36`, olive, indigo |
-| Type | Reem Kufi (display), IBM Plex Sans Arabic (text), Montserrat (wordmark) |
+| Type | Noto Naskh Arabic Bold (display and page headings), IBM Plex Sans Arabic (text), Montserrat (wordmark) |
 | Logo pack | [brand/logo-pack](brand/logo-pack): SVG and PNG, app icons, favicons, screens, bag mockup |
 | Brand book | [brand/brand-book.md](brand/brand-book.md) and design tokens in [brand/tokens.json](brand/tokens.json) |
 

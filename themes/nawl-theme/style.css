@@ -116,7 +116,10 @@ Tags: e-commerce, rtl-language-support, block-patterns, full-site-editing
 	color: var(--wp--preset--color--fuwwa);
 	font-size: var(--wp--preset--font-size--small);
 	font-weight: 600;
-	letter-spacing: 0.02em;
+}
+:lang(en) .nawl-eyebrow {
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
 }
 .nawl-eyebrow::before {
 	content: "";
@@ -248,8 +251,10 @@ Tags: e-commerce, rtl-language-support, block-patterns, full-site-editing
 	z-index: 1;
 	inset-inline: var(--wp--preset--spacing--4);
 	inset-block-end: var(--wp--preset--spacing--4);
+	font-family: var(--wp--preset--font-family--display);
 	font-size: var(--wp--preset--font-size--heading-3);
-	font-weight: 600;
+	font-weight: 700;
+	line-height: 1.5;
 }
 .nawl-tile a:hover img,
 .nawl-tile a:focus-visible img {
@@ -408,6 +413,8 @@ Tags: e-commerce, rtl-language-support, block-patterns, full-site-editing
 	color: var(--wp--preset--color--surface);
 	font-family: var(--wp--preset--font-family--display);
 	font-size: var(--wp--preset--font-size--display-lg);
+	font-weight: 700;
+	line-height: 1.4;
 }
 .nawl-page-banner__text,
 .nawl-page-banner__count {

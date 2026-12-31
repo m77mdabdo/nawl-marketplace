@@ -44,7 +44,9 @@ Contrast rules (checked in both modes): `ink` and `ink-muted` exceed 4.5:1 on `w
 
 ## Typography
 
-- **Display:** Reem Kufi (Google Fonts), a geometric Kufi built on a grid that resembles the loom's grid. Large headings and campaigns only.
+- **Display and page headings (h1, h2):** Noto Naskh Arabic Bold (Google Fonts). Naskh is the everyday handwritten style of Arabic, so the headings read as made by hand, which suits home crafts, while staying easy to read. IBM Plex Sans Arabic is drawn on Naskh proportions, so the two match. Changed from Reem Kufi in December 2026: the geometric Kufi looked like a template at heading sizes.
+- **Smaller headings (h3 and below), buttons and labels:** IBM Plex Sans Arabic SemiBold.
+- No letter-spacing on Arabic text: it breaks the joins between letters. English eyebrows may use it.
 - **Sans:** IBM Plex Sans Arabic (Google Fonts) for the whole interface and body text, paired with IBM Plex Sans for English.
 - **Logo wordmark:** Montserrat SemiBold, uppercase and letter-spaced (logo only).
 - Arabic body text is never smaller than 16 px, with a line height of 1.7 or more.

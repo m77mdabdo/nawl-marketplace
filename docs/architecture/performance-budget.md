@@ -29,7 +29,7 @@ Measured with the `web-vitals` library sending to our own endpoint (no third-par
 Rules behind the numbers:
 
 - **JavaScript:** Interactivity API and small view scripts only; no jQuery, no React bundle on the storefront. Scripts load per block and per page.
-- **Fonts:** two families (IBM Plex Sans Arabic 400/500/600, Reem Kufi 600 for display only), self-hosted WOFF2, Arabic and Latin subsets split with `unicode-range`, `font-display: swap`, the body font preloaded. Total ≤ 110 KB.
+- **Fonts:** two families (IBM Plex Sans Arabic 400/500/600, Noto Naskh Arabic 700 for headings, Arabic subset only), self-hosted WOFF2, Arabic and Latin subsets split with `unicode-range`, `font-display: swap`, the body font preloaded. Total ≤ 110 KB.
 - **Images:** WebP (AVIF where the server supports it), `srcset` with 360, 540, 720 and 1080 px widths; product card ≤ 40 KB at 2×, main product photo ≤ 120 KB; `fetchpriority="high"` on the LCP image, `loading="lazy"` for the rest. Vendors upload from phones, so the server re-encodes and resizes every upload.
 - **Third parties:** a short, fixed list (section 2a). No chat widgets, tag managers or social embeds.
 

@@ -173,7 +173,7 @@ Rule: light, warm backgrounds and one accent colour (fuwwa) per screen. Every co
 
 **Typography**
 
-- Headings: a geometric Kufi typeface (such as Reem Kufi), because square Kufi is built on a grid that resembles the loom's grid.
+- Headings: a Naskh typeface (Noto Naskh Arabic), the everyday handwritten style of Arabic, so headings feel made by hand. (An earlier choice, the geometric Kufi Reem Kufi, looked like a template at heading sizes.)
 - Body: a clear Arabic typeface for long reading on mobile (such as IBM Plex Sans Arabic or Readex Pro).
 - Latin: a typeface that matches the Arabic, from the same family where possible.
 

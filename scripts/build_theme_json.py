@@ -14,7 +14,6 @@ OUT = ROOT / "themes" / "nawl-theme" / "theme.json"
 FONTS = "file:./assets/fonts/"
 
 ARABIC_RANGE = "U+0020, U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC4, U+10EFC-10EFF, U+1EE00-1EEFF"
-LATIN_RANGE = "U+0021-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
 
 # Type scale slugs used by the theme, mapped from token style names.
 SIZE_SLUGS = {
@@ -28,8 +27,8 @@ SIZE_SLUGS = {
     "display-lg": "display-lg",
     "display-xl": "display-xl",
 }
-# Display sizes shrink on phones; the rest stay fixed so Arabic body text is never below 16 px.
-FLUID = {"display-lg": {"min": "32px", "max": "40px"}, "display-xl": {"min": "36px", "max": "56px"}, "h1": {"min": "26px", "max": "32px"}}
+# Display sizes and Naskh headings shrink on phones; the rest stay fixed so Arabic body text is never below 16 px.
+FLUID = {"display-lg": {"min": "32px", "max": "40px"}, "display-xl": {"min": "36px", "max": "56px"}, "h1": {"min": "28px", "max": "36px"}, "h2": {"min": "26px", "max": "30px"}}
 
 
 # IBM Plex Sans Arabic ships as one subset file per weight (Arabic, Arabic-Indic digits,
@@ -47,19 +46,20 @@ def plex_faces(weights):
     ]
 
 
-def font_faces(family, base, weights):
-    faces = []
-    for weight in weights:
-        for subset, rng in (("arabic", ARABIC_RANGE), ("latin", LATIN_RANGE)):
-            faces.append({
-                "fontFamily": family,
-                "fontStyle": "normal",
-                "fontWeight": str(weight),
-                "fontDisplay": "swap",
-                "src": [f"{FONTS}{base}-{subset}-{weight}-normal.woff2"],
-                "unicodeRange": rng,
-            })
-    return faces
+# Noto Naskh Arabic (headings) holds Arabic letters and digits only, made with scripts/subset_fonts.sh.
+# Its unicode-range keeps Latin out, so English headings use IBM Plex Sans Arabic's Latin.
+def naskh_faces(weights):
+    return [
+        {
+            "fontFamily": "Noto Naskh Arabic",
+            "fontStyle": "normal",
+            "fontWeight": str(weight),
+            "fontDisplay": "swap",
+            "src": [f"{FONTS}noto-naskh-arabic-{weight}.woff2"],
+            "unicodeRange": ARABIC_RANGE,
+        }
+        for weight in weights
+    ]
 
 
 def build(tokens):
@@ -115,9 +115,9 @@ def build(tokens):
                     },
                     {
                         "slug": "display",
-                        "name": "Reem Kufi",
+                        "name": "Noto Naskh Arabic",
                         "fontFamily": tokens["type"]["families"]["display"],
-                        "fontFace": font_faces("Reem Kufi", "reem-kufi", (600,)),
+                        "fontFace": naskh_faces((700,)),
                     },
                 ],
             },
@@ -143,8 +143,8 @@ def build(tokens):
                     ":hover": {"color": {"text": c("ink")}},
                 },
                 "heading": {"color": {"text": c("ink")}, "typography": {"fontWeight": "600", "lineHeight": "1.4"}},
-                "h1": {"typography": {"fontSize": fs("heading-1")}},
-                "h2": {"typography": {"fontSize": fs("heading-2")}},
+                "h1": {"typography": {"fontFamily": "var(--wp--preset--font-family--display)", "fontSize": fs("heading-1"), "fontWeight": "700", "lineHeight": "1.5"}},
+                "h2": {"typography": {"fontFamily": "var(--wp--preset--font-family--display)", "fontSize": fs("heading-2"), "fontWeight": "700", "lineHeight": "1.55"}},
                 "h3": {"typography": {"fontSize": fs("heading-3")}},
                 "h4": {"typography": {"fontSize": fs("body-lg")}},
                 "button": {
@@ -163,7 +163,7 @@ def build(tokens):
                     "typography": {"fontSize": fs("body")},
                 },
                 "core/navigation": {"typography": {"fontSize": fs("small"), "fontWeight": "500"}},
-                "core/post-title": {"typography": {"fontWeight": "600"}},
+                "core/post-title": {"typography": {"fontWeight": "700"}},
                 "core/separator": {"color": {"text": c("border")}},
                 "woocommerce/product-price": {"typography": {"fontSize": fs("heading-3"), "fontWeight": "600"}, "color": {"text": c("ink")}},
             },
