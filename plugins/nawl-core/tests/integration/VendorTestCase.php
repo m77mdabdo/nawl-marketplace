@@ -27,6 +27,9 @@ abstract class VendorTestCase extends WP_UnitTestCase {
 		parent::set_up();
 		$this->private_before = (array) glob( \Nawl\Core\Vendors\Documents::private_dir() . '*' );
 		add_filter( 'nawl_require_uploaded_file', '__return_false' );
+		// wp-env serves tests on localhost:8889, which makes WordPress's default sender
+		// wordpress@localhost:8889, an address PHPMailer refuses. Use a valid one.
+		add_filter( 'wp_mail_from', static fn() => 'nawl@example.org' );
 		reset_phpmailer_instance();
 		if ( ! term_exists( 'food', 'product_cat' ) ) {
 			wp_insert_term( 'أكل وحلويات', 'product_cat', array( 'slug' => 'food' ) );
