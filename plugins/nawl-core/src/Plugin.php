@@ -7,8 +7,10 @@
 
 namespace Nawl\Core;
 
+use Nawl\Core\Admin\VendorsPage;
 use Nawl\Core\Auth\AdminAccess;
 use Nawl\Core\Install\Upgrader;
+use Nawl\Core\Vendors\ApplicationController;
 
 defined( 'ABSPATH' ) || exit;
 
@@ -47,8 +49,9 @@ final class Plugin {
 
 		Upgrader::maybe_upgrade();
 		add_action( 'init', array( self::class, 'load_textdomain' ) );
+		add_action( 'init', array( self::class, 'register_blocks' ) );
 
-		$modules = array( AdminAccess::class );
+		$modules = array( AdminAccess::class, ApplicationController::class, VendorsPage::class );
 		foreach ( $modules as $module ) {
 			$module::register();
 			self::$modules[] = $module;
@@ -69,6 +72,13 @@ final class Plugin {
 	 */
 	public static function load_textdomain(): void {
 		load_plugin_textdomain( 'nawl-core', false, dirname( plugin_basename( NAWL_CORE_FILE ) ) . '/languages' );
+	}
+
+	/**
+	 * Registers the plugin's blocks from their block.json files.
+	 */
+	public static function register_blocks(): void {
+		register_block_type( NAWL_CORE_DIR . 'blocks/vendor-apply' );
 	}
 
 	/**

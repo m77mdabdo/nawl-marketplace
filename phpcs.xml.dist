@@ -30,6 +30,23 @@
 		</properties>
 	</rule>
 
+	<rule ref="WordPress.WP.Capabilities">
+		<properties>
+			<property name="custom_capabilities" type="array">
+				<element value="nawl_manage_own_products"/>
+				<element value="nawl_view_own_orders"/>
+				<element value="nawl_update_own_order_status"/>
+				<element value="nawl_view_own_ledger"/>
+				<element value="nawl_request_payout"/>
+				<element value="nawl_moderate_vendors"/>
+				<element value="nawl_moderate_products"/>
+				<element value="nawl_view_all_orders"/>
+				<element value="nawl_manage_payouts"/>
+				<element value="nawl_manage_settings"/>
+			</property>
+		</properties>
+	</rule>
+
 	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
 		<properties>
 			<property name="prefixes" type="array">

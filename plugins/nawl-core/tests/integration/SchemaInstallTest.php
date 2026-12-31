@@ -25,11 +25,12 @@ final class SchemaInstallTest extends WP_UnitTestCase {
 	private static function expected_indexes(): array {
 		return array(
 			'nawl_vendors'         => array(
-				'PRIMARY' => 'id',
-				'user_id' => 'user_id',
-				'slug'    => 'slug',
-				'status'  => 'status',
-				'city'    => 'city',
+				'PRIMARY'        => 'id',
+				'user_id'        => 'user_id',
+				'slug'           => 'slug',
+				'id_number_hash' => 'id_number_hash',
+				'status'         => 'status',
+				'city'           => 'city',
 			),
 			'nawl_vendor_docs'     => array(
 				'PRIMARY'        => 'id',
@@ -55,6 +56,11 @@ final class SchemaInstallTest extends WP_UnitTestCase {
 			'nawl_vendor_shipping' => array(
 				'PRIMARY'     => 'id',
 				'vendor_city' => 'vendor_id,city',
+			),
+			'nawl_audit_log'       => array(
+				'PRIMARY'  => 'id',
+				'object'   => 'object_type,object_id',
+				'actor_id' => 'actor_id',
 			),
 		);
 	}
@@ -118,13 +124,28 @@ final class SchemaInstallTest extends WP_UnitTestCase {
 	public function test_install_on_an_empty_database_creates_all_tables(): void {
 		global $wpdb;
 		$messages = Upgrader::install( self::FRESH_PREFIX );
-		$this->assertCount( 6, $messages );
+		$this->assertCount( 7, $messages );
 
 		foreach ( Schema::table_names() as $name ) {
 			$columns = $wpdb->get_col( $wpdb->prepare( 'DESCRIBE %i', self::FRESH_PREFIX . $name ) ); // phpcs:ignore WordPress.DB
 			$this->assertContains( 'id', $columns, $name );
 		}
 		$this->assertSame( array(), Upgrader::install( self::FRESH_PREFIX ) );
+	}
+
+	public function test_upgrade_from_version_one_adds_the_new_columns(): void {
+		global $wpdb;
+		$table = self::FRESH_PREFIX . 'nawl_vendors';
+		// The version 1 vendors table, before the ID hash, categories and reason columns.
+		$wpdb->query( "CREATE TABLE {$table} ( id bigint(20) unsigned NOT NULL AUTO_INCREMENT, user_id bigint(20) unsigned NOT NULL, store_name varchar(190) NOT NULL, slug varchar(190) NOT NULL, status varchar(20) NOT NULL DEFAULT 'pending', city varchar(100) NOT NULL DEFAULT '', phone varchar(32) NOT NULL DEFAULT '', bio text NULL, logo_id bigint(20) unsigned NOT NULL DEFAULT 0, banner_id bigint(20) unsigned NOT NULL DEFAULT 0, commission_rate_bp smallint(5) unsigned NULL DEFAULT NULL, payout_details_enc text NULL, rating_avg decimal(3,2) NOT NULL DEFAULT 0.00, rating_count int(10) unsigned NOT NULL DEFAULT 0, created_at datetime NOT NULL, updated_at datetime NOT NULL, PRIMARY KEY (id), UNIQUE KEY user_id (user_id), UNIQUE KEY slug (slug), KEY status (status), KEY city (city) )" ); // phpcs:ignore WordPress.DB
+
+		Upgrader::install( self::FRESH_PREFIX );
+
+		$columns = $wpdb->get_col( $wpdb->prepare( 'DESCRIBE %i', $table ) ); // phpcs:ignore WordPress.DB
+		foreach ( array( 'id_number_hash', 'categories', 'status_reason' ) as $column ) {
+			$this->assertContains( $column, $columns );
+		}
+		$this->assertArrayHasKey( 'id_number_hash', self::indexes_of( $table ) );
 	}
 
 	public function test_money_columns_are_signed_bigints(): void {

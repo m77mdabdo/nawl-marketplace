@@ -1,0 +1,76 @@
+.nawl-apply {
+	max-inline-size: 36rem;
+}
+.nawl-apply__field {
+	display: flex;
+	flex-direction: column;
+	gap: var(--wp--preset--spacing--1, 4px);
+	margin-block: var(--wp--preset--spacing--5, 24px);
+}
+.nawl-apply label,
+.nawl-apply legend {
+	font-weight: 600;
+}
+.nawl-apply input[type="text"],
+.nawl-apply select {
+	min-block-size: 48px;
+	padding-inline: var(--wp--preset--spacing--3, 12px);
+	border: 1px solid var(--wp--preset--color--border-strong, #8a7f74);
+	border-radius: var(--wp--custom--radius--md, 10px);
+	background: var(--wp--preset--color--surface, #fff);
+	font: inherit;
+}
+.nawl-apply [aria-invalid="true"] {
+	border-color: var(--wp--preset--color--danger, #a12c1f);
+}
+.nawl-apply__hint {
+	color: var(--wp--preset--color--ink-muted, #5c5249);
+	font-size: var(--wp--preset--font-size--small, 14px);
+}
+.nawl-apply__error {
+	color: var(--wp--preset--color--danger, #a12c1f);
+	font-size: var(--wp--preset--font-size--small, 14px);
+	margin: 0;
+}
+.nawl-apply__notice {
+	background: var(--wp--preset--color--sand, #e9dfcf);
+	border-radius: var(--wp--custom--radius--md, 10px);
+	padding: var(--wp--preset--spacing--4, 16px);
+}
+.nawl-apply__notice--error {
+	border-inline-start: 4px solid var(--wp--preset--color--danger, #a12c1f);
+}
+.nawl-apply__chips {
+	border: 0;
+	padding: 0;
+	flex-direction: row;
+	flex-wrap: wrap;
+	gap: var(--wp--preset--spacing--2, 8px);
+}
+.nawl-apply__chips legend {
+	margin-block-end: var(--wp--preset--spacing--2, 8px);
+}
+.nawl-apply__chips label {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	min-block-size: 44px;
+	padding-inline: var(--wp--preset--spacing--4, 16px);
+	border: 1px solid var(--wp--preset--color--border-strong, #8a7f74);
+	border-radius: 999px;
+	font-weight: 500;
+	cursor: pointer;
+}
+.nawl-apply__chips label:has(input:checked) {
+	background: var(--wp--preset--color--ink, #2b2622);
+	color: var(--wp--preset--color--surface, #fff);
+}
+.nawl-apply__chips label:has(input:focus-visible) {
+	outline: 2px solid var(--wp--preset--color--focus, #2457a6);
+	outline-offset: 2px;
+}
+.nawl-apply__actions {
+	display: flex;
+	gap: var(--wp--preset--spacing--4, 16px);
+	align-items: center;
+}

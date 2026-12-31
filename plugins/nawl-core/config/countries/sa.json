@@ -1,0 +1,22 @@
+{
+	"code": "SA",
+	"currency": "SAR",
+	"id_number_pattern": "^[12][0-9]{9}$",
+	"cities": [
+		{ "slug": "riyadh", "ar": "الرياض", "en": "Riyadh" },
+		{ "slug": "jeddah", "ar": "جدة", "en": "Jeddah" },
+		{ "slug": "makkah", "ar": "مكة المكرمة", "en": "Makkah" },
+		{ "slug": "madinah", "ar": "المدينة المنورة", "en": "Madinah" },
+		{ "slug": "dammam", "ar": "الدمام", "en": "Dammam" },
+		{ "slug": "khobar", "ar": "الخبر", "en": "Khobar" },
+		{ "slug": "al-ahsa", "ar": "الأحساء", "en": "Al Ahsa" },
+		{ "slug": "buraydah", "ar": "بريدة", "en": "Buraydah" },
+		{ "slug": "taif", "ar": "الطائف", "en": "Taif" },
+		{ "slug": "abha", "ar": "أبها", "en": "Abha" },
+		{ "slug": "tabuk", "ar": "تبوك", "en": "Tabuk" },
+		{ "slug": "hail", "ar": "حائل", "en": "Hail" },
+		{ "slug": "jazan", "ar": "جازان", "en": "Jazan" },
+		{ "slug": "najran", "ar": "نجران", "en": "Najran" },
+		{ "slug": "other", "ar": "مدينة أخرى", "en": "Another city" }
+	]
+}

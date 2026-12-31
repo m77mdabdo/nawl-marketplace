@@ -8,7 +8,7 @@ final class SchemaTest extends TestCase {
 
 	public function test_every_table_has_a_statement_with_the_prefix(): void {
 		$tables = Schema::tables( 'wp_', 'DEFAULT CHARSET=utf8mb4' );
-		$this->assertCount( 6, $tables );
+		$this->assertCount( 7, $tables );
 		foreach ( Schema::table_names() as $name ) {
 			$this->assertArrayHasKey( 'wp_' . $name, $tables );
 			$this->assertStringStartsWith( 'CREATE TABLE wp_' . $name . ' (', $tables[ 'wp_' . $name ] );

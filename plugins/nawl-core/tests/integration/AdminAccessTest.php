@@ -44,4 +44,13 @@ final class AdminAccessTest extends WP_UnitTestCase {
 		$this->assertTrue( AdminAccess::filter_admin_bar( true ) );
 		$this->assertFalse( AdminAccess::filter_admin_bar( false ) );
 	}
+
+	public function test_woocommerce_lets_moderators_into_wp_admin(): void {
+		wp_set_current_user( self::factory()->user->create( array( 'role' => Roles::MODERATOR ) ) );
+		$this->assertFalse( apply_filters( 'woocommerce_prevent_admin_access', true ) ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WooCommerce hook.
+		$this->assertFalse( apply_filters( 'woocommerce_disable_admin_bar', true ) ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WooCommerce hook.
+
+		wp_set_current_user( self::factory()->user->create( array( 'role' => 'customer' ) ) );
+		$this->assertTrue( apply_filters( 'woocommerce_prevent_admin_access', true ), 'Customers stay out.' ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WooCommerce hook.
+	}
 }

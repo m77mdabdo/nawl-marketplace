@@ -22,6 +22,17 @@ final class AdminAccess {
 	public static function register(): void {
 		add_action( 'admin_init', array( self::class, 'maybe_redirect' ) );
 		add_filter( 'show_admin_bar', array( self::class, 'filter_admin_bar' ) );
+		add_filter( 'woocommerce_prevent_admin_access', array( self::class, 'let_moderators_in' ) );
+		add_filter( 'woocommerce_disable_admin_bar', array( self::class, 'let_moderators_in' ) );
+	}
+
+	/**
+	 * WooCommerce keeps users without edit_posts out of wp-admin; moderators work there.
+	 *
+	 * @param bool $prevent Whether WooCommerce would block or hide.
+	 */
+	public static function let_moderators_in( bool $prevent ): bool {
+		return $prevent && ! current_user_can( 'nawl_moderate_vendors' );
 	}
 
 	/**

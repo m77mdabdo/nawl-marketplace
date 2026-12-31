@@ -1,6 +1,7 @@
 <?php
 /**
- * Custom tables, schema version 1.
+ * Custom tables. Version 1: the six marketplace tables. Version 2: ID number hash, categories and
+ * decision reason on vendors, and the audit log.
  *
  * Money columns follow ADR 0003: BIGINT minor units (halalas for SAR) plus a
  * CHAR(3) ISO 4217 currency. Rates are integer basis points (1500 = 15%).
@@ -19,7 +20,7 @@ defined( 'ABSPATH' ) || exit;
  */
 final class Schema {
 
-	public const VERSION = 1;
+	public const VERSION = 2;
 
 	/**
 	 * Table names without the WordPress prefix.
@@ -27,7 +28,7 @@ final class Schema {
 	 * @return array<int, string>
 	 */
 	public static function table_names(): array {
-		return array( 'nawl_vendors', 'nawl_vendor_docs', 'nawl_commissions', 'nawl_ledger', 'nawl_payouts', 'nawl_vendor_shipping' );
+		return array( 'nawl_vendors', 'nawl_vendor_docs', 'nawl_commissions', 'nawl_ledger', 'nawl_payouts', 'nawl_vendor_shipping', 'nawl_audit_log' );
 	}
 
 	/**
@@ -55,11 +56,15 @@ final class Schema {
   payout_details_enc text NULL,
   rating_avg decimal(3,2) NOT NULL DEFAULT 0.00,
   rating_count int(10) unsigned NOT NULL DEFAULT 0,
+  id_number_hash char(64) NULL DEFAULT NULL,
+  categories varchar(255) NOT NULL DEFAULT '',
+  status_reason text NULL,
   created_at datetime NOT NULL,
   updated_at datetime NOT NULL,
   PRIMARY KEY  (id),
   UNIQUE KEY user_id (user_id),
   UNIQUE KEY slug (slug),
+  UNIQUE KEY id_number_hash (id_number_hash),
   KEY status (status),
   KEY city (city)
 ) {$collate};";
@@ -151,6 +156,19 @@ final class Schema {
   pickup_enabled tinyint(1) NOT NULL DEFAULT 0,
   PRIMARY KEY  (id),
   UNIQUE KEY vendor_city (vendor_id,city)
+) {$collate};";
+
+		$sql['nawl_audit_log'] = "CREATE TABLE {$prefix}nawl_audit_log (
+  id bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+  actor_id bigint(20) unsigned NOT NULL DEFAULT 0,
+  action varchar(40) NOT NULL,
+  object_type varchar(30) NOT NULL,
+  object_id bigint(20) unsigned NOT NULL DEFAULT 0,
+  note text NULL,
+  created_at datetime NOT NULL,
+  PRIMARY KEY  (id),
+  KEY object (object_type,object_id),
+  KEY actor_id (actor_id)
 ) {$collate};";
 
 		$out = array();

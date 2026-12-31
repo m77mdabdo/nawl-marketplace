@@ -10,7 +10,6 @@ qa/site/
 vendor/
 
 # Code
-plugins/nawl-core/languages/*.mo
 .phpunit.result.cache
 .phpunit.cache/
 debug.log
@@ -27,3 +26,6 @@ debug.log
 .fix2.tgz
 .fix3.tgz
 .fix4.tgz
+.dev-accounts.txt
+.fix5.tgz
+.fix6.tgz

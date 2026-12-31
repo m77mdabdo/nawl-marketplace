@@ -1,0 +1,362 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Nawl Core 0.1.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"X-Domain: nawl-core\n"
+
+#, php-format
+msgid ""
+"%1$s is paused and hidden from buyers.\n"
+"Reason: %2$s\n"
+"Reply to this email to talk to us."
+msgstr ""
+"أوقفنا %1$s مؤقتًا وأخفيناه عن المشترين.\n"
+"السبب: %2$s\n"
+"ردّي على هذه الرسالة للتواصل معنا."
+
+#, php-format
+msgid ""
+"A family applied to sell on Nawl. Review it within 48 hours:\n"
+"%s"
+msgstr ""
+"أسرة قدّمت طلبًا للبيع في نَوْل. راجعه خلال ٤٨ ساعة:\n"
+"%s"
+
+msgid "A store is already registered with this ID number."
+msgstr "يوجد متجر مسجّل بهذا الرقم من قبل."
+
+msgid "About your Nawl application"
+msgstr "بخصوص طلبك في نَوْل"
+
+msgid "Add your first product from your dashboard."
+msgstr "أضيفي أول منتج من لوحتك."
+
+msgid "Applied"
+msgstr "تاريخ التقديم"
+
+msgid "Approve"
+msgstr "قبول"
+
+msgid "Approved"
+msgstr "مقبولة"
+
+msgid ""
+"Before your first food product we ask for the health certificate of everyone"
+" who cooks, and a productive family certificate or a freelance document for "
+"food. We remind you a month before a certificate expires."
+msgstr ""
+"قبل نشر أول منتج أكل نطلب الشهادة الصحية لكل من يحضّر الأكل، وشهادة الأسرة "
+"المنتجة أو وثيقة العمل الحر بنشاط أكل. ونذكّرك قبل انتهاء الشهادة بشهر."
+
+msgid "Buyers see it exactly as you write it."
+msgstr "يظهر للمشترين كما تكتبينه."
+
+msgid "Category"
+msgstr "الصنف"
+
+msgid "Choose a file to upload."
+msgstr "اختاري ملفًا لرفعه."
+
+msgid "Choose a reason…"
+msgstr "اختر سببًا…"
+
+msgid "Choose at least one thing you make."
+msgstr "اختاري صنفًا واحدًا على الأقل مما تصنعينه."
+
+msgid "Choose your city."
+msgstr "اختاري مدينتك."
+
+msgid "Choose…"
+msgstr "اختاري…"
+
+msgid "City"
+msgstr "المدينة"
+
+msgid ""
+"City not listed? Choose “Another city” and we will tell you when we open "
+"there."
+msgstr "مدينتك ليست في القائمة؟ اختاري «مدينة أخرى» ونخبرك أول ما نفتح فيها."
+
+msgid "Complete"
+msgstr "مكتملة"
+
+msgid "Create an account"
+msgstr "إنشاء حساب"
+
+msgid "Decision"
+msgstr "القرار"
+
+msgid "Decision saved. The family was emailed."
+msgstr "حُفظ القرار وأُرسل للأسرة بالبريد."
+
+msgid "Documents"
+msgstr "المستندات"
+
+msgid ""
+"Every decision is recorded with your name and the time, and the family is "
+"emailed."
+msgstr "كل قرار يُسجَّل باسمك ووقته، وتُرسل النتيجة للأسرة بالبريد."
+
+msgid "Family"
+msgstr "الأسرة"
+
+msgid "Family (vendor)"
+msgstr "أسرة (بائعة)"
+
+msgid "Family applications"
+msgstr "طلبات الأسر"
+
+msgid "Family not found."
+msgstr "لم نجد الأسرة."
+
+msgid "Fix it and send it again."
+msgstr "عدّلي وأرسلي الطلب مرة أخرى."
+
+msgid "Food licence"
+msgstr "رخصة الأغذية"
+
+msgid "For review only. Never share them."
+msgstr "للمراجعة فقط. لا تشاركها مع أحد."
+
+msgid "Freelance document"
+msgstr "وثيقة العمل الحر"
+
+msgid "Freelance document (optional now)"
+msgstr "وثيقة العمل الحر (اختيارية الآن)"
+
+msgid "Go to your dashboard"
+msgstr "اذهبي إلى لوحتك"
+
+msgid "Health certificate"
+msgstr "الشهادة الصحية"
+
+msgid "History"
+msgstr "السجل"
+
+msgid "Last reason"
+msgstr "آخر سبب"
+
+msgid "Marketplace moderator"
+msgstr "مشرف السوق"
+
+msgid "Missing"
+msgstr "ناقصة"
+
+msgid "National ID"
+msgstr "الهوية الوطنية"
+
+msgid "National ID or residence number"
+msgstr "رقم الهوية الوطنية أو الإقامة"
+
+msgid "Nawl"
+msgstr "نَوْل"
+
+msgid ""
+"Nawl Core needs WooCommerce. Install and activate WooCommerce to run the "
+"marketplace."
+msgstr "إضافة نَوْل تحتاج ووكومرس. ثبّت ووكومرس وفعّله ليعمل السوق."
+
+#, php-format
+msgid "New family application: %s"
+msgstr "طلب أسرة جديد: %s"
+
+msgid "No documents."
+msgstr "لا توجد مستندات."
+
+msgid "Nothing here."
+msgstr "لا شيء هنا."
+
+msgid "Open your store"
+msgstr "افتحي متجرك"
+
+msgid "Or write it"
+msgstr "أو اكتبه"
+
+msgid "Owner"
+msgstr "المالكة"
+
+msgid "Photo of your ID"
+msgstr "صورة الهوية"
+
+msgid "Photo or PDF, up to 10 MB."
+msgstr "صورة أو PDF حتى ١٠ م.ب."
+
+msgid "Please fix the fields marked below."
+msgstr "عدّلي الحقول المحددة بالأسفل."
+
+msgid "Productive family certificate"
+msgstr "شهادة الأسرة المنتجة"
+
+msgid "Reason (the family sees it)"
+msgstr "السبب (يظهر للأسرة)"
+
+msgid "Reject with the reason"
+msgstr "رفض مع السبب"
+
+msgid "Rejected"
+msgstr "مرفوضة"
+
+msgid "Selling food?"
+msgstr "تبيعين أكلًا؟"
+
+msgid "Send the application"
+msgstr "أرسلي الطلب"
+
+msgid "Sign in"
+msgstr "تسجيل الدخول"
+
+msgid "Sign in first."
+msgstr "سجّلي الدخول أولًا."
+
+msgid "Sign in or create an account first. It takes a minute."
+msgstr "سجّلي الدخول أو أنشئي حسابًا أولًا. يأخذ دقيقة."
+
+msgid "Store name"
+msgstr "اسم المتجر"
+
+msgid "Suspend with the reason"
+msgstr "إيقاف مع السبب"
+
+msgid "Suspended"
+msgstr "موقوفة"
+
+msgid "The ID photo is not clear."
+msgstr "صورة الهوية غير واضحة."
+
+msgid "The document has expired."
+msgstr "الوثيقة منتهية."
+
+msgid "The file could not be saved. Try again."
+msgstr "تعذّر حفظ الملف. حاولي مرة أخرى."
+
+msgid "The file is larger than 10 MB."
+msgstr "حجم الملف أكبر من ١٠ م.ب."
+
+msgid "The file is no longer stored."
+msgstr "الملف لم يعد محفوظًا."
+
+msgid "This category is not allowed yet."
+msgstr "هذا الصنف غير مسموح حاليًا."
+
+msgid "This decision is not possible for the family’s current status."
+msgstr "هذا القرار غير ممكن لحالة الأسرة الحالية."
+
+msgid "Too many attempts. Try again in an hour."
+msgstr "محاولات كثيرة. حاولي بعد ساعة."
+
+msgid "Unknown document type."
+msgstr "نوع مستند غير معروف."
+
+msgid "Upload a photo (JPG, PNG or WebP) or a PDF."
+msgstr "ارفعي صورة (JPG أو PNG أو WebP) أو ملف PDF."
+
+msgid "Upload a photo of your ID."
+msgstr "ارفعي صورة الهوية."
+
+msgid "Waiting"
+msgstr "بانتظار القرار"
+
+#, php-format
+msgid ""
+"We could not approve %1$s yet.\n"
+"Reason: %2$s\n"
+"Fix it and apply again here:\n"
+"%3$s"
+msgstr ""
+"لم نستطع قبول %1$s حتى الآن.\n"
+"السبب: %2$s\n"
+"عدّلي وقدّمي مرة أخرى من هنا:\n"
+"%3$s"
+
+msgid "We could not approve your last application."
+msgstr "لم نستطع قبول طلبك الأخير."
+
+msgid "We keep only a scrambled copy to make sure each ID opens one store."
+msgstr "نحفظ نسخة مشفّرة فقط، لنتأكد أن كل هوية تفتح متجرًا واحدًا."
+
+msgid "We received your application"
+msgstr "وصلنا طلبك"
+
+msgid "We review it within 48 hours and email you the answer."
+msgstr "نراجعه خلال ٤٨ ساعة ونرسل لك الرد بالبريد."
+
+msgid "We use the documents only to check who you are. Nobody else sees them."
+msgstr "نستخدم المستندات للتحقق فقط، ولا تظهر لأحد."
+
+#, php-format
+msgid ""
+"Welcome. %1$s is approved. Add your first product from your dashboard:\n"
+"%2$s"
+msgstr ""
+"أهلًا بك. قبلنا %1$s. أضيفي أول منتج من لوحتك:\n"
+"%2$s"
+
+msgid "What do you make?"
+msgstr "ماذا تصنعين؟"
+
+msgid "Write a store name of 2 to 60 characters."
+msgstr "اكتبي اسم متجر من ٢ إلى ٦٠ حرفًا."
+
+msgid "Write the 10-digit national ID or residence number."
+msgstr "اكتبي رقم الهوية أو الإقامة من ١٠ أرقام."
+
+msgid "Write the reason; the family will see it."
+msgstr "اكتب السبب؛ ستراه الأسرة."
+
+msgid "You already have a store application."
+msgstr "لديك طلب متجر من قبل."
+
+msgid "You cannot open this document."
+msgstr "لا يمكنك فتح هذا المستند."
+
+msgid "You cannot review families."
+msgstr "لا يمكنك مراجعة الأسر."
+
+msgid "You have not applied yet."
+msgstr "لم تقدّمي طلبًا بعد."
+
+msgid "Your application could not be saved. Try again."
+msgstr "تعذّر حفظ طلبك. حاولي مرة أخرى."
+
+msgid "Your store is approved"
+msgstr "قبلنا متجرك"
+
+msgid "Your store is paused"
+msgstr "متجرك موقوف مؤقتًا"
+
+msgid "Your store on Nawl is approved"
+msgstr "قبلنا متجرك في نَوْل"
+
+msgid "Your store on Nawl is paused"
+msgstr "أوقفنا متجرك في نَوْل مؤقتًا"
+
+msgid "← All applications"
+msgstr "→ كل الطلبات"
+
+#, php-format
+msgid "%d application waiting. Target: a decision within 48 hours."
+msgid_plural "%d applications waiting. Target: a decision within 48 hours."
+msgstr[0] "لا طلبات بانتظار القرار. الهدف: قرار خلال ٤٨ ساعة."
+msgstr[1] "طلب واحد بانتظار القرار. الهدف: قرار خلال ٤٨ ساعة."
+msgstr[2] "طلبان بانتظار القرار. الهدف: قرار خلال ٤٨ ساعة."
+msgstr[3] "%d طلبات بانتظار القرار. الهدف: قرار خلال ٤٨ ساعة."
+msgstr[4] "%d طلبًا بانتظار القرار. الهدف: قرار خلال ٤٨ ساعة."
+msgstr[5] "%d طلب بانتظار القرار. الهدف: قرار خلال ٤٨ ساعة."
+
+#, php-format
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "أقل من ساعة"
+msgstr[1] "ساعة واحدة"
+msgstr[2] "ساعتان"
+msgstr[3] "%d ساعات"
+msgstr[4] "%d ساعة"
+msgstr[5] "%d ساعة"
+
+msgid "Time waiting"
+msgstr "مدة الانتظار"

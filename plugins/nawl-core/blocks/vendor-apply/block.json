@@ -1,0 +1,17 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "nawl/vendor-apply",
+	"version": "0.1.0",
+	"title": "Family application",
+	"category": "widgets",
+	"icon": "store",
+	"description": "The form a family uses to open a store, or the status of its application.",
+	"textdomain": "nawl-core",
+	"supports": {
+		"html": false,
+		"multiple": false
+	},
+	"render": "file:./render.php",
+	"style": "file:./style.css"
+}

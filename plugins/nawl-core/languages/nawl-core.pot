@@ -1,42 +1,339 @@
-# Copyright (C) 2026 Mohamed Abdo
-# This file is distributed under the GPL-2.0-or-later.
+#
 msgid ""
 msgstr ""
-"Content-Transfer-Encoding: 8bit\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"MIME-Version: 1.0\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-24T12:09:45+00:00\n"
 "Project-Id-Version: Nawl Core 0.1.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nawl-core\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
 "X-Domain: nawl-core\n"
-"X-Generator: WP-CLI 3.0.1\n"
 
-#. Plugin Name of the plugin
-#: nawl-core.php:3
-msgid "Nawl Core"
+#, php-format
+msgid ""
+"%1$s is paused and hidden from buyers.\n"
+"Reason: %2$s\n"
+"Reply to this email to talk to us."
 msgstr ""
 
-#. Description of the plugin
-#: nawl-core.php:4
-msgid "Marketplace logic for Nawl: families, their stores, orders, commission and payouts."
+#, php-format
+msgid ""
+"A family applied to sell on Nawl. Review it within 48 hours:\n"
+"%s"
 msgstr ""
 
-#. Author of the plugin
-#: nawl-core.php:9
-msgid "Mohamed Abdo"
+msgid "A store is already registered with this ID number."
 msgstr ""
 
-#: src/Auth/Roles.php:71
+msgid "About your Nawl application"
+msgstr ""
+
+msgid "Add your first product from your dashboard."
+msgstr ""
+
+msgid "Applied"
+msgstr ""
+
+msgid "Approve"
+msgstr ""
+
+msgid "Approved"
+msgstr ""
+
+msgid ""
+"Before your first food product we ask for the health certificate of everyone"
+" who cooks, and a productive family certificate or a freelance document for "
+"food. We remind you a month before a certificate expires."
+msgstr ""
+
+msgid "Buyers see it exactly as you write it."
+msgstr ""
+
+msgid "Category"
+msgstr ""
+
+msgid "Choose a file to upload."
+msgstr ""
+
+msgid "Choose a reason…"
+msgstr ""
+
+msgid "Choose at least one thing you make."
+msgstr ""
+
+msgid "Choose your city."
+msgstr ""
+
+msgid "Choose…"
+msgstr ""
+
+msgid "City"
+msgstr ""
+
+msgid ""
+"City not listed? Choose “Another city” and we will tell you when we open "
+"there."
+msgstr ""
+
+msgid "Complete"
+msgstr ""
+
+msgid "Create an account"
+msgstr ""
+
+msgid "Decision"
+msgstr ""
+
+msgid "Decision saved. The family was emailed."
+msgstr ""
+
+msgid "Documents"
+msgstr ""
+
+msgid ""
+"Every decision is recorded with your name and the time, and the family is "
+"emailed."
+msgstr ""
+
+msgid "Family"
+msgstr ""
+
 msgid "Family (vendor)"
 msgstr ""
 
-#: src/Auth/Roles.php:72
+msgid "Family applications"
+msgstr ""
+
+msgid "Family not found."
+msgstr ""
+
+msgid "Fix it and send it again."
+msgstr ""
+
+msgid "Food licence"
+msgstr ""
+
+msgid "For review only. Never share them."
+msgstr ""
+
+msgid "Freelance document"
+msgstr ""
+
+msgid "Freelance document (optional now)"
+msgstr ""
+
+msgid "Go to your dashboard"
+msgstr ""
+
+msgid "Health certificate"
+msgstr ""
+
+msgid "History"
+msgstr ""
+
+msgid "Last reason"
+msgstr ""
+
 msgid "Marketplace moderator"
 msgstr ""
 
-#: src/Plugin.php:94
-msgid "Nawl Core needs WooCommerce. Install and activate WooCommerce to run the marketplace."
+msgid "Missing"
+msgstr ""
+
+msgid "National ID"
+msgstr ""
+
+msgid "National ID or residence number"
+msgstr ""
+
+msgid "Nawl"
+msgstr ""
+
+msgid ""
+"Nawl Core needs WooCommerce. Install and activate WooCommerce to run the "
+"marketplace."
+msgstr ""
+
+#, php-format
+msgid "New family application: %s"
+msgstr ""
+
+msgid "No documents."
+msgstr ""
+
+msgid "Nothing here."
+msgstr ""
+
+msgid "Open your store"
+msgstr ""
+
+msgid "Or write it"
+msgstr ""
+
+msgid "Owner"
+msgstr ""
+
+msgid "Photo of your ID"
+msgstr ""
+
+msgid "Photo or PDF, up to 10 MB."
+msgstr ""
+
+msgid "Please fix the fields marked below."
+msgstr ""
+
+msgid "Productive family certificate"
+msgstr ""
+
+msgid "Reason (the family sees it)"
+msgstr ""
+
+msgid "Reject with the reason"
+msgstr ""
+
+msgid "Rejected"
+msgstr ""
+
+msgid "Selling food?"
+msgstr ""
+
+msgid "Send the application"
+msgstr ""
+
+msgid "Sign in"
+msgstr ""
+
+msgid "Sign in first."
+msgstr ""
+
+msgid "Sign in or create an account first. It takes a minute."
+msgstr ""
+
+msgid "Store name"
+msgstr ""
+
+msgid "Suspend with the reason"
+msgstr ""
+
+msgid "Suspended"
+msgstr ""
+
+msgid "The ID photo is not clear."
+msgstr ""
+
+msgid "The document has expired."
+msgstr ""
+
+msgid "The file could not be saved. Try again."
+msgstr ""
+
+msgid "The file is larger than 10 MB."
+msgstr ""
+
+msgid "The file is no longer stored."
+msgstr ""
+
+msgid "This category is not allowed yet."
+msgstr ""
+
+msgid "This decision is not possible for the family’s current status."
+msgstr ""
+
+msgid "Too many attempts. Try again in an hour."
+msgstr ""
+
+msgid "Unknown document type."
+msgstr ""
+
+msgid "Upload a photo (JPG, PNG or WebP) or a PDF."
+msgstr ""
+
+msgid "Upload a photo of your ID."
+msgstr ""
+
+msgid "Waiting"
+msgstr ""
+
+#, php-format
+msgid ""
+"We could not approve %1$s yet.\n"
+"Reason: %2$s\n"
+"Fix it and apply again here:\n"
+"%3$s"
+msgstr ""
+
+msgid "We could not approve your last application."
+msgstr ""
+
+msgid "We keep only a scrambled copy to make sure each ID opens one store."
+msgstr ""
+
+msgid "We received your application"
+msgstr ""
+
+msgid "We review it within 48 hours and email you the answer."
+msgstr ""
+
+msgid "We use the documents only to check who you are. Nobody else sees them."
+msgstr ""
+
+#, php-format
+msgid ""
+"Welcome. %1$s is approved. Add your first product from your dashboard:\n"
+"%2$s"
+msgstr ""
+
+msgid "What do you make?"
+msgstr ""
+
+msgid "Write a store name of 2 to 60 characters."
+msgstr ""
+
+msgid "Write the 10-digit national ID or residence number."
+msgstr ""
+
+msgid "Write the reason; the family will see it."
+msgstr ""
+
+msgid "You already have a store application."
+msgstr ""
+
+msgid "You cannot open this document."
+msgstr ""
+
+msgid "You cannot review families."
+msgstr ""
+
+msgid "You have not applied yet."
+msgstr ""
+
+msgid "Your application could not be saved. Try again."
+msgstr ""
+
+msgid "Your store is approved"
+msgstr ""
+
+msgid "Your store is paused"
+msgstr ""
+
+msgid "Your store on Nawl is approved"
+msgstr ""
+
+msgid "Your store on Nawl is paused"
+msgstr ""
+
+msgid "← All applications"
+msgstr ""
+
+#, php-format
+msgid "%d application waiting. Target: a decision within 48 hours."
+msgid_plural "%d applications waiting. Target: a decision within 48 hours."
+msgstr[0] ""
+msgstr[1] ""
+
+#, php-format
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Time waiting"
 msgstr ""

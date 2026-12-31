@@ -2,8 +2,10 @@
 namespace Nawl\Core\Tests\Integration;
 
 use Automattic\WooCommerce\Utilities\FeaturesUtil;
+use Nawl\Core\Admin\VendorsPage;
 use Nawl\Core\Auth\AdminAccess;
 use Nawl\Core\Plugin;
+use Nawl\Core\Vendors\ApplicationController;
 use WP_UnitTestCase;
 
 final class PluginTest extends WP_UnitTestCase {
@@ -35,7 +37,7 @@ final class PluginTest extends WP_UnitTestCase {
 		$this->assertSame( array(), Plugin::modules() );
 
 		Plugin::register( true );
-		$this->assertSame( array( AdminAccess::class ), Plugin::modules() );
+		$this->assertSame( array( AdminAccess::class, ApplicationController::class, VendorsPage::class ), Plugin::modules() );
 	}
 
 	public function test_missing_woocommerce_notice_shows_only_to_plugin_managers(): void {
