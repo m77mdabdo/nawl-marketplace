@@ -239,8 +239,8 @@ paths:
     post:
       tags:
       - Vendor onboarding
-      summary: Submit or resubmit a family application
-      description: 'Access: signed-in user.'
+      summary: Submit or resubmit a family application (a rejected one may apply again)
+      description: 'Access: signed-in user; 5 attempts an hour.'
       responses:
         '201':
           description: Application received; decision within 48 hours
@@ -251,6 +251,8 @@ paths:
         '400': *id002
         '401': *id003
         '403': *id004
+        '409':
+          $ref: '#/components/responses/Conflict'
         '429': *id001
       requestBody:
         required: true
@@ -261,16 +263,27 @@ paths:
               required:
               - store_name
               - city
+              - categories
+              - id_number
+              - id_document
               properties:
                 store_name:
                   type: string
+                  minLength: 2
                   maxLength: 60
                 city:
                   type: string
+                  description: City slug from config/countries/<code>.json
                 categories:
                   type: array
+                  minItems: 1
                   items:
                     type: string
+                  description: Top-level product category slugs
+                id_number:
+                  type: string
+                  description: National ID or residence number in the country's format; Arabic-Indic digits accepted. Stored
+                    only as a keyed hash; one store per number.
                 id_document:
                   type: string
                   format: binary
@@ -792,7 +805,7 @@ paths:
     patch:
       tags:
       - Admin
-      summary: Approve, reject or suspend a family
+      summary: Approve, reject or suspend a family; reason required to reject or suspend; recorded in the audit log
       description: 'Access: nawl_moderate_vendors.'
       responses:
         '200':
@@ -800,7 +813,7 @@ paths:
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/Vendor'
+                $ref: '#/components/schemas/Application'
         '400': *id002
         '401': *id003
         '403': *id004
@@ -1473,11 +1486,17 @@ paths:
     get:
       tags:
       - Vendor onboarding
-      summary: Download my document through a short-lived signed link (never a public URL)
-      description: 'Access: nawl_vendor + owner, or moderator (logged).'
+      summary: Download a document; the file folder is never public
+      description: 'Access: the family that owns it, or nawl_moderate_vendors; 403 for everyone else and for ids that do not
+        exist.'
       responses:
-        '302':
-          description: Redirect to a signed URL valid 5 minutes
+        '200':
+          description: The file, sent as an attachment with Cache-Control private, no-store and X-Content-Type-Options nosniff
+          content:
+            application/octet-stream:
+              schema:
+                type: string
+                format: binary
         '400': *id002
         '401': *id003
         '403': *id004
@@ -2033,13 +2052,23 @@ components:
       properties:
         id:
           type: integer
+        store_name:
+          type: string
+        slug:
+          type: string
         status:
           type: string
           enum:
-          - draft
           - pending
           - approved
           - rejected
+          - suspended
+        city:
+          type: string
+        categories:
+          type: array
+          items:
+            type: string
         submitted_at:
           type: string
           format: date-time
@@ -2050,6 +2079,7 @@ components:
           type:
           - string
           - 'null'
+          description: Reason of the last rejection or suspension
     ShippingRate:
       type: object
       required:

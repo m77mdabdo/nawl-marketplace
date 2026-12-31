@@ -49,6 +49,11 @@ jobs:
       - name: Estimate adds up
         run: python scripts/estimate.py
 
+      - name: OpenAPI spec matches its generator
+        run: |
+          python scripts/build_openapi.py
+          git diff --exit-code docs/api/openapi.yaml
+
       - name: OpenAPI spec is valid
         run: |
           python -c "import yaml; from openapi_spec_validator import validate; validate(yaml.safe_load(open('docs/api/openapi.yaml'))); print('OpenAPI valid')"

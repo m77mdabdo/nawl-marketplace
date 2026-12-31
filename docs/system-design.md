@@ -444,7 +444,7 @@ Nothing is called done until its tests run green in CI and the output is shown; 
 | 2 | `nawl-core` bootstrap and DB schema v1 | P0 | Done | 1 | 1 |
 | 3 | Roles and capabilities | P0 | Done | 2 | 1 |
 | 4 | Block theme skeleton, tokens, RTL | P0 | Done | 1 | 1 |
-| 5 | Vendor application and approval | P0 | Not started | 3 | 2 |
+| 5 | Vendor application and approval | P0 | Done | 3 | 2 |
 | 6 | Store page and vendors directory | P0 | Not started | 4, 5 | 2 |
 | 7 | Vendor product management | P0 | Not started | 5 | 2–3 |
 | 8 | Per-vendor shipping | P0 | Not started | 7 | 3 |
