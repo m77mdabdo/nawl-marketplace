@@ -185,28 +185,16 @@ msgstr "تمر من السوق، وسمن من البيت"
 msgid "Every family picks its own ingredients and lists them on each product."
 msgstr "تختار كل أسرة مكوّناتها بنفسها، وتكتبها في صفحة كل منتج."
 
-msgid "Kneaded by hand"
-msgstr "عجينة تُعجن باليد"
-
 msgid "Every product on Nawl is made by a family in its own home."
 msgstr "كل منتج في نَوْل تصنعه أسرة في بيتها."
 
-msgid "Shaped one by one"
-msgstr "تُشكَّل حبّةً حبّة"
-
 msgid "Ask the family anything in the chat before you order."
 msgstr "اسأل الأسرة عن أي تفصيلة في المحادثة قبل أن تطلب."
-
-msgid "Fresh from the oven"
-msgstr "طازجة من الفرن"
 
 msgid ""
 "Every store shows how long it takes, so you know when your order will be "
 "ready."
 msgstr "كل متجر يوضّح مدة التجهيز، فتعرف متى يجهز طلبك."
-
-msgid "Packed, and at your door"
-msgstr "تُغلَّف وتصل إلى بابك"
 
 msgid ""
 "Pay safely: the family is paid only after you receive. Or pick it up from "
@@ -221,3 +209,15 @@ msgid ""
 msgstr ""
 "قالب نَوْل، سوق الأسر المنتجة. عربي أولًا، من اليمين إلى اليسار، مع "
 "الإنجليزية."
+
+msgid "Shaped by hand, one by one"
+msgstr "تُشكَّل باليد، حبّةً حبّة"
+
+msgid "Packed with care"
+msgstr "تُغلَّف بعناية"
+
+msgid "On its way to you"
+msgstr "في طريقها إليك"
+
+msgid "At your door"
+msgstr "وتصل إلى بابك"

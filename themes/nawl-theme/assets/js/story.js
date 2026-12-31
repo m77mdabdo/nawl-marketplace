@@ -52,6 +52,9 @@
 					chapter.classList.toggle( 'is-active', i === current );
 				} );
 			}
+			if ( film ) {
+				draw( Math.round( progress * ( film.frames.length - 1 ) ) );
+			}
 			if ( bar ) {
 				bar.style.transform = 'scaleX(' + progress.toFixed( 4 ) + ')';
 			}
@@ -61,6 +64,112 @@
 			if ( ! frame ) {
 				frame = window.requestAnimationFrame( render );
 			}
+		}
+
+		// Optional film: a frame sequence (data-film on the section) drawn on a canvas and
+		// scrubbed by the scroll. Frames load coarse-to-fine so the scene works early.
+		var film = null;
+		function setupFilm() {
+			var spec;
+			try {
+				spec = JSON.parse( story.dataset.film || 'null' );
+			} catch ( e ) {
+				spec = null;
+			}
+			var stage = story.querySelector( '.nawl-story__stage' );
+			if ( ! spec || ! spec.count || ! stage || film ) {
+				return;
+			}
+			var canvas = document.createElement( 'canvas' );
+			canvas.className = 'nawl-story__film';
+			canvas.setAttribute( 'aria-hidden', 'true' );
+			stage.insertBefore( canvas, stage.firstChild );
+			film = { canvas: canvas, ctx: canvas.getContext( '2d' ), frames: new Array( spec.count ), shown: -1, want: 0, base: '' };
+			story.classList.add( 'has-film' );
+
+			// Every 8th frame first, then every 4th, 2nd, then the rest.
+			var order = [];
+			[ 8, 4, 2, 1 ].forEach( function ( step ) {
+				for ( var i = 0; i < spec.count; i += step ) {
+					if ( order.indexOf( i ) === -1 ) {
+						order.push( i );
+					}
+				}
+			} );
+			var next = 0;
+			var timer = 0;
+
+			function load( i ) {
+				if ( film.frames[ i ] ) {
+					return;
+				}
+				var img = new Image();
+				img.decoding = 'async';
+				img.onload = function () {
+					if ( Math.abs( i - film.want ) <= 8 ) {
+						film.shown = -1;
+						draw( film.want );
+					}
+				};
+				img.src = film.base + String( i + 1 ).padStart( 3, '0' ) + '.' + ( spec.ext || 'webp' );
+				film.frames[ i ] = img;
+			}
+			function pump() {
+				for ( var k = 0; k < 6 && next < order.length; k++ ) {
+					load( order[ next++ ] );
+				}
+				timer = next < order.length ? window.setTimeout( pump, 60 ) : 0;
+			}
+			function size() {
+				var ratio = Math.min( window.devicePixelRatio || 1, 2 );
+				canvas.width = Math.round( canvas.clientWidth * ratio );
+				canvas.height = Math.round( canvas.clientHeight * ratio );
+				// Portrait screens get the tall crop, others the wide frames.
+				var base = spec.small && canvas.clientHeight > canvas.clientWidth ? spec.small : spec.base;
+				if ( base !== film.base ) {
+					film.base = base;
+					film.frames = new Array( spec.count );
+					next = 0;
+					window.clearTimeout( timer );
+					pump();
+				}
+				film.shown = -1;
+				draw( film.want );
+			}
+			window.addEventListener( 'resize', size );
+			size();
+		}
+
+		// Draws the loaded frame closest to frame i, covering the canvas like object-fit: cover.
+		function draw( i ) {
+			if ( ! film ) {
+				return;
+			}
+			film.want = i;
+			var best = -1;
+			for ( var d = 0; d < film.frames.length; d++ ) {
+				var a = film.frames[ i - d ];
+				var b = film.frames[ i + d ];
+				if ( a && a.complete && a.naturalWidth ) {
+					best = i - d;
+					break;
+				}
+				if ( b && b.complete && b.naturalWidth ) {
+					best = i + d;
+					break;
+				}
+			}
+			if ( best < 0 || best === film.shown ) {
+				return;
+			}
+			var img = film.frames[ best ];
+			var cw = film.canvas.width;
+			var ch = film.canvas.height;
+			var scale = Math.max( cw / img.naturalWidth, ch / img.naturalHeight );
+			var w = img.naturalWidth * scale;
+			var h = img.naturalHeight * scale;
+			film.ctx.drawImage( img, ( cw - w ) / 2, ( ch - h ) / 2, w, h );
+			film.shown = best;
 		}
 
 		function setup() {
@@ -87,6 +196,7 @@
 				} else {
 					eager();
 				}
+				setupFilm();
 				window.addEventListener( 'scroll', request, { passive: true } );
 				window.addEventListener( 'resize', request );
 				render();

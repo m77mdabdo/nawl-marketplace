@@ -37,6 +37,9 @@ The live theme (`themes/nawl-theme/assets/`) uses resized copies of the photos a
 | `images/category-abayas.webp`, `images/tile-abayas.webp` | `sewing-hands` |
 | `images/join-band.webp` | `baker-hands` |
 | `images/banner-shop.webp` | `kneading-light` |
-| `images/story-1*.webp` … `images/story-5*.webp` (home scroll story, 1600×1000 and 800×1100 for phones) | `dates-dallah`, `kneading-light`, `baker-hands`, `baklava-tray`, `eid-cookie-boxes` |
 
-The hero video and the scroll story are placeholders made from stills. Real footage of the families will replace them at launch: the story takes any picture per chapter, so new photos or frames drop in without code changes.
+The hero video is a placeholder made from stills. Real footage of the families will replace them at launch: the story takes any picture per chapter, so new photos or frames drop in without code changes.
+
+## AI-generated film (home scroll story)
+
+`assets/film/wide/001–181.webp` (1280×720) and `assets/film/tall/001–181.webp` (540×960 centre crop for phones), 12 frames a second, and the five chapter stills `images/story-1…5*.webp`, all cut from one 15-second clip made on Higgsfield (31 December 2026) with the prompts in [story-video-prompts.md](story-video-prompts.md): three keyframes on Nano Banana Pro, then one Seedance 2.6 clip using them as references. No real people; hands only. The original MP4 stays outside the repo. Check Higgsfield's terms for commercial use on the plan in use before launch.
