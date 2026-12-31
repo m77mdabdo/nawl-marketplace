@@ -10,6 +10,7 @@ defined( 'ABSPATH' ) || exit;
 define( 'NAWL_THEME_VERSION', '0.2.0' );
 
 require_once __DIR__ . '/inc/page-banner.php';
+require_once __DIR__ . '/inc/story.php';
 
 /**
  * Loads translations and the editor stylesheet.
@@ -50,16 +51,6 @@ function nawl_theme_styles(): void {
 			get_theme_file_uri( 'assets/js/hero-video.js' ),
 			array(),
 			nawl_theme_asset_version( 'assets/js/hero-video.js' ),
-			array(
-				'strategy'  => 'defer',
-				'in_footer' => true,
-			)
-		);
-		wp_enqueue_script(
-			'nawl-story',
-			get_theme_file_uri( 'assets/js/story.js' ),
-			array(),
-			nawl_theme_asset_version( 'assets/js/story.js' ),
 			array(
 				'strategy'  => 'defer',
 				'in_footer' => true,

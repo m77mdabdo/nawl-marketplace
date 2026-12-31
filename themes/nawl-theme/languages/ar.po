@@ -221,3 +221,24 @@ msgstr "في طريقها إليك"
 
 msgid "At your door"
 msgstr "وتصل إلى بابك"
+
+msgid "From the family’s sewing table to your door"
+msgstr "من طاولة خياطة الأسرة إلى بابك"
+
+msgid "Fabric and thread, chosen by hand"
+msgstr "قماش وخيط تختارهما بيدها"
+
+msgid "Every family lists the fabric and thread it uses on each piece."
+msgstr "تكتب كل أسرة نوع القماش والخيط في صفحة كل قطعة."
+
+msgid "Stitch by stitch"
+msgstr "غرزةً بعد غرزة"
+
+msgid "Finished and folded"
+msgstr "تُكمَّل وتُطوى بعناية"
+
+msgid "Ask the family about sizes and changes in the chat before you order."
+msgstr "اسأل الأسرة عن المقاسات والتعديلات في المحادثة قبل أن تطلب."
+
+msgid "Craft story"
+msgstr "حكاية الصنعة"

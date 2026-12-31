@@ -46,3 +46,18 @@ Done on the free plan to fit its allowance: three keyframes instead of six (ingr
 > One continuous cinematic shot with no cuts, slow steady camera, warm soft window light, photorealistic, 35mm film grain. It starts exactly on the first reference image: a wooden kitchen table with a basket of dates, a brass bowl of ghee, semolina and a brass dallah. The camera slowly glides down and pushes in across the same table as a woman's hands in terracotta sleeves begin kneading the semolina dough, then press a date-filled ball into a carved wooden ma'amoul mould next to a tray of shaped ma'amoul, matching the second reference image. The camera keeps moving and follows the finished ma'amoul into a cream gift box tied with a terracotta ribbon, then rises with the box as it is carried to an open carved wooden front door in warm evening light, where a second pair of hands receives it, ending exactly on the third reference image. Faces never visible. No text, no logos, no cuts.
 
 The result has one visible jump at about 2.5 s (table to mould); the rest is one take. Chapters sit at 0, 3, 6, 9 and 12 s: ingredients, shaping, packing, on the way, at the door.
+
+## Sewing film (31 December 2026)
+
+Two new keyframes, made with the food keyframes as references so the table, light and hands match: (1) top-down, folded black crepe, spools of gold and terracotta thread, brass thimble and scissors, tape and an embroidery hoop; (2) the same hands embroidering a gold geometric Najdi pattern on a black abaya cuff in a hoop. The third reference is the food film's door hand-over, so both films end at the same door. Seedance 2.6, 15 s, 1080p, no sound:
+
+> One continuous cinematic shot with no cuts, slow steady camera, warm soft window light, photorealistic, 35mm film grain. It starts exactly on the first reference image: a wooden table with folded black crepe fabric, spools of gold and terracotta thread, brass scissors, a measuring tape and an embroidery hoop. The camera slowly glides down and pushes in as a woman's hands in terracotta sleeves take the fabric into the wooden hoop and embroider a fine gold geometric pattern along the cuff of a black abaya, the needle pulling the gold thread, matching the second reference image. The camera keeps moving as she lifts the finished black abaya with its gold embroidered cuffs, folds it neatly and lays it in a cream gift box on tissue paper, closes the lid and ties a terracotta ribbon, then rises with the box as it is carried to the same open carved wooden front door in warm evening light, where a second pair of hands receives it, ending on the door and hands of the third reference image, but the box holds the folded black abaya, not food. Faces never visible. No text, no logos, no cuts.
+
+One take with no visible cut. Chapters at 0, 3, 6, 9 and 12 s: fabric and thread, embroidery, folding, packing, at the door.
+
+To add a film for another craft: make it the same way, cut it with the ffmpeg commands below, add its captions to `nawl_theme_stories()` in `inc/story.php` and its categories to `NAWL_THEME_STORY_FOR_CATEGORY`.
+
+```
+ffmpeg -i film.mp4 -vf "fps=12,scale=1280:720:flags=lanczos" -c:v libwebp -quality 58 -compression_level 6 assets/film/<story>/wide/%03d.webp
+ffmpeg -i film.mp4 -vf "fps=12,crop=608:1080:(iw-608)/2:0,scale=540:960:flags=lanczos" -c:v libwebp -quality 55 -compression_level 6 assets/film/<story>/tall/%03d.webp
+```
