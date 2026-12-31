@@ -16,3 +16,9 @@ The web server must never serve the folder directly:
 
 After deploying, check from outside: a request to any file under
 `/wp-content/uploads/nawl-private/` must answer 403 or 404, never 200.
+
+## Image library
+
+PHP needs GD or Imagick (WooCommerce needs one too, for product thumbnails). With it,
+ID photos are re-encoded on upload, which drops anything hidden after the image data.
+Without it, uploads still work: the file's real type is checked and the original is kept.

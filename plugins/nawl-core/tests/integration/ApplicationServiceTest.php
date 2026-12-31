@@ -47,6 +47,16 @@ final class ApplicationServiceTest extends VendorTestCase {
 		$this->assertStringContainsString( 'مطبخ أم فهد', tests_retrieve_phpmailer_instance()->get_sent()->subject );
 	}
 
+	public function test_photo_is_kept_when_the_server_has_no_image_editor(): void {
+		add_filter( 'wp_image_editors', '__return_empty_array' );
+		$id = ApplicationService::apply( $this->applicant(), $this->valid_input(), array( 'id_document' => $this->jpeg() ) );
+		remove_filter( 'wp_image_editors', '__return_empty_array' );
+
+		$this->assertIsInt( $id, 'A server without GD or Imagick must still accept ID photos.' );
+		$doc = Documents::for_vendor( $id )[0];
+		$this->assertFileEquals( DIR_TESTDATA . '/images/canola.jpg', Documents::private_dir() . $doc->file_path );
+	}
+
 	public function test_private_folder_is_guarded(): void {
 		$dir = Documents::private_dir();
 		$this->assertStringContainsString( 'Require all denied', (string) file_get_contents( $dir . '.htaccess' ) ); // phpcs:ignore WordPress.WP.AlternativeFunctions

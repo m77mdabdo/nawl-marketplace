@@ -103,7 +103,8 @@ final class Documents {
 	/**
 	 * Stores a validated upload and records it.
 	 *
-	 * Images are re-encoded, which drops anything hidden after the image data.
+	 * Images are re-encoded when the server has GD or Imagick, which drops anything
+	 * hidden after the image data; validate() has already checked the real type.
 	 *
 	 * @param int                  $vendor_id Vendor id.
 	 * @param string               $doc_type  One of TYPES.
@@ -124,11 +125,12 @@ final class Documents {
 		$name = wp_generate_password( 32, false ) . '.' . $valid['ext'];
 		$dest = $dir . $name;
 
-		if ( str_starts_with( $valid['type'], 'image/' ) ) {
-			$editor = wp_get_image_editor( (string) $file['tmp_name'] );
-			if ( is_wp_error( $editor ) ) {
-				return new WP_Error( 'nawl_file_type', __( 'Upload a photo (JPG, PNG or WebP) or a PDF.', 'nawl-core' ) );
-			}
+		$editor = str_starts_with( $valid['type'], 'image/' ) && wp_image_editor_supports( array( 'mime_type' => $valid['type'] ) )
+			? wp_get_image_editor( (string) $file['tmp_name'] )
+			: null;
+		if ( null !== $editor && ! is_wp_error( $editor ) ) {
+			// Re-encoding drops anything hidden after the image data. Servers without GD or
+			// Imagick (see docs/ops/private-files.md) keep the checked original below.
 			$saved = $editor->save( $dest, $valid['type'] );
 			if ( is_wp_error( $saved ) ) {
 				return new WP_Error( 'nawl_file_save', __( 'The file could not be saved. Try again.', 'nawl-core' ) );
