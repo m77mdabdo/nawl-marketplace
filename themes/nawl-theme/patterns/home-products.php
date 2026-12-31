@@ -9,13 +9,20 @@
  */
 
 ?>
-<!-- wp:group {"align":"wide","style":{"spacing":{"margin":{"top":"var:preset|spacing|7"}}},"layout":{"type":"default"}} -->
-<div class="wp-block-group alignwide" style="margin-top:var(--wp--preset--spacing--7)">
+<!-- wp:group {"align":"wide","className":"nawl-section","layout":{"type":"default"}} -->
+<div class="wp-block-group alignwide nawl-section">
 	<!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between","verticalAlignment":"bottom"}} -->
 	<div class="wp-block-group">
-		<!-- wp:heading {"fontSize":"heading-2"} -->
-		<h2 class="wp-block-heading has-heading-2-font-size"><?php esc_html_e( 'New from the families', 'nawl-theme' ); ?></h2>
-		<!-- /wp:heading -->
+		<!-- wp:group {"layout":{"type":"default"}} -->
+		<div class="wp-block-group">
+			<!-- wp:paragraph {"className":"nawl-eyebrow"} -->
+			<p class="nawl-eyebrow"><?php esc_html_e( 'Fresh this week', 'nawl-theme' ); ?></p>
+			<!-- /wp:paragraph -->
+			<!-- wp:heading {"fontSize":"heading-2"} -->
+			<h2 class="wp-block-heading has-heading-2-font-size"><?php esc_html_e( 'New from the families', 'nawl-theme' ); ?></h2>
+			<!-- /wp:heading -->
+		</div>
+		<!-- /wp:group -->
 		<!-- wp:paragraph -->
 		<p><a href="<?php echo esc_url( home_url( '/shop/' ) ); ?>"><?php esc_html_e( 'See all', 'nawl-theme' ); ?></a></p>
 		<!-- /wp:paragraph -->

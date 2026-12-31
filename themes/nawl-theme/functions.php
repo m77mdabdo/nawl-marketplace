@@ -7,7 +7,9 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'NAWL_THEME_VERSION', '0.1.0' );
+define( 'NAWL_THEME_VERSION', '0.2.0' );
+
+require_once __DIR__ . '/inc/page-banner.php';
 
 /**
  * Loads translations and the editor stylesheet.
@@ -27,17 +29,47 @@ function nawl_theme_pattern_category(): void {
 add_action( 'init', 'nawl_theme_pattern_category' );
 
 /**
+ * Version string for a theme file: the theme version plus the file's change time,
+ * so browsers fetch a file again as soon as it changes.
+ *
+ * @param string $file Path relative to the theme folder.
+ */
+function nawl_theme_asset_version( string $file ): string {
+	$path = get_theme_file_path( $file );
+	return NAWL_THEME_VERSION . ( file_exists( $path ) ? '.' . filemtime( $path ) : '' );
+}
+
+/**
  * Front-end stylesheet: only the few rules theme.json cannot express.
  */
 function nawl_theme_styles(): void {
-	wp_enqueue_style( 'nawl-theme', get_stylesheet_uri(), array(), NAWL_THEME_VERSION );
+	wp_enqueue_style( 'nawl-theme', get_stylesheet_uri(), array(), nawl_theme_asset_version( 'style.css' ) );
+	if ( is_front_page() ) {
+		wp_enqueue_script(
+			'nawl-hero-video',
+			get_theme_file_uri( 'assets/js/hero-video.js' ),
+			array(),
+			nawl_theme_asset_version( 'assets/js/hero-video.js' ),
+			array(
+				'strategy'  => 'defer',
+				'in_footer' => true,
+			)
+		);
+	}
 }
 add_action( 'wp_enqueue_scripts', 'nawl_theme_styles' );
 
 /**
- * Preloads the regular body font, so text renders in the brand font without a swap flash.
+ * Preloads the regular body font, and the hero poster on the home page.
  */
 function nawl_theme_preload_font(): void {
+	if ( is_front_page() ) {
+		// The hero poster is the largest thing on the first screen.
+		printf(
+			'<link rel="preload" href="%s" as="image" type="image/webp" fetchpriority="high">' . "\n",
+			esc_url( get_theme_file_uri( 'assets/images/hero-crafts-poster.webp' ) )
+		);
+	}
 	printf(
 		'<link rel="preload" href="%s" as="font" type="font/woff2" crossorigin>' . "\n",
 		esc_url( get_theme_file_uri( 'assets/fonts/ibm-plex-sans-arabic-400.woff2' ) )

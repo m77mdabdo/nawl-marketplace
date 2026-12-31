@@ -23,3 +23,19 @@ Treatment: every photo was colour-graded the same way (soft contrast curve, warm
 | `needle-cloth.jpg` | [Kateryna Shevchenko](https://unsplash.com/@kateryna_shevchenko) | [unsplash.com/photos/5u73FX2nYgk](https://unsplash.com/photos/5u73FX2nYgk) | Embroidery category, family avatar in messages |
 | `eid-cookie-boxes.jpg` | [Bayu Syaits](https://unsplash.com/@bayusyaits) | [unsplash.com/photos/GqQnkjpIt4I](https://unsplash.com/photos/GqQnkjpIt4I) | Maamoul product (cropped to the boxes) |
 | `woven-textile.jpg` | [Joash Castro](https://unsplash.com/@joashcastro) | [unsplash.com/photos/-23UsWq1BNQ](https://unsplash.com/photos/-23UsWq1BNQ) | Spare texture for future banners (uploaded, not used yet) |
+
+## Where the theme uses them
+
+The live theme (`themes/nawl-theme/assets/`) uses resized copies of the photos above:
+
+| Theme file | Made from |
+|---|---|
+| `video/hero-crafts.mp4` (1280×720, 18 s loop, no sound) and `images/hero-crafts-poster.webp` | `hero-kneading`, `embroidery-hands`, `pottery-wheel`, `dates-dallah`, `baklava-tray` (slow zoom and crossfades) |
+| `images/category-food.webp`, `images/tile-food.webp` | `baklava-tray` |
+| `images/category-embroidery.webp`, `images/tile-embroidery.webp` | `needle-cloth` |
+| `images/category-perfume-incense.webp`, `images/tile-perfume-incense.webp` | `incense-smoke` |
+| `images/category-abayas.webp`, `images/tile-abayas.webp` | `sewing-hands` |
+| `images/join-band.webp` | `baker-hands` |
+| `images/banner-shop.webp` | `kneading-light` |
+
+The hero video is a placeholder made from stills. Real footage of the families will replace it at launch.

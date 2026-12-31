@@ -29,7 +29,9 @@ if ( str_contains( $nawl_path, '..' ) || str_contains( $nawl_path, "\0" ) ) {
 	return true;
 }
 if ( '/nawl-dev' !== $nawl_path && ! str_starts_with( $nawl_path, '/nawl-dev/' ) ) {
-	http_response_code( 404 );
+	// Old links without /nawl-dev (the site moved there): send them to the same page on the site.
+	$nawl_query = (string) parse_url( (string) ( $_SERVER['REQUEST_URI'] ?? '' ), PHP_URL_QUERY ); // phpcs:ignore WordPress.WP.AlternativeFunctions.parse_url_parse_url -- WordPress is not loaded yet.
+	header( 'Location: /nawl-dev' . $nawl_path . ( '' === $nawl_query ? '' : '?' . $nawl_query ), true, 302 );
 	return true;
 }
 

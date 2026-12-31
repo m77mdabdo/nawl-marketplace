@@ -14,8 +14,8 @@ $nawl_points = array(
 	array( __( 'Ask the family directly', 'nawl-theme' ), __( 'Chat inside Nawl before and after you buy.', 'nawl-theme' ) ),
 );
 ?>
-<!-- wp:columns {"align":"wide","style":{"spacing":{"margin":{"top":"var:preset|spacing|7"},"blockGap":{"left":"var:preset|spacing|5"}}}} -->
-<div class="wp-block-columns alignwide" style="margin-top:var(--wp--preset--spacing--7)">
+<!-- wp:columns {"align":"wide","className":"nawl-section","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|5"}}}} -->
+<div class="wp-block-columns alignwide nawl-section">
 	<?php foreach ( $nawl_points as $nawl_point ) : ?>
 	<!-- wp:column {"className":"nawl-card","backgroundColor":"surface","style":{"spacing":{"padding":{"top":"var:preset|spacing|5","bottom":"var:preset|spacing|5","left":"var:preset|spacing|5","right":"var:preset|spacing|5"}}}} -->
 	<div class="wp-block-column nawl-card has-surface-background-color has-background" style="padding-top:var(--wp--preset--spacing--5);padding-right:var(--wp--preset--spacing--5);padding-bottom:var(--wp--preset--spacing--5);padding-left:var(--wp--preset--spacing--5)">

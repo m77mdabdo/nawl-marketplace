@@ -6,7 +6,7 @@ Description: Block theme for Nawl, the marketplace of home-based productive fami
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Version: 0.1.0
+Version: 0.2.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: nawl-theme
@@ -80,39 +80,6 @@ Tags: e-commerce, rtl-language-support, block-patterns, full-site-editing
 	}
 }
 
-/* Hero */
-.nawl-hero {
-	border-radius: var(--wp--custom--radius--lg);
-	overflow: hidden;
-}
-.nawl-hero .wp-block-cover__inner-container {
-	inline-size: 100%;
-}
-.nawl-hero__content {
-	max-inline-size: 36rem;
-	margin-inline-end: auto;
-}
-.nawl-hero__content > * {
-	color: var(--wp--preset--color--surface);
-}
-.nawl-hero .is-style-outline .wp-block-button__link {
-	color: var(--wp--preset--color--surface);
-	border: 1px solid var(--wp--preset--color--surface);
-	background: transparent;
-}
-
-/* Product cards */
-.wp-block-woocommerce-product-template .wc-block-components-product-image img,
-.wp-block-woocommerce-product-image img {
-	border-radius: var(--wp--custom--radius--lg);
-	aspect-ratio: 4 / 5;
-	object-fit: cover;
-}
-.wp-block-woocommerce-product-template .wp-block-post-title a {
-	color: var(--wp--preset--color--ink);
-	text-decoration: none;
-}
-
 /* Trust cards */
 .nawl-card {
 	border: 1px solid var(--wp--preset--color--border);
@@ -135,6 +102,325 @@ Tags: e-commerce, rtl-language-support, block-patterns, full-site-editing
 .nawl-footer ul {
 	list-style: none;
 	padding-inline-start: 0;
+}
+
+/* Sections */
+.nawl-section {
+	margin-block-start: var(--wp--preset--spacing--8);
+}
+.nawl-eyebrow {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--wp--preset--spacing--2);
+	margin-block-end: var(--wp--preset--spacing--2);
+	color: var(--wp--preset--color--fuwwa);
+	font-size: var(--wp--preset--font-size--small);
+	font-weight: 600;
+	letter-spacing: 0.02em;
+}
+.nawl-eyebrow::before {
+	content: "";
+	inline-size: 24px;
+	block-size: 2px;
+	background: currentColor;
+}
+.nawl-eyebrow--light {
+	color: var(--wp--preset--color--sand);
+}
+
+/* Hero: video or photo under a gradient that is darkest on the text side */
+.nawl-hero.wp-block-cover {
+	min-block-size: min(86vh, 680px) !important;
+	padding-block: var(--wp--preset--spacing--8);
+	align-items: flex-end;
+}
+.wp-block-cover.nawl-hero > .wp-block-cover__background {
+	opacity: 1 !important;
+	background-color: transparent !important;
+	background-image:
+		linear-gradient(to right, rgba(43, 38, 34, 0.9) 0%, rgba(43, 38, 34, 0.62) 45%, rgba(43, 38, 34, 0.15) 100%),
+		linear-gradient(to top, rgba(43, 38, 34, 0.7) 0%, rgba(43, 38, 34, 0) 45%);
+}
+[dir="rtl"] .wp-block-cover.nawl-hero > .wp-block-cover__background {
+	background-image:
+		linear-gradient(to left, rgba(43, 38, 34, 0.9) 0%, rgba(43, 38, 34, 0.62) 45%, rgba(43, 38, 34, 0.15) 100%),
+		linear-gradient(to top, rgba(43, 38, 34, 0.7) 0%, rgba(43, 38, 34, 0) 45%);
+}
+.wp-block-cover.nawl-hero .wp-block-cover__inner-container {
+	inline-size: 100%;
+	max-inline-size: 1216px;
+	margin-inline: auto;
+	padding-inline: var(--wp--preset--spacing--4);
+}
+.nawl-hero__content {
+	max-inline-size: 38rem;
+	margin-inline-end: auto;
+}
+.nawl-hero__content > *,
+.nawl-hero h1 {
+	color: var(--wp--preset--color--surface);
+}
+.nawl-hero h1 {
+	text-wrap: balance;
+}
+.nawl-hero__proof {
+	color: var(--wp--preset--color--sand) !important;
+}
+.nawl-hero .is-style-outline .wp-block-button__link,
+.nawl-join .is-style-outline .wp-block-button__link {
+	color: var(--wp--preset--color--surface);
+	border: 1px solid rgba(255, 253, 248, 0.8);
+	background: rgba(255, 253, 248, 0.08);
+	backdrop-filter: blur(4px);
+}
+.nawl-hero__toggle {
+	position: absolute;
+	inset-block-end: var(--wp--preset--spacing--5);
+	inset-inline-end: 0;
+	inline-size: var(--wp--custom--tap-target);
+	block-size: var(--wp--custom--tap-target);
+	border: 1px solid rgba(255, 253, 248, 0.6);
+	border-radius: 50%;
+	background: rgba(43, 38, 34, 0.45);
+	color: var(--wp--preset--color--surface);
+	cursor: pointer;
+	display: grid;
+	place-items: center;
+}
+@media (max-width: 781px) {
+	.nawl-hero__proof {
+		padding-block-end: calc(var(--wp--custom--tap-target) + var(--wp--preset--spacing--3));
+	}
+	.nawl-hero__toggle {
+		inset-block-end: 0;
+	}
+}
+.nawl-hero__toggle[hidden] {
+	display: none;
+}
+.nawl-hero__toggle-icon {
+	inline-size: 12px;
+	block-size: 14px;
+	border-inline: 4px solid currentColor;
+	box-sizing: border-box;
+}
+.nawl-hero__toggle.is-paused .nawl-hero__toggle-icon {
+	border: 0;
+	inline-size: 0;
+	block-size: 0;
+	border-block: 8px solid transparent;
+	border-inline-start: 13px solid currentColor;
+}
+
+/* Shop by craft */
+.nawl-tiles {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: var(--wp--preset--spacing--4);
+	list-style: none;
+	padding: 0;
+	margin-block: var(--wp--preset--spacing--5) 0;
+}
+.nawl-tile a {
+	position: relative;
+	display: block;
+	overflow: hidden;
+	border-radius: var(--wp--custom--radius--xl);
+	aspect-ratio: 4 / 5;
+	color: var(--wp--preset--color--surface);
+	text-decoration: none;
+	box-shadow: var(--wp--preset--shadow--sm);
+}
+.nawl-tile img {
+	inline-size: 100%;
+	block-size: 100%;
+	object-fit: cover;
+	transition: transform 0.6s ease;
+}
+.nawl-tile a::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(to top, rgba(43, 38, 34, 0.82) 0%, rgba(43, 38, 34, 0) 55%);
+}
+.nawl-tile__label {
+	position: absolute;
+	z-index: 1;
+	inset-inline: var(--wp--preset--spacing--4);
+	inset-block-end: var(--wp--preset--spacing--4);
+	font-size: var(--wp--preset--font-size--heading-3);
+	font-weight: 600;
+}
+.nawl-tile a:hover img,
+.nawl-tile a:focus-visible img {
+	transform: scale(1.06);
+}
+@media (max-width: 781px) {
+	.nawl-tiles {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: var(--wp--preset--spacing--3);
+	}
+}
+
+/* Product cards */
+.wp-block-woocommerce-product-template > li {
+	background: var(--wp--preset--color--surface);
+	border: 1px solid var(--wp--preset--color--border);
+	border-radius: var(--wp--custom--radius--xl);
+	padding: var(--wp--preset--spacing--2) var(--wp--preset--spacing--2) var(--wp--preset--spacing--4);
+	transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.wp-block-woocommerce-product-template > li:hover {
+	transform: translateY(-3px);
+	box-shadow: var(--wp--preset--shadow--md);
+}
+.wp-block-woocommerce-product-template .wc-block-components-product-image img,
+.wp-block-woocommerce-product-image img {
+	border-radius: var(--wp--custom--radius--lg);
+	aspect-ratio: 4 / 5;
+	object-fit: cover;
+}
+.wp-block-woocommerce-product-template .wp-block-post-title,
+.wp-block-woocommerce-product-template .wp-block-woocommerce-product-price {
+	padding-inline: var(--wp--preset--spacing--2);
+	margin-block: var(--wp--preset--spacing--2) 0;
+}
+.wp-block-woocommerce-product-template .wp-block-post-title a {
+	color: var(--wp--preset--color--ink);
+	text-decoration: none;
+}
+.wp-block-woocommerce-product-template .wp-block-woocommerce-product-price {
+	color: var(--wp--preset--color--fuwwa);
+}
+
+/* Full-width colour bands */
+.nawl-band {
+	margin-block-start: var(--wp--preset--spacing--8);
+	padding-block: var(--wp--preset--spacing--8);
+}
+.nawl-steps {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: var(--wp--preset--spacing--6);
+	list-style: none;
+	padding: 0;
+	margin-block: var(--wp--preset--spacing--6) 0;
+	counter-reset: nawl-step;
+}
+.nawl-steps__item {
+	counter-increment: nawl-step;
+	border-block-start: 1px solid rgba(255, 253, 248, 0.25);
+	padding-block-start: var(--wp--preset--spacing--5);
+}
+.nawl-steps__item::before {
+	content: counter(nawl-step, arabic-indic);
+	display: grid;
+	place-items: center;
+	inline-size: 48px;
+	block-size: 48px;
+	margin-block-end: var(--wp--preset--spacing--4);
+	border-radius: 50%;
+	background: var(--wp--preset--color--fuwwa);
+	color: var(--wp--preset--color--on-fuwwa);
+	font-family: var(--wp--preset--font-family--display);
+	font-size: var(--wp--preset--font-size--heading-3);
+}
+:lang(en) .nawl-steps__item::before {
+	content: counter(nawl-step);
+}
+.nawl-steps__item h3 {
+	color: var(--wp--preset--color--surface);
+	font-size: var(--wp--preset--font-size--heading-3);
+	margin: 0;
+}
+.nawl-steps__item p {
+	color: var(--wp--preset--color--sand);
+	margin-block: var(--wp--preset--spacing--2) 0;
+}
+@media (max-width: 781px) {
+	.nawl-steps {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* Join band */
+.nawl-join.wp-block-cover {
+	margin-block-start: var(--wp--preset--spacing--8);
+	border-radius: var(--wp--custom--radius--xl);
+	overflow: hidden;
+	padding: var(--wp--preset--spacing--7);
+}
+.wp-block-cover.nawl-join > .wp-block-cover__background {
+	opacity: 1 !important;
+	background-color: transparent !important;
+	background-image: linear-gradient(to right, rgba(132, 64, 43, 0.94) 0%, rgba(132, 64, 43, 0.75) 50%, rgba(43, 38, 34, 0.25) 100%);
+}
+[dir="rtl"] .wp-block-cover.nawl-join > .wp-block-cover__background {
+	background-image: linear-gradient(to left, rgba(132, 64, 43, 0.94) 0%, rgba(132, 64, 43, 0.75) 50%, rgba(43, 38, 34, 0.25) 100%);
+}
+.nawl-join__content {
+	max-inline-size: 34rem;
+	margin-inline-end: auto;
+}
+.nawl-join__content > * {
+	color: var(--wp--preset--color--surface);
+}
+.nawl-join .wp-block-button__link {
+	background: var(--wp--preset--color--surface);
+	color: var(--wp--preset--color--fuwwa-strong);
+}
+.nawl-join .wp-block-button__link:hover {
+	background: var(--wp--preset--color--sand);
+	color: var(--wp--preset--color--fuwwa-strong);
+}
+
+/* Page banner on the shop and category pages */
+.nawl-page-banner {
+	position: relative;
+	overflow: hidden;
+	display: grid;
+	align-items: end;
+	min-block-size: 260px;
+	margin-block: var(--wp--preset--spacing--6);
+	border-radius: var(--wp--custom--radius--xl);
+	color: var(--wp--preset--color--surface);
+}
+.nawl-page-banner__image {
+	position: absolute;
+	inset: 0;
+	inline-size: 100%;
+	block-size: 100%;
+	object-fit: cover;
+}
+.nawl-page-banner::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(to top, rgba(43, 38, 34, 0.88) 0%, rgba(43, 38, 34, 0.35) 60%, rgba(43, 38, 34, 0.1) 100%);
+}
+.nawl-page-banner__content {
+	position: relative;
+	z-index: 1;
+	padding: var(--wp--preset--spacing--6);
+}
+.nawl-page-banner__title {
+	margin: 0;
+	color: var(--wp--preset--color--surface);
+	font-family: var(--wp--preset--font-family--display);
+	font-size: var(--wp--preset--font-size--display-lg);
+}
+.nawl-page-banner__text,
+.nawl-page-banner__count {
+	margin: var(--wp--preset--spacing--2) 0 0;
+	color: var(--wp--preset--color--sand);
+}
+@media (max-width: 781px) {
+	.nawl-page-banner {
+		min-block-size: 200px;
+	}
+	.nawl-page-banner__content {
+		padding: var(--wp--preset--spacing--5);
+	}
 }
 
 @media (prefers-reduced-motion: reduce) {
