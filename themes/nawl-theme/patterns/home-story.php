@@ -16,13 +16,13 @@ $nawl_chapters = array(
 	array( 'story-4', __( 'On its way to you', 'nawl-theme' ), __( 'Ask the family anything in the chat before you order.', 'nawl-theme' ) ),
 	array( 'story-5', __( 'At your door', 'nawl-theme' ), __( 'Pay safely: the family is paid only after you receive. Or pick it up from the family.', 'nawl-theme' ) ),
 );
-$nawl_film   = array(
+$nawl_film     = array(
 	'base'  => get_theme_file_uri( 'assets/film/wide/' ),
 	'small' => get_theme_file_uri( 'assets/film/tall/' ),
 	'count' => 181,
 	'ext'   => 'webp',
 );
-$nawl_images = get_theme_file_uri( 'assets/images/' );
+$nawl_images   = get_theme_file_uri( 'assets/images/' );
 ?>
 <!-- wp:html -->
 <section class="nawl-story alignfull" aria-labelledby="nawl-story-title" style="--nawl-story-count:<?php echo (int) count( $nawl_chapters ); ?>" data-film="<?php echo esc_attr( wp_json_encode( $nawl_film ) ); ?>">
